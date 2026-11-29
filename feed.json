@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T05:50:10.641503+00:00",
+  "updated_at": "2026-11-29T04:58:40.292652+00:00",
   "source": "Play API",
   "apps": [
     {
@@ -64,86 +64,6 @@
         "https://play-lh.googleusercontent.com/72AFCgsF7r3-spGRvh759fCyYNKDKlHtca5ix7UGG3a32LPDt7pMDr1pFo9Zzd6KoSk_OO7r2KFr0vA6LSiK",
         "https://play-lh.googleusercontent.com/6-4PmH9mc9cQCpA0EkiUwg0rq_blKtSr99ZRTkgXOYZgR0MS1duGaqpQhnWeAEIk5-3eil5wRKKOoTaVRIqoCg",
         "https://play-lh.googleusercontent.com/DYZHXEYtOwy9JNpWhpVJ5dJz9A2_F7rT2qRrUVC4f9PgVAfSYBkwF3TJe0Wnyxh5XSTCggDQUo3tIDKim_td"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.lacbleui.grammar1000",
-      "title": "130 영문법 작문",
-      "released": "2026-11-21T23:51:24Z",
-      "icon": "https://play-lh.googleusercontent.com/9Fp7F3tfI0UJ_OAPDe1U3gM8aEIuBE3-R8iaL97xXXSPAdxrkiOnvIwtAAi8EVBL7kCvrVeseu6fE6MXC2KscQ",
-      "developer": "Sanggu JANG",
-      "description": "문법 설명을 이해하는 것도 중요하지만, 그 문법으로 문장을 직접 만들지 못한다면 아직 진짜로 안다고 할 수 없어요.\n\n130 영문법 작문은 꼭 알아야 할 영문법을 문장 130개로 하나씩 작문하면서 외울 수 있도록 만들었어요. 외워야 하는 중요한 문법 개념 37개는 빈칸을 맞히는 카드로 함께 익혀요.\n\n따라와보세요. 하루 조금씩, 130문장만 익히면 문장을 만드는 원리가 머릿속에서 자연스럽게 살아 움직이기 시작할 거예요.\n\n- 이렇게 공부해요\n· 카드 앞면에 끊어 읽기 한국어 해석이 나와요.\n· 해석을 보고 영어 문장을 떠올려 소리 내어 말하거나 써 보세요.\n· 정답 보기를 누르면 영어 문장이 미국식 영어 음성과 함께 나와요. 밑줄 친 부분이 그 카드에서 익힐 문법이에요.\n· 영어 문장 아래에 그 문장에 쓰인 문법 설명이 나와요.\n· 떠올린 문장이 정답과 같으면 맞았어요, 다르면 틀렸어요를 눌러요.\n\n- 외울 수밖에 없게 만들었어요\n· 틀렸어요를 누른 문장은 맞힐 때까지 몇 분 뒤에 다시 나와요.\n· 맞힌 문장도 잊어버릴 때쯤 다시 나와요. 맞힐수록 다시 나오는 간격이 점점 길어져요.\n· 오늘 공부할 새 문법과 복습할 문법은 앱이 정해 줘요. 하루에 볼 새 문법 수만 정하면 돼요.\n\n- 다루는 문법\n기초에서 중급으로 넘어가는 학습자가 꼭 알아야 할 영문법을 14개 장으로 나눴어요. 앞 장에서 배운 문법이 뒤 장의 바탕이 되도록 순서를 짰어요.\n\n- 끊어 읽기 직독직해\n해석은 영어가 나오는 순서대로 덩어리를 끊어 옮겼어요. 덩어리 순서 그대로 영어 문장을 만들면 돼요.\n\n- 정답이 하나로 정해지도록\n해석만으로 영어가 하나로 정해지지 않을 때만 힌트를 붙였어요. 힌트는 단어를 그대로 보여 주지 않고 첫 글자와 글자 수만 알려 줘서, 스스로 떠올리는 연습이 돼요.\n\n- 미국식 영어 음성\n130문장 모두 미국식 영어 음성이 들어 있어요. 카드를 누르면 다시 들을 수 있어요.\n\n- 흔들어서 되돌리기\n버튼을 잘못 눌렀다면 공부하는 화면에서 휴대폰을 가볍게 흔들어 보세요. 방금 답한 카드가 되돌아와요.\n\n- 복습 기록 저장\n복습 기록을 파일로 저장하고 열 수 있어요. iCloud Drive 같은 곳에 저장하면 다른 기기에서도 이어서 공부할 수 있어요.\n\n- 이런 분께 추천해요\n· 문법 설명은 아는데 막상 영어 문장이 안 나오는 분\n· 영작, 스피킹의 기초를 다지고 싶은 분\n· 하루 조금씩 꾸준히 영어 공부 습관을 만들고 싶은 분\n\n단어는 1만 영단어 암기, 읽기와 듣기는 1만 영문장 독해와 함께 공부해 보세요. 세 앱은 같은 방식으로 만들었어요.\n\n회원가입 없이 바로 시작할 수 있고, 인터넷 연결 없이도 공부할 수 있어요. 학습 기록은 기기와 직접 고른 파일에만 저장돼요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/tZy-s9NW0fSPa0C9xmmGQjPFat_eYI8lPFtBrGari6qlL5W2PP7ybAUO3nM5Jb4FdiD7QQi4UuhbzThIh3cKdw",
-        "https://play-lh.googleusercontent.com/Z1GzDc8k9XFm_RO1muDV5PbLqjNfnz7Augwo0g-oTGZRQSEKPqEsbAKlMcrd3-mMWAhsPCZv7n2AbBpO96BXQg",
-        "https://play-lh.googleusercontent.com/2HIYlFLP-EcOyxYynKPBAGnxfZtDPnMeqFbC9uZBgBAZzDn5VqQ7TcRMktynLlPWqa2vRq_bC6igijIbPzr9TNw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.oneNone.bp100",
-      "title": "아날로그 감성의 직관적인 혈압 기록 관리 건강 앱",
-      "released": "2026-11-21T09:50:22Z",
-      "icon": "https://play-lh.googleusercontent.com/EPKibbfMWKGC4XDh8iDiVIL7zYmPAheOjxf9eisjAm8m9ReylLWieoLn_V4KQKMLQp48NHIleU81mPQ3W4F59g",
-      "developer": "One N One Apps",
-      "description": "매일 측정하는 혈압과 맥박을 아날로그 게이지 감성과 직관적 디스플레이로 확인하고 간편하게 기록하세요.\n\n[주요 기능 안내]\n\n1. 아날로그 계측 게이지 & 디지털 디스플레이\n- 클래식한 아날로그 감성의 수축기(SYS) 및 이완기(DIA) 계측 게이지 제공\n- 측정된 수치를 커다란 디지털 화면과 맥박 수치로 한눈에 파악\n\n2. 간편한 휠 피커(Wheel Picker) 입력 시스템\n- 스크롤 휠 피커를 통해 수축기, 이완기, 맥박 값을 빠르고 편리하게 설정하고 기록\n\n3. 혈압 상태 자동 분석 가이드\n- 표준 혈압 기준을 기반으로 현재 혈압 상태(정상, 주의, 고혈압 등)를 실시간으로 분석 및 피드백 제공\n\n4. 캘린더 및 통계 리포트 (통계)\n- 캘린더 뷰를 통해 월별 측정 이력을 달력에서 날짜별로 손쉽게 확인\n- 기간별(7일, 15일, 30일, 6개월, 1년 등) 평균 혈압 및 최고 수치 통계 그래프 제공\n\n5. 편리한 기록 관리 및 제스처 삭제\n- 목록 화면에서 저장된 혈압 기록을 날짜/시간순으로 깔끔하게 정렬\n- 카드를 좌우로 밀기(Swipe-to-Delete)만 하면 불필요한 기록을 간편하게 삭제\n\n6. 철저한 개인정보 보호 (오프라인 저장)\n- 입력하신 모든 건강 데이터는 외부 서버로 전송되지 않고, 오직 사용자 기기 내부에 안전하게 보관되므로 안심하고 사용하실 수 있습니다.\n\n[주의사항]\n본 앱은 개인의 자가 건강 관리를 돕기 위한 참고용 도구이며, 전문 의료인의 진단이나 처방을 대체할 수 없습니다.\n정확한 진단과 치료는 의사와 상담하시기 바랍니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/h0jUaYQSN8-ZwzpaYg17A2lqIGUyJSnRz4bg61Yda92BCokQu77hkq55kKCIj9zZ2hZ7Gt30Ci5snLSMNUW0Zw",
-        "https://play-lh.googleusercontent.com/TOLWBuzG0Pv24PiJDP7ofR6QQzatem1h_aD8z7tGWYneYL66AAbfXwoBWt3i2hLLheXcr94bdBQs5rSATncCGg",
-        "https://play-lh.googleusercontent.com/2KYH3ZQ8fTNpFQKjkcC76t6vIShK4EsVux_goD9XQBR9Zs1MXOy9OBAW4wufog2U_7-OHN1Ysx-vjBB-7GE5",
-        "https://play-lh.googleusercontent.com/G08z-pFH4KFrb-NcF2lJLmu_3L3AfKWRuvwIhFi3y0DheI3Rb4k4WbtR0sgCcCO3UehbFGgagM_7cr9r_cDJrw",
-        "https://play-lh.googleusercontent.com/G08z-pFH4KFrb-NcF2lJLmu_3L3AfKWRuvwIhFi3y0DheI3Rb4k4WbtR0sgCcCO3UehbFGgagM_7cr9r_cDJrw",
-        "https://play-lh.googleusercontent.com/2KYH3ZQ8fTNpFQKjkcC76t6vIShK4EsVux_goD9XQBR9Zs1MXOy9OBAW4wufog2U_7-OHN1Ysx-vjBB-7GE5"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.wordgame.worddefense",
-      "title": "단어 디펜스",
-      "released": "2026-11-21T09:15:27Z",
-      "icon": "https://play-lh.googleusercontent.com/Yw2AsvTj7_6e8Qb0RnhwA9_t9zPav71Gkjbi_WEkVmI-w0VPXbwkrVSt32SqUqOJaPKO7ihVe0Ykn5DuiU49z9U",
-      "developer": "인더호소프트",
-      "description": "단어로 싸우는 디펜스 게임, 단어 디펜스!\n\n글자를 조합해 단어를 만들면 유닛이 소환돼요. 글자가 길수록 유닛은 더 강해져요.\n불, 얼음, 번개, 바람, 땅, 독, 빛, 어둠 같은 속성 유닛을 섞어 나만의 조합을 만들어 보세요.\n\n■ 주요 특징\n- 단어를 만들어 유닛을 소환하는 독특한 디펜스\n- 다양한 속성과 직업, 조합에 따라 달라지는 전략\n- 유닛 강화와 유물 수집으로 점점 강해지는 성장\n- 웨이브를 버티며 최고 기록에 도전\n\n짧게 한 판, 길게 여러 판. 단어 실력과 전략으로 끝까지 버텨 보세요!\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/VwKmJ8-gRkfWn13vFsQwYNiJ8YJiHjx0lIkK1SzyAxH5cquacrclPH6rTq5cCAYl6Na9M4FPOmQCK8ug8jnb",
-        "https://play-lh.googleusercontent.com/7IsFBLtUhsQ8D4tpOK9x5hlZ9lca31wlGedjGnRT5eO41RqkMi_lnsGvDiqfT3laABUWAKiN56VbID35xwWgtw",
-        "https://play-lh.googleusercontent.com/FBtUdVS6WU-zngVSrCjX9D9nJfPGK7hxIxywjZgvi6IaRttCBCUZdi9iBjdi5pF2tpUFVsnnuGuQV1SsL9DJ-Zg",
-        "https://play-lh.googleusercontent.com/Eh3VFNwseGeG4nNGbYSI_LzZE4QHzRlYgTLs5Z-RO3BozZr03-_n3mJ8RdCcZAWKgkRpRmwm9qr70mibON0b",
-        "https://play-lh.googleusercontent.com/h2WzXneax49_FZhkphMqF2MwjFDt5CxA4RGVNGzDeBXnOnVLZO_Ae41l4u8f3WoohdgYFGnq8Bc5-9rfwIpUxg"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.co.newtypes.meowteor",
-      "title": "묘테오: 우주 고양이 슈팅",
-      "released": "2026-11-21T03:08:08Z",
-      "icon": "https://play-lh.googleusercontent.com/0HG9AgcBaQHhj1t2Y1IKCyudj6JZUSoHUNMUgGxtvIJbu5VkEKTdzloQDjDXo29w5r215pRMwFvP2trsf4WS",
-      "developer": "뉴타입스",
-      "description": "🐱 별똥별처럼 날아오는 우주 고양이, 묘테오!\n\n별사탕 행성을 노리는 장난꾸러기 쥐 군단이 몰려옵니다.\n귀여운 고양이 조종사와 함께 우주를 지켜 주세요!\n\n■ 한 손으로 쉽게\n화면 아무 곳이나 드래그하면 이동, 사격은 자동!\n출퇴근길에도 한 판 3분이면 충분해요.\n\n■ 개성 넘치는 보스 3종\n• 치즈 비행선을 탄 쥐 대장 '치즈킹'\n• 거품을 뿜는 '풍선문어 뿌요'\n• 로봇 외눈 '메가마우스'\n보스를 쓰러뜨릴 때마다 새로운 월드가 열려요.\n\n■ 조종사 3명\n• 별냥 – 강력한 집중 일자탄\n• 치즈냥 – 화면을 뒤덮는 확산탄\n• 까망냥 – 적을 꿰뚫는 관통 레이저\n\n■ 성장하는 재미\n생선 코인을 모아 공격력·연사 속도·체력·코인 자석·냥냥 펀치를 업그레이드하세요.\n\n■ 강제 광고 없음\n광고는 원할 때만! 부활·코인 2배·무료 코인 보상형 광고만 있어요.\n\n■ 오프라인 플레이 지원\n인터넷 없이도 언제 어디서나 즐길 수 있어요. (광고 보상은 인터넷 연결 필요)\n\n지금 바로 출격하세요! 냥! 🚀\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/JAdMqKjl3elkMueGkpAQG-8lr4TmrPajnOfMUp9utgE5LfBBavYlP9QgVArr95pvbEhTy9EAnCwEktajiQaS",
-        "https://play-lh.googleusercontent.com/_4wi9wdVpI6Q_SUFMV-AvywFSv_7BRtqAJSPQdGKN97BndwPtrWtcTnboxz35ZFZOxl_TolA3B6DimxShU4x7Q",
-        "https://play-lh.googleusercontent.com/hGRZ1q6D9EQfE7NCrShdX8MAHb_8AiVj0KZKx4RZjq8o__4MULfqAzV_enDheJBbhBM3hxZXpD90XnsscuVQ",
-        "https://play-lh.googleusercontent.com/tgLKsOIM8QGYAfhudGBiSrTRzFqhmWt2xfVzbxsM94lAifx7_ChL7MtnQNZ5hB3nSzfQUTXan-pOAHpPNVmcS9k",
-        "https://play-lh.googleusercontent.com/90KEUkbCzwZw0wD74ILjjjtg5JSHMGAuCQUadUdv6XC2UUJcIDudOcgTu74qOu8IjC0AwLkjX9bJlrzA9jlWhw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.keione.smartglasses",
-      "title": "타노시 AI 스마트 안경",
-      "released": "2026-11-21T00:48:49Z",
-      "icon": "https://play-lh.googleusercontent.com/ql9kz63EeqUgn-TSTPy7k53d3uR8HzPQgI4-gKCNxko5-sDWj697Sd8tKlGRtXK5o9zWgcVA8IEtk_IwN7xCd2E",
-      "developer": "타노시",
-      "description": "타노시 AI 스마트 안경은 호환되는 스마트 안경과 휴대전화를 연결해 일상에서 필요한 기능을 사용하는 앱입니다.\n\n주요 기능\n• AI 대화: 음성 또는 텍스트로 질문하고 답변을 확인할 수 있습니다. 선택한 사진과 파일을 첨부해 질문할 수 있습니다.\n• 통역: 한국어와 상대방 언어 사이의 대화를 번역하고 음성으로 들을 수 있습니다.\n• 뚜벅이 길 안내: 목적지를 검색하고 지도와 경로 안내를 확인할 수 있습니다. 음성으로 목적지와 주소를 요청할 수 있습니다.\n• 카메라와 앨범: 연결된 안경으로 촬영하고 사진·영상을 확인하고 관리할 수 있습니다.\n• 회의 기록: 녹음한 내용을 기록하고 요약하는 데 사용할 수 있습니다.\n\n이용 안내\n안경 촬영·안경 마이크·안경 소리 출력 등은 호환되는 스마트 안경의 연결이 필요합니다. 인터넷 연결, 휴대전화 권한 및 연결 기기의 상태에 따라 사용할 수 있는 기능이 달라질 수 있습니다. AI·검색·통역에는 필요한 정보가 외부 처리 서비스로 전송됩니다. 자세한 내용은 개인정보처리방침과 기능별 안내에서 확인해 주세요.\n\n잠금 중 주변 검색을 사용하면, 사용자가 안경에서 시작한 대화에서 위치가 필요한 질문에 답하기 위해 앱 화면이 닫혀 있거나 휴대전화가 잠긴 상태에서도 위치를 확인할 수 있습니다. 이 기능은 별도의 위치 권한 선택에 따릅니다.\n\nAI 답변과 통역 결과에는 오류가 있을 수 있으며, 길 안내는 실제 도로와 주변 상황을 확인하며 이용해 주세요.\n\n이용 대상: 만 14세 이상\n고객센터: 010-9171-5022\n이메일: wtanoci12@gmail.com\n개인정보처리방침: https://auth.wtsales.cloud/privacy\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/DFAuoHPPoZdmXD88_zXYCA3ArpgAQZ3JVZo5LsluxJPpu7PRaOviZioISDmzK7m_PM3cMkf9fr-tWZKS_IAm",
-        "https://play-lh.googleusercontent.com/K_nWse3ljOEonzw7Ls3PcOOUv4mfjxZt6qldeUKUAy_Gn86B8I5TOTNfDLYE0BOmCmb0MxxlIALZ-efLuXpDr10",
-        "https://play-lh.googleusercontent.com/-o6jzI5USUjamfw37s8_Tkk5-Y4bspradvQxVMzDzNaAuu4l2e6CXLfQ6qbuh4HqZph9JLHKAu-eQgPRv7SH",
-        "https://play-lh.googleusercontent.com/WD1Bqrz-t0VkPmUmL61J2wJ2sYDY-Xl-ecJAtl-WrBpBXULgFAYICasxgJx1-3Nu2dV2QnbA4UFqGfb_VJiA",
-        "https://play-lh.googleusercontent.com/iHdrOXOE72I8UJw5ysgqwysGRzHv6E7V30cMQ87QQhlSviqJo33J5Pbs6whw1C7ewGhBbEdwnLmovSsQ9PIEHw",
-        "https://play-lh.googleusercontent.com/fb75fivGzoE-YUJryRgjaTYHXAUl2kqufW1Cb8aJ03aZybQPDTF4Bcuj5GQ0YHlu_MqhnrncoHHvQniJROdkOQ"
       ],
       "details_version": 2
     }
