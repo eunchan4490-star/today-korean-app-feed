@@ -1,7 +1,424 @@
 {
-  "updated_at": "2026-11-29T04:58:40.292652+00:00",
+  "updated_at": "2026-11-30T05:37:51.307728+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.bibleapp.premium",
+      "title": "개역한글 성경통독 - 듣는 오프라인 성경책",
+      "released": "2026-11-29T15:33:30Z",
+      "icon": "https://play-lh.googleusercontent.com/jRisMyG_FfDDh2hCZc3Twk6esLZVWGt6w1Qf7rY6iA0CY93hpzd2tdgJwoiDggd_QysHHu63Wd6qebQzBV2MVg",
+      "developer": "Bible Studio",
+      "description": "개역한글 성경을 오프라인에서 읽고 듣고 통독하세요. 구약 39권·신약 27권 전체를 인터넷 없이 읽고 들을 수 있고, TTS 오디오 성경으로 눈이 피로할 때도 말씀을 이어갈 수 있습니다. 다크·세피아 테마와 글자 크기 조절, 말씀 검색을 갖추고 전면 광고 없이 말씀에만 집중하는 성경책입니다.\n\n[인터넷 없이, 오프라인 성경]\n· 개역한글판 성경 전체(구약 39권·신약 27권)를 앱에 담아 데이터 없이 읽습니다.\n· 비행기 모드나 지하철에서도 끊김 없이 이어집니다.\n\n[귀로 듣는 TTS 오디오 성경]\n· TTS 낭독으로 성경 말씀을 들을 수 있습니다.\n· 가사형 리더 뷰에서 읽는 구절이 자동으로 따라오며 하이라이트됩니다.\n· 화면이 꺼져도 재생이 이어집니다.\n\n[하루 3장 성경통독]\n· 하루 3장 통독 목표와 달성률로 꾸준히 읽는 습관을 만듭니다.\n· 매일 '오늘의 말씀' 카드로 하루를 시작합니다.\n\n[눈이 편한 읽기]\n· 라이트·다크·세피아 3가지 테마.\n· 글자 크기를 150%까지 키워 편하게 읽습니다.\n\n[찾는 말씀 바로, 읽은 기록까지]\n· 성경 전체에서 원하는 말씀을 빠르게 검색합니다.\n· 읽은 기록을 남겨 어디까지 읽었는지 확인합니다.\n\n[광고 정책]\n· 흐름을 끊는 전면 광고는 없습니다.\n· 하단에만 작은 배너 광고가 표시됩니다.\n\n불필요한 기능과 과도한 광고에 지친 분들께, 말씀에만 집중할 수 있는 읽기 환경을 드립니다.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/B-rCVIhx7j9WpZcsi56J5bBEi3AF16DUNonm3u_FV-XO2rNgGWmZ7s76FgfO9CtFk902q5WsiAG-uIA_y1YITQ",
+        "https://play-lh.googleusercontent.com/HJuSak1SEHQeCjAr1328zdauWhIKn6wqTkEY12ptwTEFoBXMN6keoL1cjPwgNDiUdNm1PEfD5K3TYcc1fsMmVA",
+        "https://play-lh.googleusercontent.com/wCSl2oPQA8TazdBOFg6A10u3LG4J_ogCkHjrodvnmZlH8jjZd7ciLDqxNEhKz5_jEohbZ0zm5rDB0l0xPUJUfw",
+        "https://play-lh.googleusercontent.com/FHB2wpINL5d14ux8bNOHScz1c3fd3vMVAWPI8O8ZyfWiGNcd-Ddfn7iVU2gcUQokmb6-kkeL2Dva_VN608-APQ",
+        "https://play-lh.googleusercontent.com/duEtFBudDfbsTa8B33kNNffZ1j_cScXz0Jp7kX8-khzLszPUyMwC9a_S49WTnHgSm-T2nJcfD-YA2Mp0hoZjtg",
+        "https://play-lh.googleusercontent.com/WPZSMd9zbsoBajKScMf8vuLA8iXITz7bRwKKPZV27BR5BM20QjZRxF0dBcXudftwuItkIauKuJ0w8DKYPwBVHiM"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.alasfit.app",
+      "title": "알아서핏 - 다이어트 식단·체중 기록",
+      "released": "2026-11-28T09:24:23Z",
+      "icon": "https://play-lh.googleusercontent.com/sHtW0L2eZu3MZ5j7OCKTj8PYk3bkA6v0sfIOUDfkffY-u5XCgV_pmDmNr575rlQi6y3MAsqfvJ1hSU0qgfFeGwE",
+      "developer": "GJ Corp",
+      "description": "알아서핏은 매주 알아서 맞춰주는 칼로리 코치예요.\n\n대부분의 다이어트 앱은 공식으로 목표 칼로리를 한 번 정하고 끝나요. 하지만 사람마다 실제로 쓰는 에너지는 다르고, 살이 빠지면 필요한 양도 달라져요. 알아서핏은 기록한 체중 변화와 먹은 양으로 내 실제 소비 에너지를 계산하고, 매주 체크인 때 목표 칼로리를 다시 맞춰 드려요.\n\n■ 매주 알아서 조정되는 목표\n· 주간 체크인에서 평균 섭취량, 추세 체중 변화, 추정 소비량을 한눈에\n· 새 목표 칼로리와 단백질·탄수화물·지방 목표를 제안하고, 수락·유지·직접 조정 중에 선택\n· 왜 이렇게 바뀌었는지 숫자로 보여주는 코칭 리포트\n· 체중이 정체되면 원인과 방법을 안내하고, 다이어트 휴식(유지 기간)도 지원\n\n■ 쉽고 빠른 식사 기록\n· 식약처 식품영양성분 데이터베이스 기반 음식 검색\n· 편의점, 프랜차이즈 메뉴까지 약 30만 개 식품\n· 띄어쓰기 없이 입력해도, 입력 중이어도 알아서 찾아주는 검색\n· \"현미밥 1공기, 계란 2개\"처럼 문장으로 입력하면 한 번에 기록\n· 최근 먹은 음식, 자주 먹는 식사 저장으로 두 번 탭이면 끝\n· 아침·점심·저녁·간식 끼니별 기록, 같은 음식은 ×2, ×3으로 묶어서\n\n■ 영양을 한눈에\n· 남은 칼로리와 단백질, 탄수화물, 지방 진행 막대\n· 당류와 포화지방은 하루 권장 상한과 함께 표시\n· 자주 먹는 음식을 더 가벼운 음식으로 바꿔보는 제안\n\n■ 흔들리지 않는 체중 추세\n· 매일의 수분 변화를 걸러낸 추세선으로 진짜 변화를 확인\n· 목표 체중 도달 예상 시기\n· 섭취 칼로리 그래프와 목표 비교\n· 체지방률, 골격근량 추이와 근육 감소 알림\n· 근력운동·유산소 기록과 주간 운동 목표 달성률\n\n■ 꾸준함을 돕는 작은 장치\n· 연속 기록 스트릭과 이번 주 기록 현황\n· 오늘의 한 줄 코칭\n· 기록을 잊었을 때 알려주는 알림 (끌 수 있어요)\n\n■ 로그인 없이 바로 시작\n· 회원가입 없이 모든 기능을 쓸 수 있어요\n· 카카오나 구글로 로그인하면 여러 기기에서 기록이 동기화돼요\n· 광고 없음\n\n이 앱은 의학적 조언을 제공하지 않아요. 질환이 있거나 임신·수유 중이라면 먼저 전문가와 상담해 주세요.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/SZklMznYmUU-o7TSnkAJdH0my6GQr3QPf0S-_X1pnokcw3astrMsmpAOsiDNqeZ4cqF-I3AJTuFbVJ5KXv9pbQ",
+        "https://play-lh.googleusercontent.com/W1JR74r_gQWsV5k_5Z58PUwwDCUod0Nj2dZljR_Io5FYLqHWFlj-tseluhUV6_BG0JgPVLMBQqsJ3aRjrQeOWg",
+        "https://play-lh.googleusercontent.com/UWwZMWuqpiFYEy4IKLaisSmRRg60A9zuPLW1AIuaUerk1rPeBVQjnZw1NuGT_s3jF_G8Sr4nV4AnK9sqtZAy01Y",
+        "https://play-lh.googleusercontent.com/qAuI-3KMtsUwq7E6c3dxMSQKXW4vVfpj7Q2m7KVUW4T01PTXFNZ_rZNgAaK59F3cZNRSoz0lf8JvKn9Dsx5DmA",
+        "https://play-lh.googleusercontent.com/4SUMLyRiP93z0ZGuJTyndKUGqCI0rz4a9GlLAbsjU80vhsmQbYXSbSqx1TwoWFmuY3m8FQBPA-VbE2cMSKfmFA",
+        "https://play-lh.googleusercontent.com/AGYvl3ULCFpocMFkPfsI5ANu0AGkxqrytoSXfnr3Rx3qeMouZ2tfDbHJTWIc0csFYFigsdKlUTucN2y6K5Bx8Q"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "kr.freescience.app",
+      "title": "프리사이언스 - 3D 과학 실험실",
+      "released": "2026-11-28T06:52:09Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbEabm_6_HTbX4QedkgB6LZUyxTZgqgzE7zaRxdYPVnutL51MEvyhrRR3WRKVZ9xFOuF6LHcm4_i8GcR7adC916_sUCl3C4",
+      "developer": "BigJoy",
+      "description": "프리사이언스는 실측 자료와 전문 지식으로 만든 3D 과학 실험실 모음입니다.\n인체 해부학, 우주, 지구과학, 화학, 세포, 신경과학, 물리, 수학, 공학까지 38가지 과학 도구를 한 앱에서 가입 없이 무료로 씁니다.\n그림을 보기만 하는 것이 아니라, 진짜 관측·실험 자료와 과학 법칙의 식으로 계산한 3D 를 직접 돌리고, 나누고, 바꿔 보며 배웁니다.\n\n■ 3D 인체 해부학\n- 뼈·근육·신경·혈관·내장 4,064개 실측 3D 구조\n- 계통별로 켜고 끄기, 층별로 벗기기, 단면으로 잘라 보기\n- 전문 백과 2,278항목, 해부 그림 3,425장\n\n■ 실측 우주 3D\n- 가이아·HYG 관측 자료로 진짜 자리에 놓은 별 303만 개\n- 외계행성 6,424개, 소행성, 은하까지\n- 시간을 앞뒤로 돌려 천체의 움직임 보기, 우주 백과 402항목\n\n■ 실측 지구과학 3D\n- 실시간 지진(USGS)·화산 1,214곳·바람과 날씨를 3D 지구 위에\n- 10억 년 대륙 이동과 기후 변화를 NASA·NOAA 관측 자료로\n\n■ 화학 반응 3D 시뮬레이션\n- 시약 81가지를 섞으면 실제 열역학 자료(NBS·CODATA)로 계산한 반응이 3D 실험대에\n- 대표 실험 49가지, 적정·전기화학·반응 속도, 118개 원소 주기율표\n\n■ 3D 로켓 — 역사와 공학\n- 화약 로켓부터 V-2, 새턴 V, 우주왕복선, 누리호, 팰컨 9, 스타십까지 실측 치수 3D\n- 궤도 발사 기록 7,416회, 로켓 방정식·노즐·엔진 사이클을 공학 식으로 계산\n\n■ 33개 분야 3D 실험실\n물리 · 세포·분자생물학 · 신경과학 · 생리·의학 · 고생물·진화 · 생물 다양성 · 생태학 · 생화학 · 발생생물학 · 미생물학·면역학 · 조직학·병리학 · 약학 · 심리학·인지과학 · 농학·식품과학 · 분자 화학 · 물리화학 · 무기화학 · 분석화학 · 재료과학 · 화학공학 · 대기·해양 과학 · 지질학 · 환경과학 · 천체물리 · 원자력·방사선 · 공학 · 생명공학·의공학 · 수학 · 통계학 · 컴퓨터과학 · 과학의 방법 · 과학철학\n- 모두 합쳐 3D 체험 854가지, 눌러서 설명을 여는 부분 8천 곳 이상\n- 장면마다 대학 교재 수준 해설과, 신뢰할 수 있는 채널의 참고 영상 2,700편 이상\n- 예) DNA·단백질은 RCSB PDB 실제 원자 좌표로, 활동 전위는 호지킨-헉슬리 방정식으로, 티라노사우루스는 스미스소니언 실물 화석 스캔으로\n\n■ 이런 분께\n- 교과서 그림만으로는 이해가 안 되는 중·고등학생\n- 전공 공부를 눈으로 확인하고 싶은 대학생\n- 수업 화면으로 쓰고 싶은 선생님\n- 과학이 궁금한 누구나\n\n■ 찾기\n- 모든 분야를 한 번에 찾기: 「크렙스 회로」, 「판구조론」, 「푸리에 변환」처럼 낱말 하나로 바로 그 장면으로\n- 초성으로도 찾을 수 있습니다\n\n■ 이렇게 운영합니다\n- 가입·로그인 없음, 광고 없음, 무료\n- 개인 식별 정보를 받지 않습니다\n- 해설은 교재·논문·공식 기관 자료를 바탕으로 AI가 쓰고 다른 AI가 수치·인용을 다시 대조했습니다. 틀린 곳은 화면의 「틀린 곳 알리기」로 알려 주시면 고칩니다.\n- 의학·약학 내용은 공부용이며 진단이나 처방을 대신하지 않습니다.\n\n3D 화면이 많아 와이파이와 최신 크롬에서 가장 부드럽게 동작합니다.\n\n웹: https://freescience.kr\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYDnh_KEvjt2KXbJ6JRfmMFb5b_N81Z8ANxS2HK2St4EdwSUZjMjPLkZmATp5pnIdGdnt2tM7r5XJyTgxklx-SDHqyoa4wU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbOpl1gST4ffM0vtJcJuBx2UlMKE62cw_uJIgEvv8mGBm1D_8yGH__7x8mB1-ExOxQ8snkftv9MRQvuCIoG-rqHrhli7g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbwZRDvyqe-J02Ic7A8LlQ4vCPr5t-TnuNQpZ0oYb_QHt0ZetWRj7po5M6uPyqC5szyoKRs-jQhLq-Fm5NGrWbxEGcECpI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYfly2Zpoeop2Lu8bR3RNrKPbOG7mLAtGcyxn8mNkx3MY88LXpzRVl1dzPzL0WvlAUsCB-tQlXyBqGmxC1i6OsdYh8ESQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphantp7oFax9_NeG3gCPEqUGaLXhtzNe6ZzpgamUNzwpPug18NK5mn045WmIVzH-W83a0x8PdoPYE7HrdncxNKR3Asqteg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbMW5c-iNLSvFQMYmsTMGWj4J3W_QY6VZR-E12bT9XaIVTkKKeufX7TagyCX4VfJRD93f6Fov3J9UVkG_3kIcQlxbiy6RQ"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.shutternote.app",
+      "title": "셔터노트-필름카메라 시뮬레이터",
+      "released": "2026-11-28T06:47:41Z",
+      "icon": "https://play-lh.googleusercontent.com/jbkZ9sUdWtRrqVql-1ZtnFuu_3UPofQO0EukbtCayVa6eskgElqcq_IQOVUWK3kczjQaIN9Lzc2ACqkKYlb0S9E",
+      "developer": "KB STUDIO",
+      "description": "필름 한 롤에 담긴 장면과 촬영 과정을 기록하세요.\n\nShutterNote는 필름카메라 촬영을 돕는 앱입니다. 촬영 전 노출에 따른 밝기와 구도를 살펴보고, 촬영한 장면을 롤과 컷별로 정리할 수 있습니다. 현상 후에는 필름 스캔본을 연결해 촬영 당시의 기록과 함께 비교해 보세요.\n\n■ 수동 노출 프리뷰\nISO, 조리개, 셔터속도를 직접 선택하고 설정에 따른 밝기 변화를 확인하세요. 노출 효과를 반영한 사진을 촬영하고 저장할 수 있습니다.\n\n■ 화각 프리뷰\n기본 화각과 35mm·40mm·50mm 환산 화각을 선택해 구도를 살펴보세요.\n\n■ 중앙 피사체 거리 측정\n지원 기기에서 화면 중앙의 피사체까지 거리를 확인하세요. 측정이 어려운 상황에는 재측정을 위한 안내를 표시합니다.\n\n■ 롤과 컷별 필름 노트\n필름 롤을 만들고 사진, 촬영 설정, 촬영 일시와 메모를 컷별로 기록하세요. 위치 권한을 허용하면 촬영 장소를 기록할 수 있고, 지도에서 위치를 직접 추가하거나 수정할 수도 있습니다.\n\n■ 필름 색감 보정과 원본 비교\n앱에서 촬영한 사진에 필름별 색감과 입자 보정을 적용하고 원본과 비교하세요. 원하는 결과를 갤러리에 저장할 수 있습니다.\n\n■ 필름 스캔본 연결\n현상한 필름의 스캔 사진을 해당 컷에 연결하세요. 노트 사진과 나란히 비교하거나 확대해 살펴볼 수 있습니다.\n\n■ 롤 사진 ZIP 내보내기\n롤에 보관한 촬영 사진을 ZIP으로 내보내 PC에서도 확인하세요. ZIP에는 촬영 사진이 포함되며, 메모·위치·연결한 스캔본을 포함한 전체 기록 백업은 제공하지 않습니다.\n\n■ 네 가지 언어 지원\n한국어, 영어, 일본어, 프랑스어를 지원합니다.\n\n사용 안내\n• 노출·화각 프리뷰와 필름 보정은 촬영 참고용이며, 실제 필름 촬영·현상·스캔 결과와 다를 수 있습니다.\n• 스마트폰의 조리개와 렌즈 특성에 따른 심도·보케를 재현하지 않습니다.\n• 거리 측정에는 ARCore 및 Depth 지원 기기가 필요하며, 조명과 피사체 상태에 따라 측정이 제한될 수 있습니다.\n• 위치 기록은 선택사항이며, 온라인 지도 표시에는 인터넷 연결이 필요합니다.\n• 앱 내부 사진과 노트는 앱 삭제 또는 데이터 초기화 시 삭제되므로 필요한 사진은 미리 저장하거나 내보내 주세요.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/61G7Z40O8pIOid4k66mp9szVlE1rwEI3j4f7ZXQq29ncWGwqwyZx2HucHaWJdDGVXYQ0fd7KRnflhZEKZhudjw",
+        "https://play-lh.googleusercontent.com/n0CdOPueP6uMa9to6L3AVPP9gftuz4J4ADyoVDrEj5Rl5qROQ19nrc53ZKs4A-7kUgGD74i7s51EpzZVRevEuw",
+        "https://play-lh.googleusercontent.com/iY4VRzRgPDuGHFEm8oTz8T23w0bEfBeaBGegGpNc5va2Nd34dU7mCSmtARoG2U4lofREd8l4Yps69t3l_LNRP_4",
+        "https://play-lh.googleusercontent.com/ZMw7IOtvplgp197UIEPyvDrvz6r8hxI3P2HMFkiJdIWKl_GZZXZOuPDqRlFTaVUZO7f3PJP0M7sIIm30MWtMwg"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.worldno1.lumisleep",
+      "title": "LumiSleep - 루미슬립 호흡 수면 사운드",
+      "released": "2026-11-27T14:17:50Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbY-0-vVKuEtWz6R7wQhlyLvn4U6A3jXQisjTXJwuYIcKc8999c133Sv-w8bM1RUkkc4GrNKxkoQEd0doP2glReCrhtgjA",
+      "developer": "aiHaejwo",
+      "description": "하루의 긴장을 내려놓고 깊은 밤의 평온을 만나보세요.\n\nLumiSleep(루미슬립)은 별빛 여우 루미와 함께하는 시각·햅틱 가이드 호흡과 4채널 오프라인 수면 사운드 믹서를 제공하는 밤 전용 힐링 앱입니다.\n\n[주요 기능]\n• 3종 과학적 호흡 프로토콜\n 4-7-8 수면 호흡, 4-4-4-4 박스 호흡, 4-2-6 진정 호흡을 빛나는 호흡 오브와 부드러운 햅틱 리듬으로 눈을 감고도 따라 할 수 있습니다.\n• 4채널 오프라인 수면 사운드 믹서\n 빗소리, 밤바다 파도, 숲속 바람, 싱잉볼 4가지 사운드를 원하는 볼륨 비율로 조합하고 프리셋으로 바로 실행하세요. 비행기 모드에서도 완벽히 재생됩니다.\n• 자동 페이드아웃 슬립 타이머\n 10분~60분 슬립 타이머를 설정하면 잠든 뒤 사운드가 부드럽게 자동 종료됩니다.\n• 수면 & 기분 일지 + 루미 갤러리\n 매일 밤의 기분과 짧은 메모를 기록하고, 평온한 습관이 쌓일수록 별빛 여우 루미의 일러스트를 모아보세요.\n\n[개인정보 보호]\n모든 수면 일지와 호흡 기록은 사용자 기기에만 저장되며 외부로 전송되지 않습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbFsG7XbXiLRn2cq5eKQrS8xAxm_IbyeDQGqrO8dPiQbR05lZOtHA0FuR11dwyyofkkffMj9Ybmyxvz03C5538yN8EwwWtP",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaOKi6c7qVWeaa1ykpDpTNDR4ymsrTjWkf6vxqt9EYW2yY4ULDynnfuDMt-ejsreCCLMMIFoifuQgvgXEP9nvEpAhMkHM-z",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYB5S94-Tkxa0WIKe4XQh4lz2PYeXHqieIfTmKqQx68c38PWaebV-kCkIcOyhP462JpPubJcqiUiP8kzo3pb7ie1o4bCq8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbCz3QAVBrN-7izmawkHBYHYjWjEhDRt8MsRf9Kr9EZ-9RZB7Mhwn2EmlbR4G4YSAwh6_G6H3bADr-glln579KkLPlege0"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.worldno1.pomocat",
+      "title": "PomoCat - 포모캣 뽀모도로 집중 타이머",
+      "released": "2026-11-27T14:16:31Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbY1xGuu9ku5TFHbjcXgXnUz3Nz4MWMLM1AqUHkJbc14Qyix2CS_0zwOVRdcWTzPE0cZ2ddRVlCSLQNsZzHrogT3h9ZBpU",
+      "developer": "aiHaejwo",
+      "description": "공부·업무·독서에 완전히 몰입하는 시간, 학자 고양이 노리와 함께하세요!\n\nPomoCat(포모캣)은 눈이 편안한 트와일라잇 감성 UI에 정확한 뽀모도로 타이머와 오프라인 앰비언트 사운드 스튜디오를 결합한 집중 전용 앱입니다.\n\n[주요 기능]\n• 백그라운드에서도 정확한 뽀모도로 타이머\n 집중(25분) · 짧은 휴식(5분) · 긴 휴식(15분)을 자유롭게 커스터마이징하고, 화면을 꺼두어도 정확한 완료 알림을 제공합니다.\n• 오프라인 앰비언트 사운드 스튜디오\n 빗소리, 모닥불, 브라운 노이즈를 인터넷 연결 없이 백그라운드에서 부드럽게 재생할 수 있습니다.\n• 태그별 집중 기록 & 주간 리포트\n 공부, 코딩, 독서, 업무 등 태그별 집중 시간과 7일 차트, 연속 집중 스트릭을 한눈에 확인하세요.\n• 고양이 노리 스튜디오 & 깔끔한 다크 테마\n 집중할 때 함께 공부하고 완료 시 축하해 주는 3D 고양이 노리가 몰입 습관을 응원합니다.\n\n[개인정보 보호]\n모든 집중 기록은 기기 내부에만 안전하게 저장되며, 회원가입 없이 즉시 사용할 수 있습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ4iriOidKJXAhT1OibHxQPV1zFgrjz4fhLviHRo-wjSwMsCIa7amMpB5ecuYbIxlJeAA8ut14cPUAGwj51Q_iWmagtWKpu",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbryndG8FFhfNNNsN0k4d5SUbWX8pxScPDWTAi3i-kRUTsnZgjAIpxTBJgRmWdl1eOIuV_Ze_AiMOC408RPeOeS5wRo8bk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaPop30CCwFUFu8wA9KFRlo9idGA7upkOoY5snUqnmRU5lIpabLd0V86McKSuKmRnqu_2Orx44OZsOIztO72RGEJsmlDA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYVYouhRu6lLBY5swJ1bcbs7vHGL8_DlLLiRXzlBervvK5vQ1IMgwHgjZ35yQc9Rfewg1mGwR-UsikWzd9D0I_NSXet-u6b"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.worldno1.aquabuddy",
+      "title": "AquaBuddy - 아쿠아버디 수분 섭취 알림",
+      "released": "2026-11-27T14:11:37Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbDHOUYi_MXPApxjvCdmz5WLyP9vFH01UzerksBIaxO6EAMtmG-0OMrXAYnl5VdATq7K-kyChQyP43ARBXB0wTYD3IKuaM",
+      "developer": "aiHaejwo",
+      "description": "매일 물 마시기, 수달 모찌와 함께라면 즐거워집니다!\n\nAquaBuddy(아쿠아버디)는 회원가입이나 복잡한 설정 없이 터치 한 번으로 하루 수분 섭취량을 기록하고 건강한 물 마시기 습관을 만들어 주는 100% 오프라인 수분 트래커입니다.\n\n[주요 기능]\n• 원터치 수분 기록 & 실시간 물결 탱크\n +250ml, +350ml, +500ml 및 직접 입력으로 물·커피·차·주스·탄산수 등 음료별 수분 계수를 자동 반영합니다.\n• 맞춤형 스마트 수분 목표 계산기\n 체중, 활동량, 날씨(기후)를 바탕으로 나에게 딱 맞는 하루 권장 수분 섭취량을 자동 산출합니다.\n• 로컬 스마트 알림 리마인더\n 기상·취침 시간과 원하는 간격(30분~180분)에 맞춰 부드러운 로컬 푸시 알림을 보내드립니다.\n• 주간 리포트 & 연속 달성 스트릭\n 7일 수분 그래프, 연속 목표 달성 기록, 요약 카드 공유 기능으로 성취감을 이어가세요.\n• 모찌 옷장 & 귀여운 수달 반응\n 물을 마실수록 기뻐하는 3D 수달 모찌와 다양한 코스튬으로 매일 즐겁게 수분을 챙기세요.\n\n[개인정보 보호]\n모든 수분 기록과 설정은 오직 사용자 기기 내부에만 저장되며, 별도의 회원가입이나 외부 서버 전송이 없습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYbsOx-z2QDz2Q-NRLVrgtdKz4wQ4YrnxqqUW8c1BexZeUmxW3qNrlRtHSjCGSQsSwYi_tVRNe_y8ydANkHzgwnQ4IKMzI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb-O4kaMm6Lw4GZSf7ZB8yWKQtxdtrwhohKvNPZLT6UO9N-r55lm3Q2r8TuV8xtfaUnYdm37RbwnttjdX5gYZrq3x-hmoo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaPRm-r6Netz5l4tHI8db9mxOkt83SOBEVb7y7PEBwsvI0MjsEB1162NJUAxPNrQL1UyW7MjvzBs3cmqGpN0Tw876Jfmcs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZsr9xJ0PBLruoYndMwW3HlPea_8RduLmlFsmAdy9vUF_RndgK_Q2GsGjnSfDTk2D26o650iORYm7eADRg4bWQH2tbMP2A"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "kr.co.geugeo.moduviewer",
+      "title": "모두뷰어 - 한글·PDF·오피스 파일 뷰어",
+      "released": "2026-11-27T11:29:12Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaY2-MyZo2XQhbYWtQOFwy-YdHkowgcp0lzfKUCiBf9uF1B-vfstO0shDBhC19urqmFBJSWaE2TRzA0_ndLOJVzW7w7n08i",
+      "developer": "BigJoy",
+      "description": "카톡으로 받은 파일을 열 때마다 광고를 봐야 했나요?\n모두뷰어는 한글·PDF·워드·엑셀·압축 파일까지 앱 하나로, 광고 없이 무료로 바로 보여 줍니다.\n\n■ 광고 없음 · 무료 · 가입 없음\n- 광고, 팝업, 유료 결제 유도가 없습니다.\n- 회원 가입이나 로그인 없이 설치하고 바로 씁니다.\n\n■ 카톡 파일을 바로\n- 카톡(또는 다른 앱)에서 파일 「열기」 → 「모두뷰어」를 고르면 바로 열립니다.\n- 「항상」을 누르면 다음부터는 고르지 않아도 모두뷰어로 열립니다.\n- 「공유」 → 「모두뷰어」로 보내도 됩니다.\n- 최근에 본 파일은 첫 화면에서 다시 열 수 있습니다.\n\n■ 보는 것 말고도\n- 문서 안 글자 찾기 (한글·PDF·워드·글), 글자를 길게 눌러 복사\n- 쪽 미리보기·목차·쪽 번호로 바로 이동\n- 펜·형광펜·글로 메모하고, 메모 넣은 PDF로 저장\n- PDF로 저장, 다른 앱으로 보내기, 인쇄\n- 압축 파일 전체 풀기 (고른 폴더에 그대로)\n- 확대·축소, 전체 화면, 글자 크게, 문서 어둡게 보기\n\n■ 이런 파일을 열 수 있어요\n- 한글: HWP, HWPX, HML (옛 한글 파일 포함)\n- 한컴 한셀·한쇼: CELL, SHOW\n- PDF\n- 오피스: 워드(DOCX·DOC), 엑셀(XLSX·XLS), 파워포인트(PPTX·PPT), ODT·ODS·ODP, RTF, XPS\n- 압축: ZIP, 7Z, RAR, ALZ, EGG, TAR — 압축을 풀지 않고 안의 파일을 바로 열어 봅니다\n- 사진: JPG, PNG, GIF, WEBP, HEIC, TIFF, BMP, PSD, EMF 등\n- 영상·음악: MP4, WEBM, MKV, MP3, M4A, WAV, FLAC 등 (휴대폰이 지원하는 형식)\n- 연락처(VCF)·일정(ICS), 전자책(EPUB)·메일(EML)\n- 도면: DXF (DWG 는 미리보기 그림)\n- 아이폰 Pages·Numbers·Keynote (미리보기)\n- 글·코드: TXT, CSV, JSON, XML, MD 등\n- 수백 MB 큰 파일도 통째로 읽지 않고 필요한 부분만 읽어 빠르게 엽니다.\n\n■ 파일은 내 폰 안에서만\n- 모두뷰어에는 인터넷 권한이 아예 없습니다. 여는 파일이 폰 밖으로 나갈 길 자체가 없습니다.\n- 개인정보를 수집하지 않고, 광고·분석 도구도 넣지 않았습니다.\n\n같은 모두뷰어를 PC(윈도우)용으로도 무료로 받을 수 있습니다: geugeo.co.kr\n\n문의: thegamsakr@gmail.com\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZdawjBZseXxg4mVSSx_56WKGbiBtERk5X1PVFbeef5RdjZf5eSG3OgYgnPX6XydpOHRij64WHVsPZt2VRBU6u_tAyA7A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZgAmfqXFgRyo8DfZCfCm7sR3YC24sYoolf3m4DmpOSHYdRKZf808H4jJUgbbkIjMCfYwPDJfIprix2Ud3ylX3cl9kCsqE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ87iFnThSK--3hZJqxUWM0nderkfmQwu9bilb-CMK4y6tRAJueuCQdL6i-lqSdY160fJbCrEtNYXfCdNWD7xEyhOIVAAzW",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYwwl6G9MjAH1VIzRq6rbWcwEZ0Fn2hlhRn1xy6Qb8pSpPCRIqdx9jwr4Bfn1ChkCMv1dMSZ4EjYx2YXePO2ywGg253wC4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha42F5OL3kUJJiBdfEcw41BsUO4j_kGrWMSR_GNd0j2WTc1eHXHN59wYpthIRHC49VoEUSTHZOzp46TcTUzA2LUG_q04Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYQae9VN39XCoZXMY2vwhW_i4_d-BRZpHsoRhf7SQCxKUN1E_pQeaF_nTTSsBH4UIsGJf9W48EvcZDUQHFA_zwcaocy-Lg"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "net.gamebitapp.janggicamp",
+      "title": "잠금화면 장기훈련소 - 외통, 장군 묘수풀이",
+      "released": "2026-11-27T08:37:20Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphahhtJ4L-F3oUw2oUN_Kb86IAC55myUS27pYGPiy-W3QHsZRuyILAsxu2J3zj9Wh3oBo9PVZ2DXvsrKm1F0uxpeARvUCw",
+      "developer": "Yessi · WellBit",
+      "description": "폰을 켜면 잠금화면에 장기 묘수풀이가 기다리고 있어요.\n앱을 찾아 열 필요 없이, 그 자리에서 외통 문제들을 풀어 보세요.\n\n♟️ 잠금화면에서 바로 묘수풀이\n화면을 켜면 풀던 문제가 바로 떠 있어요.\n버스를 기다리는 1분에도 외통 한 번 부를 수 있어요.\n\n🎯 정해진 수 안에 외통\n1수 외통부터 5수 외통까지, 매 수 장군을 부르며 궁을 몰아붙여요.\n정해진 수 안에 외통을 부르는 그 한 수를 찾아보세요.\n\n🎁 3,000개의 묘수풀이가 100% 무료\n입문, 중수,고수 1,000문제씩, 3,000문제를 모두 무료로 풀 수 있어요.\n돈을 내야 열리는 문제는 하나도 없어요.\n\n📈 풀수록 내 실력에 맞춰지는 문제\n처음에 입문, 중수, 고수 중에 고르거나, 세 문제를 풀어 실력을 정해요.\n풀 때마다 레이팅이 오르내리고, 다음 문제가 그 실력에 맞춰 나와요.\n\n🔍 틀린 이유까지 그림으로\n틀린 수를 두면 '왜 틀렸나'에서 한이 어떻게 빠져나가는지 장기판 위에 그려 보여 줘요. '위험 보기'를 누르면 한이 노리는 외통 수도 미리 볼 수 있어요.\n\n📊 약한 유형만 모아 집중 훈련\n기록에서 유형마다 성공률을 보고, 가장 약한 유형을 알려 드려요.\n집중 팩을 고르면 그 유형 문제만 나와요.\n\n🪵 내 손에 맞는 장기판\n장기판은 원목 · 한지 · 밤 서재, 말 글자는 한자 · 한글 중에 골라요.\n말 놓는 소리도 원목 · 조약돌 · 펠트 중에서 고를 수 있어요.\n\n☕ 시간 제한 없이 편안하게\n제한 시간이 없으니 서두를 일도 없어요.\n한 수만 두고 나가도, 다음에 켜면 그 문제에서 이어져요.\n\n📌 이런 것도 할 수 있어요\n• 막히면 힌트를 두 번까지 받을 수 있어요. 처음엔 부를 수 있는 장군 수를, 다음엔 움직일 말을 알려 줘요.\n• 문제를 풀고 나면 외통까지의 수순을 한 수씩 되짚어 볼 수 있어요.\n• 기보 표기를 켜고 풀 수도 있어요.\n• 말은 눌러서 두거나 끌어서 둘 수 있어요.\n• 연달아 맞히면 연승이 쌓여요.\n• 소리 크기와 진동은 설정에서 조절하고, 잠금화면은 잠시 꺼 둘 수도 있어요.\n• 바라는 점이 있으면 설정의 의견 보내기로 알려 주세요.\n\n폰을 켤 때마다 외통 한 번. 잠금화면 장기훈련소에서 수읽기를 다져 보세요.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY8RM9QaFmQY-Wqr6XfP6VVg0SmF3sTLxhFdzhM2c5BXXst_1dEbbV_5CbZUEFkN1G_pZ2czJ19p_5ZBDr4Cvu2K-F53fs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYxH5I8hYp4AxrXb7OQ4xrO_YESJKrKrFniq07E51cX73mG9LrtOcp-p3Vmr-uaJ6ZbOYW9Q7ZTAWwrtJcn79B_pyszeT4e",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbKcCby5NwaVTM-A9JOMS1ebhGFUFxiQJEYewZTNqAqxSQxKZUf6H8ddLY6vqzwiJYMt-s0jqzBWDcunw8nGQ5UmctNd5lq",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbrQlGxtjGOEyItkvpDvWf4jgVRS8OI75Ebem5xzAEYjdZrbMIfq9I7EVdAp3UX9av2yrPTWXC68CTEn4xMp66Sk70GdtY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbv8iY6v8ckcZrIEVrppGs2FeuuhTjzFU-_n3ijSejY80NQbbTBWxmBlskyWrDJc2troHpaebQeGiuydjesNnoc8l5FFA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZsGfSg3OwzHDMNXzZ1GkYP8PCbEbeEoqlmpAVegJKZP6wkmhwqzubQPLp8NSEyEiQgSwFboQot7CubqrM4YmR57Fm2Zs0"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.dduldduck.sabok",
+      "title": "사회복지사 1급 기출문제 CBT 해설",
+      "released": "2026-11-27T08:03:04Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbt6AtPIWMuricp28IKe10rH-RS57PwIH2KZrx6NtMJP6TdEhIyV_fnHpe3ptJxxn6du3b5YUQfpUEj4DQDBvllwAARmoJd",
+      "developer": "DDULDDUCK",
+      "description": "※ 본 앱은 정부기관이 아닌 개인이 개발한 학습 앱으로, 한국산업인력공단·보건복지부 등 어떤 정부기관도 대표하지 않으며 제휴 관계가 없습니다. 시험 일정·접수 등 공식 정보는 아래 출처에서 확인하세요.\n\n사회복지사 1급 합격을 위한 기출문제 앱! 2015년 제13회부터 2026년 제24회까지 12개 회차, 2,400문항을 전 문항 해설과 함께 담았습니다.\n\n- 회차별 기출학습: 1·2·3교시 200문항을 실제 시험지 순서 그대로\n- 과목 바로가기: 8과목(인간행동과 사회환경 ~ 사회복지법제론) 원하는 과목으로 바로 이동\n- CBT 모의고사: 1교시·2교시·3교시 또는 전체를 골라 실제 시험처럼 시간 재고 풀기\n- 과목별 과락(40%)·합격(60%) 기준으로 채점\n- ㄱ·ㄴ·ㄷ 제시문을 시험지처럼 상자로 구분해 표시\n- 복수정답·전항정답 문항까지 최종정답 기준으로 반영\n- 전 문항 해설 수록 (법령 개정 문항은 출제 당시 기준과 현행 규정을 함께 안내)\n- 오답노트·즐겨찾기로 틀린 문제만 반복 학습\n\n[출처 · 공식 정보]\n- 사회복지사 1급 시험 공식 안내 (한국산업인력공단 Q-Net): https://www.q-net.or.kr/man001.do?gSite=L&gId=52\n- 기출문제 원본 내려받기 (Q-Net): https://www.q-net.or.kr/cst003.do?id=cst00309\n- 사회복지사 자격 제도 (보건복지부): https://www.mohw.go.kr\n본 앱의 기출문제와 정답은 한국산업인력공단이 공공누리 제1유형으로 개방한 사회복지사 1급 시험문제 및 최종정답을 이용하였습니다. 해설은 앱 자체 작성으로 공단의 공식 해설이 아닙니다.\n본 앱은 한국산업인력공단, 보건복지부, 한국사회복지사협회와 관련이 없는 개인 개발 학습 앱입니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZkFuKGvHxZKwXeWtD-s_gs5tsWjgphi0DEnaM5R4cOSrg8FaIeczNDx-7P-LnmnmHrVjSzaPIWmfqn_PfUtqD7rWjtQxiK",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb9fSaDRao-3QJsrtEJPYIMymB62a3ajgeZ_bENTXWO0kdaZFmmERx48akL8-MVU3xIzHdQAGJjVKWGEHKcn9rqPOnd8ek",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphapZJu7l8_yZLKaGHx009CFFg-VcjSsEjDR5iYoGXM6jfQfela1ODQJUr_BsjObG9JzG4qPIiFjDTOVeXNBvGaQzonmz-oE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYhboWfOsU1bNx3XS5zlIcm283Yr7YF5a27Eu1Yk1koBlTreXcvOR88kJ5BZdypkCKDFVozNkf3OBIhM55Q7U9jjji6ZAE"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.cafe24.ec.plusgreenproducer",
+      "title": "워크웨어, 작업복, 유니폼 쇼핑몰 - 워크랜드",
+      "released": "2026-11-27T04:20:07Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha_5-Ed0D8qmsWU3iOkdJAJLt7LkavlTd6DWa46f3WhopJVlluTGOrp78Dolg2pLXLNR35I1w38MQpwCQbUNVNybZJ219M",
+      "developer": "cafe24 PRO 3",
+      "description": "Use the mobile app to enjoy features optimized for mobile devices and access exclusive special offers.\n\nMain features:\n\nEnjoy exclusive coupons and discounts\n\nUse automatic login\n\nCheck and track your orders\n\nManage your shopping cart and shipping info\n\nReceive store notifications\n\nAccess social media channels\n\nContact Customer Service",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphajl0Co5cVJBg9p0FCocmAgP8XgYerxXJI6hS9FtUD7H1DgUktLNdN63n2JBmAWFgkwAtGIALSNXqC4wDqcPkVx5ydRFIJz",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZAh5gu_vs2BRJvcYC4hTQHxyEJONSm1bCE8_7KiUT6KM7TT3z9p1x3IDtwicJ87XGVkDraW2_VRTC5nunGiUQ7BwoRftc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZG6RauFjmjNF8AZl4_fuPXZJVmIpoGK0R_xR091SDwSxUb0ElglPu5Ue99SrxoM93t78NSKH0l1UAesShxqM8aYcRglw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY1nn6SogBIfqQ7FVHbKcfh9aGLiOBGhLw-Vw4oHWWUFip0jwuXqa_YFjbcFjpjQRTE2eEZlLPEGpR5Hg8WojWGHCAjHN5M",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYMZk7fCnj0IuKoGL3KcmkMc-XE2OHzE-VHxmsWpfnOYvpL1MOK9-nrsEfoh8WA9RTAIEpl7MuqL5eSgffJJ_qsi1-Mde8H"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.garii.formom",
+      "title": "엄마에게 - 가족과 함께하는 기억 놀이",
+      "released": "2026-11-27T04:07:12Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha0xZmRxHtbrZqYl8WFAoB8z776CQpRl3Ot2MHioSwxjMMsJymZ7BTOY-nRQeKKI-PMuOVseaiDpfviFt4lza23fVULk_U",
+      "developer": "lalastudio",
+      "description": "어머니께서 치매를 앓게 되셨습니다. 엄마와 함께할 수 있는 놀이를 만들고 싶었습니다. 익숙한 얼굴을 보고, 이름을 불러 보고, 천천히 무언가를 함께해 보는 시간을 담고 싶었습니다.\n\n그래서 우리 가족의 얼굴과 이름을 놀이에 넣었습니다. 가족 사진을 보며 누구인지 찾아보고, 이름 글자를 하나씩 이어 보고, 생일과 전화번호를 떠올려 봅니다. 늘 가까이 있던 사람들과 일상의 작은 것들이 놀이의 재료가 됩니다.\n\n처음에는 우리 엄마 한 사람을 생각하며 만들었습니다. 이 작은 선물이 다른 가족에게도 함께 놀고 이야기할 계기가 되기를 바랍니다.\n\n엄마에게 건네는 작은 선물, 포맘.\n\n■ 놀이 네 가지\n• 가족 찾기: 큰 가족 사진을 보고 누구인지, 태어난 해와 생일을 골라요. 하루 5문제까지.\n• 이름 잇기: \"아들 → 민 → 수\"처럼 호칭과 이름 글자를 차례로 이어요.\n• 전화번호: 가족 번호를 보고 따라 누르거나, 가리고 떠올려 봐요. 실제로 전화는 걸리지 않아요.\n• 함께 놀아요: 엄마·아빠 그림이나 가족 얼굴이 하나씩 나오고, 사라지면 순서대로 눌러요. 하나부터 천천히 늘어나요.\n\n■ 엄마의 속도로\n• 그림과 단추를 크게 만들었어요. 홈 한 화면에 놀이 네 개가 다 보여요.\n• 설명은 목소리로 들려 드리고, '안내 다시 듣기'로 몇 번이든 다시 들을 수 있어요.\n• 시간 제한이 없어요. 틀려도 괜찮고, 몇 번이든 다시 해도 괜찮아요.\n• 정해 둔 시각에 \"게임할 시간입니다\" 하고 알려 드려요. 앱을 꺼 두어도 휴대폰이 알려 드려요.\n\n■ 가족 사진은 휴대폰에만\n• 가족 사진·이름·전화번호·생일은 이 휴대폰에만 저장돼요. 서버로 보내지 않아요.\n• 사진은 앱 안에서 작게 다시 만들어, 사진 속 위치 같은 정보를 지워요.\n\n■ 알아 두세요\n• 놀이 점수는 함께 즐긴 기록일 뿐, 검사나 진단이 아니에요. 치료나 예방 효과를 약속하지 않아요.\n• 혼자 해 보셔도 좋고, 아들이나 딸이 옆에 앉아 함께 눌러도 좋아요.\n\n■ 요금\n처음 7일은 무료예요. 그 뒤로는 1,000원을 한 번만 내시면 계속 놀 수 있어요. 다달이 나가는 돈은 없고, 처음부터 광고도 없어요.\n\n라라스튜디오가 만들었어요.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaTXdIhiEDKWVswk556B1th6EWzytmSfnXF0xNFECN6uO9iHo3aW07pYCYOUY3VyHmnjRklJmPMEO5kNKWFbamiIKpHtpg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbFFEykXJx60sVU6leFa4eYKkEcH2FhZ5eXxHCIOfNlOOfN_9kvp_KnJ61oYfe4TrxKYesYgngSUq09fYKGWPWEVFUlkBE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb66xtBvQQ0qGyv6GzJIwCmkuD9E7CWO3fe30ZDhkSdOt-BSzqYYBAIKBqzW5w3gSybHGCX6XqRN6-xSZ6_fgoZ1ehpGeY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbsbwiri_hfjNvTUgQNaZLWWnChq67sWm8lzedM2C2IshUjeW4koa6cZnXrnMIABQSG37ukcfgivVN_Cfo71YctcfqDKkp5",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphauJoQ5Z8imht0ZvmoDAUe2hQ_U626UvLt1Cg4iwU9Ac0pM0d6MspQLvXFZxZeh1qMC7VTdp67ynP61Phl9uubpcdoVBJI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaMfirIjD7hps7Aa6MUZiTZ2vQnsXHnsEahYAiKQA6UVRFp64YnTn8EBoq9vWMH12d1F83mcTw6WrXPeiJg03n-zB_qTlY"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.habitmonster.photosok",
+      "title": "사진집사 - 사진 용량 줄이기·증명사진",
+      "released": "2026-11-27T03:34:29Z",
+      "icon": "https://play-lh.googleusercontent.com/Ga5SLcvZjl1o6DltHiJjVgaojpQ17J6_wOY4R9jYXy37xd9xrzcbp3kK6wHiRROESk5dEWdpDbeOpOBCS8-JMg",
+      "developer": "별뭉치 스튜디오",
+      "description": "제출할 사진이 너무 커서 안 올라가나요? 사진집사가 원하는 용량으로 딱 맞춰 드려요.\n\n■ 원하는 용량으로 딱\n100KB, 200KB, 500KB, 1MB 중에 고르거나 직접 입력하면 그 이하로 맞춰요. 여러 장도 한 번에 줄이고, 원본 사진은 그대로 남아요.\n\n■ 증명사진 규격\n자격증 반명함(3×4cm), 증명사진(2.5×3.5cm), 여권·신분증(3.5×4.5cm) 규격에 맞춰 얼굴 기준으로 자동으로 잘라요.\n· 얼굴 맞춰 찍기: 점선 안에 얼굴을 맞추면 초록색으로 알려줘요.\n· 배경색 바꾸기(자격증·이력서용)\n· 인화용 한 장: 4×6, 5×7, A4 용지에 여러 장을 실제 크기로 배치해요.\n※ 제출 전에 제출처 안내를 꼭 확인해 주세요. 여권 사진은 보정이 금지라 배경 바꾸기와 보정 기능은 막혀 있어요.\n\n■ 공간 확보\n갤러리의 큰 사진을 줄이고, 비슷한 사진을 모아 한 장만 남겨요. 원본은 휴지통으로 가서 30일 동안 되살릴 수 있어요.\n\n■ 꾸미기와 편집\n· 필터와 효과: 필터, 직접 조절, HDR·글로우·누아르 같은 효과, 인물 배경 흐림\n· 스티커: 그림 스티커 모음, 사진 속 사람·얼굴을 오려 나만의 스티커 만들기\n· 잡티 지우기와 부분 보정\n· 글씨 넣기와 워터마크\n· 개인정보 가리기: 신분증 번호·얼굴을 검정·모자이크·흐림으로\n· 선명하게: 흐릿한 윤곽을 또렷하게, 노이즈는 줄여요.\n· 크기 조절, 형식 변환(JPG·PNG·WebP, 아이폰 HEIC 열기)\n\n■ PDF로 모으기\n사진과 PDF를 최대 20페이지까지 한 파일로 묶고, 서류 테두리를 바로잡아요.\n\n■ 폰 안에서만 처리\n사진과 PDF는 폰 밖으로 보내지 않아요. 다른 앱에서 '공유 → 사진집사'로 보내면 바로 작업을 시작해요.\n\n이 앱에는 광고가 있어요. 광고 한 편을 보면 24시간 동안 광고 없이 쓸 수 있어요.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/ieH1nMItcQZLS9nlJpZrJ-y0Zb1XMTeKJiv_r0-986YpxgJuv454YjYhnGThbhPZioc7xeif0E3wkMg-Oo10cg",
+        "https://play-lh.googleusercontent.com/H5fM1gw9zZjMD5r3xFk48rSF0y0qL8TLJIRmoV8jxxRcB30uIaU_-TERZk_IM_uMYfbiY7Wu6vpwm7E0p-ooW7g",
+        "https://play-lh.googleusercontent.com/YimkSpSrVE74vJcpOGVXh88HpZP7KFz-BV9UUYKft9qvkccADV2rhl0OgbFnL62q-bF-Z1oIGnitY9Rj6q2PsQ",
+        "https://play-lh.googleusercontent.com/4zyzf4OSrusAVasdAT46XxtAoTCrMOe9mjOg4moIBJR0Qp2s8ogLuMf0ZZJeSvKISqAEtOOgSRKOnXEl7_E7JQ0",
+        "https://play-lh.googleusercontent.com/cYxPMVwH1IPDWmkkEctbQA1X_N3QZIk6_ENQLrKbF4g0vjfQYKq1ZJSLh4AL8UcmrPJA25iUsOKEM-i5KHO6yQ",
+        "https://play-lh.googleusercontent.com/XO6FJCNKXDS5tZZuLBeEO3mF9a-upxj0O3vN3Pb9JgLQI2WnijkOOVDXIgqmgPPEX1AEbM8-jTJWVH2eXIQUWzw"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.horologyatelier.chronogeardefense",
+      "title": "크로노 기어: 태엽성 방위군",
+      "released": "2026-11-27T02:58:02Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_7DfYDMXd1J5hNmQSin5wt9x3BS8cLOWMOB1KpMHqJP2pK-bbua67MeX9OS66Jmb1f4TNSwKgtjA6G0DU4gGhtPZseA",
+      "developer": "aiHaejwo",
+      "description": "태엽과 황동 톱니바퀴가 맞물려 돌아가는 시계공방 요새, 크로노 기어: 태엽성 방위군!\n단순한 자동 배치를 넘어, 3중 동심원 기어 궤도를 직접 회전시키고 광선을 굴절시키며 6성 신화 기어를 각성시키는 독창적인 2.5D 전략 디펜스 게임입니다.\n\n■ 3중 동심원 회전 궤도 & 프리즘 굴절 전투\n- 내륜·중륜·외륜으로 구성된 3개의 황동 기어 링 위에 포탑을 배치하고 실시간으로 궤도를 회전시켜 적의 진격로에 화력을 집중하세요.\n- 광선 계열 포탑과 프리즘 반사체를 정교하게 정렬하면 빔이 여러 궤도를 관통하며 굴절·증폭되어 전장을 한 번에 소각합니다.\n- 중앙 쌍둥이 진자 타격과 시간 감속 스킬로 위기의 순간을 역전시키세요.\n\n■ 6성 신화 기어 조합 & 로그라이크 3택 카드\n- 같은 등급의 기어를 합성해 성급을 올리고, 전설 조합식을 완성해 압도적인 화력의 6성 신화 기어를 각성시키세요.\n- 웨이브마다 등장하는 3장의 타로 특성 카드로 매 판 새로운 시너지 빌드를 설계할 수 있습니다.\n- 보스 웨이브의 서리 장막을 파훼하고 챕터별 거대 태엽 보스를 격파하세요.\n\n■ 100% 무료 플레이 & 선택형 보상 시스템\n- 별도의 로그인이나 강제 전면 광고 없이 설치 즉시 바로 전투를 시작할 수 있습니다.\n- 플레이 도중 원할 때만 선택해 보너스 보석이나 카드 무료 리롤을 받을 수 있는 선택형 보상형 광고만 제공합니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZuK4e_csQtGui4B2h4U-Av6AfIvFehB3kqtqiN9tm4Yq316iAf7zI_OQl1RhdZunSf_0UyU_aT-RWPQDuXndKRMo9e4Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbowNzfaEQDqUepDQFj_5bOkEmzXkS21KA9-JEKio6o9ZH_WhHqnNHCxKMnWA2iWdY5zJXAn2_iqNCy7m2HoF7VYCfkKws",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZRQqH3C9_C0aD33zT8NM2_TWMxl7LZ5uC52Yq6rCG9TgaJqQme4bANdxqTpnICBTjq36ZxYmrcYEbsTIM7zqym98OZ0n8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYbWyyAyLcgdGm0KT5Sd0-yc8nX44e5khYzGDkWk2lNcRQYYWK83g7o-C_V_3VL26P9vmqOlZC7r-LUsZhcjKWHNfUHt-PA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXbLOpXffwKMgVOCyYPe4QDUu8YEDgGtFkDyfr7s_pQmdrcuVU5FjDsp7RKQtZXW0N8nB8uHGbqkVwuGmUeabpccZoX9I",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbepzTmU-BqZ8CQJj9P_EfIUZRMKpxxSxytElFMMXxIpw5UXU_c5nNEdKDsj_LjHjZhYPULuZ3YSygwldLCVZzXzuFOzAk"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.dsa.dogwalkweather",
+      "title": "나갈개 - 강아지 산책 날씨, 노면온도 체크",
+      "released": "2026-11-27T02:13:22Z",
+      "icon": "https://play-lh.googleusercontent.com/428mKgCO-kB4o_-cenMrOo7sZP0xUr70vqx4AEiS_6GudGLr2nKKTk4M_a48h7npuII1tz2zCgKMHxDLdo2CBqs",
+      "developer": "dsA",
+      "description": "\"지금 나가도 될까?\"\n산책 전에 매번 하는 고민, 나갈개가 강아지 발바닥 기준으로 답해드려요.\n\n같은 기온이라도 햇빛을 받은 아스팔트는 훨씬 뜨거워질 수 있어요. 나갈개는 기온, 햇빛, 바람을 바탕으로 노면 온도를 추정하고, 우리 강아지 크기에 맞춰 산책하기 좋은지 알려드려요.\n\n■ 지금 산책 판단\n• 아스팔트 노면 온도(추정)를 한눈에\n• 아스팔트, 보도블럭, 잔디 노면 비교\n• 좋음 / 주의 / 위험으로 간단하게 안내\n\n■ 오늘 산책하기 좋은 시간\n• 오늘 추천 산책 시간대 안내\n• 시간별 노면 온도와 강수 확률\n• 오늘, 내일, 모레 예보\n\n■ 보호자 날씨도 함께\n• 체감온도, 미세먼지, 비 소식\n• 챙길 것 안내 (우산, 모자 등)\n\n■ 산책 기록\n• 산책 타이머 (앱을 나가도 계속 기록돼요)\n• 산책 중에도 노면 온도를 다시 확인\n• 산책 후 배변 체크와 메모\n• 주간, 월간 산책 통계와 연속 산책 기록\n\n■ 우리 강아지 맞춤\n• 소형견, 중형견, 대형견 기준\n• 단두종(퍼그, 시츄, 불독 등)은 더위 기준을 더 엄격하게\n• 매일 아침 산책 알림\n• 원하는 지역 직접 선택 가능\n\n■ 이런 분께 추천해요\n• 여름철 뜨거운 아스팔트가 걱정되는 보호자\n• 산책 시간을 매번 날씨 앱으로 따져보는 분\n• 강아지 산책을 꾸준히 기록하고 싶은 분\n\n■ 안내\n• 노면 온도와 산책 추천은 날씨 정보로 계산한 추정치예요. 산책 전 손등을 노면에 대보고, 강아지 상태를 먼저 살펴 주세요.\n• 날씨 정보: 기상청 단기예보, 생활기상지수\n• 대기 정보: 한국환경공단 에어코리아",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/c981E27QXis5EOUdENfSwqApeHoVnKlUSLRRFHCBh8wQdP0SzVWS3stZZLUBdqI6Wb8Q-v1wbos4Gg5GvOZc",
+        "https://play-lh.googleusercontent.com/LIgxAj2FyXPJLJWxVPBEWJ3N84N6v6LBphKKDUHFaM9XXyMhudcTPXqSEg7mbmORrP0L8KMyAvBXERNb6QAkdA",
+        "https://play-lh.googleusercontent.com/UlMWEsKnFBhyLG6CG7-ywMZoLPVf0_igfNEoaDlluljekV0A5_AvGi3l3xKJaMD8vSMsCcDs8umIrXaRCeR-OA",
+        "https://play-lh.googleusercontent.com/DMRVOOYbFwAyQ2TuRVnliyispEfYK_E5VzQ9u9bZFOQCDQ7c0itM7Xnv3XSit8MLBZHEJMcgU36zvpM4gxwH0Q8",
+        "https://play-lh.googleusercontent.com/E-HTN5i3-PTZODeSDLuLWL6NESpcsIb87yasmXVIisP8zgC7moWNpsNFnn6u0C38CHDQMIkJIPQMHvfp8c6OFQ",
+        "https://play-lh.googleusercontent.com/1DeaD233nH6xfY4dXFXCB0grJ9xLkQIa5jvtsm9AZeBCx_j5xpaTa8KTrOxaoaQWHTpOCIgjLpy2za5R1nlS"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.imagestory.memoryvault",
+      "title": "기억금고 - 1초 복약 주차 물건 위치 위젯",
+      "released": "2026-11-26T23:47:15Z",
+      "icon": "https://play-lh.googleusercontent.com/FKViCUi1-os8IcE51uWg8p0a5bICe-anmKUpabXEwGr5w-wPrWDyZaIfALQNUiYhfZAHW0HcVO4w1qOsPTvK",
+      "developer": "곁에있는 개발자",
+      "description": "매일 반복되는 일상, 더 이상 복잡하게 적고 헤매지 마세요!\n'기억금고'는 복잡한 가입이나 어려운 설정 없이, 꼭 기억해야 할 일상을 1초 만에 확인하고 안전하게 보관하는 초간단 프라이빗 유틸리티입니다.\n\n■ 핵심 주요 기능\n\n1. 💊 아침·점심·저녁 1초 복약 체크\n- \"아침 먹고 약 먹었나?\" 헷갈릴 필요 없이 원터치로 도장 쾅!\n- 복잡한 알람 설정 없이 [아침 / 점심 / 저녁] 즉시 완료 체크\n- 잊지 않도록 깔끔한 정시 리마인더 알림 제공\n\n2. 🚗 스마트 주차 타이머 & 위치 찾기\n- 넓은 마트나 지하 주차장에서 내 차 찾느라 헤매지 마세요.\n- 사진 한 장 찍으면 기둥 번호(B2, H-14 등) 0.05초 자동 인식!\n- 사진 찍은 순간부터 실시간 주차 경과 시간 초 단위 카운팅\n- 출차할 때는 카카오맵·네이버지도·티맵으로 1초 만에 도보 길찾기\n\n3. 📍 현장 장비 & 물건 위치 기록\n- 회사 에어컨, 현장 공구, 반출 비품이 어디에 있는지 1초 확인!\n- 사진 촬영 즉시 현재 도로명 주소 자동 태깅 및 상태 칩([사무실]/[현장반출]/[수리중]) 관리\n- 지도 길찾기 연동으로 외근 및 현장 이동 시 신속한 위치 확인\n\n4. 📱 2×2 컴팩트 네이티브 홈 위젯\n- 굳이 앱을 켜지 않아도 스마트폰 홈 화면에서 0초 확인!\n- 바탕화면에서 실시간 복약 도장 현황과 주차 경과 시간(⏱️)이 배터리 소모 0으로 실시간 표시\n\n5. 🔒 철저한 100% 온디바이스 개인정보 보안\n- '기억금고'는 외부 서버로 사진이나 개인정보를 단 1바이트도 전송하지 않습니다.\n- 모든 데이터는 내 스마트폰 내부 암호화 DB에만 안전하게 보관됩니다.\n- 지문 인식 생체 보안으로 중요한 메모와 사진을 안전하게 지켜드립니다.\n\n■ 이런 분들께 강력 추천합니다!\n- 매일 챙겨 먹어야 하는 약, 영양제 복약 여부를 자꾸 깜빡하시는 분\n- 넓은 주차장에 차를 대고 층수나 기둥 번호를 잊어버려 고생하셨던 분\n- 외근·시공 현장 장비나 물건의 위치를 사진과 주소로 즉시 기록해야 하는 분\n- 복잡하고 광고투성이인 무거운 앱 대신 1초 만에 끝나는 초간단 위젯을 원하시는 분\n\n지금 바로 '기억금고'로 일상의 번거로움을 1초 만에 가볍게 비워보세요!\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/lsHP52SBE1AV66ePUB9rBDlxFdG0pNDQ-xauHWBk_oaCPMWmPzWJOc7K1TSFdWMVKN77XYoi9ZZb2nBdyN_n",
+        "https://play-lh.googleusercontent.com/8yWcsUHPaH5ZtDAOajULq-P3ddk9UffdNaxxRVzbis8jtgbAxpS78BDMp66tXFH9zXcRioF7Abpem6wKjPQq",
+        "https://play-lh.googleusercontent.com/tozIPipD-XFdgGbMeK0tTXa-FV8j7_W28gHzBA2rHPBLoL2Oqkroh3zDCu35lBGM1raKfyNx2AP0UctGI-TbvQ",
+        "https://play-lh.googleusercontent.com/7hGHiCWxBREVefFlk30zim1nKAMWDbIFOeHh3K1kqKqkeqKlSCK_pKEjIPoJYQcJifj-LCmlx86_CpQnJtWqiOU"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "xyz.linkonomy.onemorerung",
+      "title": "한 줄만 더",
+      "released": "2026-11-26T23:40:27Z",
+      "icon": "https://play-lh.googleusercontent.com/-iGGrZ3K6kMzL8vPdwbVqbu1PoyNG_tEnl6_3yvXnjmHqwZBw0mY-3NWySUJpqHR44rM2UX6FHEjkq2Va5Yl",
+      "developer": "Linkonomy Inc.",
+      "description": "모루가 가시밭으로 향하고 있나요? 출발 전에 가로줄을 더하거나 지워 보물로 가는 길을 만들어 보세요. 탐험가는 가로줄을 만나면 건너가고, 포털을 만나면 지정된 칸으로 돌아가 다시 내려옵니다. 체력, 편집 횟수, 출구 보상을 살펴 한 수를 결정하세요.\n\n● 이야기 원정에서 6개 월드와 60개 스테이지를 탐험하세요. 같은 판에서도 남은 체력과 보물 등 목표에 맞춰 다른 길을 찾을 수 있어요.\n● 1-3을 클리어하면 별길 퍼즐 금고가 열립니다. 포털 타기, 보석 모으기, 편집 남기기 등 고정 퍼즐 60개에 도전하세요.\n● 자유 원정은 최대 6층입니다. 층 사이에서 유물을 고르고, 손에 든 별조각을 챙겨 귀환할지 다음 층으로 내려갈지 결정하세요.\n● 오늘의 별길에서 매일 바뀌는 판을 풀고, 도전 코드로 같은 판을 친구와 공유하세요. 받은 코드는 연습으로 열립니다.\n● 모루, 나리, 보리, 토토 중 동료를 고르고, 모은 별조각으로 원하는 외형을 해금하세요.\n\n첫 실행에서 기본 조작을 연습할 수 있습니다. 계정 없이 시작할 수 있으며 진행 기록은 기기에 저장됩니다. 이야기 원정과 퍼즐 금고는 오프라인에서도 플레이할 수 있습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/603yYCamYmfnRVp5cXp82stLrSCYJz31LCl2ruoJq-CsnB7UYdU73KGfYRcE3o-Olhdd1JDDmOR8b0sMPyuLxA",
+        "https://play-lh.googleusercontent.com/jL7ZBE_W7KWdWpEaZNdZJKAM-de6wFeLYXX0ggo7_2NL16X9y_u-UNtr96oZR99Ekm5w2NoSaW20R_gU3cm_kA",
+        "https://play-lh.googleusercontent.com/D_f9A2t24w9p63rUjf7PSDVx7G8P5VoTNZs73ymCcqnMDp7cGsiCtzwYQkZq56damydTEavdnrrU5n_Jvu1s",
+        "https://play-lh.googleusercontent.com/bkYTSsQULcZAkxWs0ObMfq7x1uDbANoHBURIDuv-mL_jH9fmUQaf-rq2_aaye2Ta2G7LKQ6w93lst724HPyQtA",
+        "https://play-lh.googleusercontent.com/nj-VMzlaPb0ntP_Kcs2IaRxCiis1ukJGTKLlgPoKMoexi-CL7MlbxBsbXxjLUAwzxGnjxQ4TaC2e7hQC0CIa6Q",
+        "https://play-lh.googleusercontent.com/_E3GMwKOzOy7h7Il5vMgTTYP8BNXb4Nfq__RqRXdKV4lnKPU4NtWNdJfynKbDF-ZJooze1rKyajaksn6azv0KQ"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.abledoplan.baseballcareer",
+      "title": "야구선수 키우기 - 고교 야구 · 야구 시뮬레이션 게임",
+      "released": "2026-11-26T17:07:08Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_pge5Dnx575AOLcd6FUEba4dEJFtnMaJVXd2qcxt5f5DvPGI9iWyE2UdA8SLubSDTQwP9u3o2NzNxw58RfdLo1eF0Yw",
+      "developer": "에이블",
+      "description": "고교 1학년 야구부원으로 시작해 드래프트, 1군 데뷔, FA, 해외 진출, 그리고 은퇴까지. 한 선수의 야구 인생을 한 주씩 키워 가는 야구 시뮬레이션 게임이에요.\n\n■ 나만의 선수 만들기\n· 이름 · 등번호 · 출신 지역 · 야수/투수 · 포지션\n· 투타 5가지: 우투우타 · 우투좌타 · 좌투좌타 · 좌투우타 · 스위치\n· 성향 2개: 노력파 · 강심장 · 철인 · 천재 · 스타성 · 늦게 피는 꽃 등\n· 커리어 칸 5개로 여러 선수를 함께 키워요\n\n■ 한 주씩 키우는 성장\n· 이번 주 훈련과 강도를 고르고 한 주씩 넘겨요\n· 빨리 넘기기: 같은 훈련으로 계속, 또는 큰 일까지\n· 진로 카드로 지금 드래프트가 열리면 어디쯤인지 바로 보여요\n\n■ TV 중계처럼 보는 하이라이트\n· 중요한 타석 · 승부에서 노림수를 골라요(직구 · 변화구 · 공 보기 · 밀어치기)\n· 투수라면 구종과 코스를 골라 던져요\n· 투구 장면 뒤 그라운드에서 타구와 주자가 움직여요\n\n■ 보정 없는 공정한 계산\n· 안타 · 장타 · 볼넷 · 삼진 · 범타 확률이 그대로 보여요\n· 능력치와 운으로만 결과가 정해져요\n\n■ 갈림길마다 선택\n· 이벤트 글에서 고른 대로 이야기가 달라져요\n· 드래프트 · 1군 콜업 · 군 복무 · FA 계약 · 트레이드 · 해외 리그 · 국제 대회\n\n■ 기록 · 팀 · 명예\n· 능력치 그래프로 또래 평균 · 상위 10%와 견줘요\n· 시즌 · 통산 · 해마다 기록, 기대 vs 실제\n· 가상 10구단 리그 승률표, 우리 팀 전력과 상대 일정\n· 대회 우승 · 수상 트로피 진열장, 명예의 전당\n\n■ 은퇴 엔딩\n· 은퇴하면 커리어의 명장면을 한 장씩 돌아봐요\n· 커리어 카드를 그림으로 공유해요\n· 유산 포인트로 새 커리어를 조금 더 앞서 시작해요\n\n■ 설정\n· 소리 · 진동 켜고 끄기, 빨리 넘기기 기본값, 구단 이름 바꾸기\n\n※ 로그인 없이 바로 시작하고, 인터넷이 없어도 끝까지 즐길 수 있어요. 기록은 폰 안에만 남아요.\n※ 리그 · 구단 · 선수 · 대회 이름은 모두 가상이며 실제 리그 · 구단과 관계없어요.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbRU1_9UNYcJHvG2M0HN1enGs309XXbbX0rqSHX7mi64s6JfSYninp6SgJuITvdv2iEZowaxVh8YNYeiezp5DnL11_Uges8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbyVPCcaSHqEV3X7oZfKOwvD_rLu-0CHXEdQ_xyaTpBDSTX1uZ5mH-3JfXdPdMTYldY5OYtyHKBvDo-X0t-KJeKDcLLknI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaHGRKJdUVUaS3_kmU6d_BhCGBwxg_-C-XPpG9VY-zCU0Cz5l1VTny9df3m9_ZakuE_QGOlAwG3Oz4JUkuZ1AiAkipFul1w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphburj4nTddsUzUWuEcYuQqQFfmagVNHU7w7RxVontyCIZqbnn7zV_75x9v7HPJa14lk1c_3hKRNqqhy51_tmpDG-wrTFQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaevjU8lR5CmysiYJT4xWsTyqdCBDN3jWuBr5OisPz9uK6dTqqAPa-nzlYRy8ZcrQDBu_Z2uP57BJZI9vkrKuYP9hx__Vlp",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaR-nzG4-45UWQEPvQRvZVLgsspVkfSaZWwrsNN7-qjkRyfTwxxsKyiPesWrYYbZR9ew9iay4xv6jxK-YUt_f7cQ6eDldU"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.paddlekayak.game",
+      "title": "영차영차 카약: 보트 레이싱 게임",
+      "released": "2026-11-26T15:57:08Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0AQ4MnZOv2CWqclz9uNBIyfdxOTXWvHHPHIHf7gcW8lDLI8ukBDLn-fhniSzdk6b-rvk8wAdeJyVy6guZPK5iWL6l3fs",
+      "developer": "Daehwan",
+      "description": "영차영차 카약은 한 손으로 즐기는 보트 레이싱 게임입니다.\n화면 왼쪽을 누르면 왼쪽 노, 오른쪽을 누르면 오른쪽 노. 번갈아 누르면 곧게 나아가고 한쪽만 누르면 배가 돕니다. 조작은 이것뿐이라 누구나 10초면 익힙니다.\n\n다섯 판마다 열리는 카약 경주\n- 셋, 둘, 하나, 출발! 다른 카약 세 대와 나란히 출발하는 레이싱\n- 부딪히면 서로 밀리고, 좁은 틈에서는 자리 싸움\n- 물길의 마지막 판은 챔피언전. 1등으로 도착하면 별 셋\n\n판마다 다른 장애물 피하기\n- 돌다리: 바위가 강을 막고 빈틈은 하나뿐\n- 모래섬: 왼쪽으로 돌까, 오른쪽으로 돌까\n- 떠다니는 통나무와 빙글 도는 통나무: 타이밍을 보고 통과\n- 큰 동전: 바위 사이 위험한 자리에 놓인 보너스\n- 밤 물길: 등불이 비추는 데만 보입니다\n- 소용돌이, 물살 띠, 오리 가족, 거북이, 옆에서 미는 파도\n\n게임 구성\n- 산골 계곡, 연꽃 호수, 협곡 급류, 바닷가 네 물길 60판\n- 얼마나 멀리 가는지 겨루는 끝없는 강\n- 동전으로 모으는 카약 여섯 가지\n- 판마다 별 셋에 도전\n\n이런 분께 추천합니다\n- 짧게 즐기는 캐주얼 게임, 킬링타임 게임을 찾는 분\n- 자동차 말고 색다른 레이싱 게임을 해 보고 싶은 분\n- 래프팅, 카누, 보트 같은 물놀이를 좋아하는 분\n- 와이파이 없이 하는 오프라인 게임이 필요한 분\n\n한 판은 30초 남짓. 출퇴근길이나 쉬는 시간에 한 판씩 하기 좋은 무료 게임입니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbQd_oaA5eRVXoAuKtkAgZ7Gd0bhtNgU8bSZz_wy7lza3kJNqcBe4zClw1Uz7mzj55ZUrikSfA6pJXSnFdgISYyNgFE4LU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYuVlzcZXZqcxDT4tPV4eO5zuZC-mhygm-RGThfygx_YZMyheSIc25W8e9tR_00VWmyNMeQMu52I9hZTrxHmo8NTW9kmw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbM6wwi8fv4CJilta6I523dKInln0FoiEqcPAtLjbBkSS62HfrmzoeaOKWnfW0qLZo9sJwDI1c0uHEuUp-1tQgU47aALNWG",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbedkYABx4SVlHeOPIH1AlVfkHUu-G5VtnuOFwfG1o4h7IMkj0a4tgpDf2uEcIj10cYkos9A_WJ_pxmpgQi4_IUszhkGf9q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphahT4ms4H-tH24nj7zfmgDcOs4fIHCc577TQjOOurwueB1ANnizuz2byU_baHmUn-P7uZHiLXnOMadJ4mIG9TxUKeVjYg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZNsGOMs9QnDOGXPfYtktQSdXI_K9tLHq8KjvAXB-uU5LST6703mdhSTkSCRGbWDr0mb0KI6rNpG9IEefm7p9UQk4qfJGrO"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.easybook.ledger",
+      "title": "이지 가계부 - 자동 영수증 등록·다이어리·예산,",
+      "released": "2026-11-26T15:07:32Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaAvgD3CzDpUeVcseJsMa5eOabn7NlvEiMGP8cA9VbXSqxKXRXw76DHrOYvaiK7XMPcuzEmduGOyMOjUN2hfNgL3ETsw7w",
+      "developer": "Ciel Line",
+      "description": "이지 가계부(EasyBook)는 매일 펼치고 꾸미고 싶어지는 아날로그 문구 다이어리 감성의 스마트 가계부입니다.\n\n■ 나만의 다이어리 꾸미기 (다꾸 & 잉크 감성)\n• 다이어리 종이 & 잉크 테마 4종\n차콜(Charcoal), 테라코타(Terracotta), 세이지(Sage), 딥 블랙(Deep Black) 등 취향에 맞는 종이 질감과 만년필 잉크 컬러 테마를 골라 나만의 가계부 분위기를 완성하세요.\n\n• 기분 스티커 & 무지출 스티커\n매일의 기분과 소비 상태를 귀여운 스티커로 달력에 붙이고, '이달의 무지출 스티커' 개수를 모아 절약 습관을 재미있게 기록할 수 있습니다.\n\n• 포토 스티커 & 소비 일기\n오늘의 영수증, 카페 사진, 소소한 일상 사진을 포토 스티커로 달력 날짜에 붙이고 만년필 감성의 소비 일기와 한 줄 메모를 함께 남기세요. (일기 제목은 달력 칸에 바로 표시됩니다)\n\n• 소비 습관 트래커 & 체크리스트\n원하는 소비 습관과 할 일을 체크리스트로 만들어 매일 도장 찍듯 체크하며 달력을 풍성하게 채울 수 있습니다.\n\n■ 스마트 가계부 핵심 기능\n• 날짜별 통합 속지 피드\n달력에서 날짜를 누르면 그날의 수입·지출 내역, 소비 일기, 기분·포토 스티커, 영수증 사진, 체크리스트를 한 화면에서 깔끔하게 관리할 수 있습니다.\n\n• 영수증 카메라 촬영 & OCR 자동 인식\n영수증을 촬영하거나 갤러리에서 선택하면 상호·금액·날짜를 자동으로 읽어옵니다. 오인식된 항목도 저장 전에 바로 수정할 수 있어 빠르고 정확합니다.\n\n• 월급날·자동결제일·기념일 달력 관리\n매월 반복되는 월급날, 월세·관리비·통신비·구독료 자동결제일, 가족 생일과 기념일까지 달력에 자동으로 표시되어 자금 흐름을 한눈에 파악할 수 있습니다.\n\n• 실용적인 생활 금융 도구 내장\n자주 쓰는 내역 원터치 입력, 결제 문자 자동 기록함, 모임 정산을 위한 1/N 더치페이 계산, 전용 계산기 패드까지 앱 하나에 모두 담았습니다.\n\n• 안전한 로컬 저장 & 자유로운 백업\n모든 가계부·일기·사진 데이터는 내 기기 내부에만 안전하게 저장됩니다. SQLite(.db), JSON, CSV 내보내기 및 로컬 스냅샷 복원을 지원해 기기 변경 시에도 데이터를 그대로 옮길 수 있습니다.\n\n• 14개국어 완벽 지원\n스마트폰 시스템 언어에 맞춰 한국어, 영어, 일본어, 중국어(간체/번체), 스페인어, 프랑스어, 독일어, 포르투갈어, 러시아어, 베트남어, 태국어, 인도네시아어, 아랍어(RTL)로 자동 전환됩니다.EasyBook is an aesthetic stationery-inspired budget tracker and daily money diary designed to make organizing and decorating your finances a pleasure every day.\n\n■ Aesthetic Diary Customization\n• 4 Paper & Fountain-Pen Ink Themes\nSwitch between Charcoal, Terracotta, Sage, and Deep Black ink & paper themes to match your personal stationery mood.\n\n• Mood Stickers & No-Spend Badges\nDecorate your calendar with daily mood stickers and collect monthly \"No-Spend Stickers\" to make saving money fun and rewarding.\n\n• Photo Stickers & Spending Journal\nAttach café moments, receipts, or daily snapshots as photo stickers to any date, paired with fountain-pen style journal entries whose titles appear right on your calendar.\n\n• Habit Tracker & Daily Checklists\nCreate custom spending habits and checklists to stamp off each day and bring your monthly calendar to life.\n\n■ Smart Budgeting & Everyday Tools\n• All-in-One Daily Ledger & Diary Feed\nTap any date on the calendar to view and record expenses, income, spending diaries, mood & photo stickers, receipts, and checklists together on one clean page.\n\n• Receipt Camera & Smart OCR Scanner\nSnap a photo of a receipt or pick one from your gallery to automatically extract merchant, amount, and date. Quickly review and edit any item before saving.\n\n• Paydays, Bills & Anniversaries on Calendar\nAutomatically highlight monthly paydays, recurring bills (rent, utilities, subscriptions), and important anniversaries directly on your calendar.\n\n• Built-In Everyday Money Tools\nIncludes one-tap frequent templates, SMS/notification expense capture box, 1/N bill splitting calculator, and a built-in numeric keypad.\n\n• Private Local Storage & Flexible Backup\nYour financial records, diaries, and receipt photos stay safely on your device. Export and restore anytime with SQLite (.db), JSON, and CSV support.\n\n• 14 Languages Supported\nAutomatically adapts to your device language across English, Korean, Japanese, Chinese (Simplified & Traditional), Spanish, French, German, Portuguese, Russian, Vietnamese, Thai, Indonesian, and Arabic (RTL).\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaikfNq1QVkd0Pj9f4G-c0vd4GJehzF1lBL-1A3oXpFhSB58E07-ZWs9THrg_7HcYzQljTNR91R7brr4t-OWZi8TUtJGNc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbSUc8C5LgC9YiWOj5PG_XfGNa0z4Ed13ekSREPrBvdnjFZSUGocGRxw5sGECUNlIK-qCA0qukEMff8WJ8Z6JFNPbEksck",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZL8gHjfXaJMZUddVPTaCFUvzS2gYQfHpRnsku3QE6i8Eh-OLDLpvKL15mIUua57_94MpDrRdZPml5LJc9IZwHiuxttNE3q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphamPrZ76V4vFyqptU7CRKaRjmPgcbYXsCb_NykrrZ1xCDpOhw5x2MD6q_Vh5hUYySKUelCFci1gu0uo9C5VjrUrp2DpUtc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZrDDDy72Xc4eMfpRbdaerYkL4S6q35uJ1UAkeKIcvUy-N7x39Sr9mL5ZW7c9yauF3rYzdxbCI0PaFVDeeT52eLpVnbpsM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb_0_jP_HGliFLvv0AIXwfYpTebMmsYaN4BmevrflV8MPy-Hw6HDEyI6FOL3nCTWsE65BIHzOjLzcIGywHc3Yqw_z7-kP1Q"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.dreamwareapps.mechkeyboard",
+      "title": "기계식 키보드 - 키보드 소리 바꾸기 · 키보드 꾸미기",
+      "released": "2026-11-26T10:19:35Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha1VkrmEw4ZDMKd3cGsE_fETdfME99LG7Voe-WRXSwox6RFuKQxzoRrcz3omq3wUMIELK3D20S3LwfLHLmm2cB-YSZJySM",
+      "developer": "드림웨어",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.richplus0987.chinesenote",
+      "title": "중국어 배우기 - 기초 회화 단어장",
+      "released": "2026-11-26T08:51:09Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8vu0KPL6bhHqfALSTtaN9tL8Z3_p1qLK0AbLI96_sQWFoNoyM76788m7VodH-B25kjie3NgdwGFSTvEPLSWL09TsFyqsE",
+      "developer": "Rich Plus",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.mintcloud.giftwallet",
+      "title": "기프티콘 지갑: 유효기간 알림",
+      "released": "2026-11-25T23:36:17Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha1_f_qOGBbghmkzbtd-jGjXYxRUfYpQx-cKNfPNkunQJPkMUCWrj3d1SoQn2MxkGuJSn5sFUX9pRfR7ebz0TJWZDd6q80",
+      "developer": "MintCL",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.wangbyul.leverwar",
+      "title": "레버 꼬마군단: 가방 합성 대전",
+      "released": "2026-11-25T23:12:36Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZXJbmqi3L57ohVS9lJMHoS-2QZckmL9nDTunCAjTZx4fVa8fEZaCfncoh9AmX62a5cteNjgGY9ojMPH0FDOoRtCUuHAWbt",
+      "developer": "WANGBYUL Co.,Ltd.",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.stero.lite",
+      "title": "STÉRO Lite - 음악채팅으로 나만의 음악 만들기",
+      "released": "2026-11-25T14:54:13Z",
+      "icon": "https://play-lh.googleusercontent.com/U4GJjBZfsWX8eH-qrqt3e9YAxMOz_27W1Ju392Fql8I0zyekHvTfpINWKaquGL0vtysB4f6rBQYEBXr0nJf2Pg",
+      "developer": "gomgomgirlmarket",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.bp3soft.matgo",
+      "title": "그녀와 맞고 - 고스톱 한 판 데이트",
+      "released": "2026-11-25T14:25:39Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaRiQmZfAUALwGJtVkvP5iDR9SFfWVWShQPHrsCLB1e-Gq6OgTFjWcsGco5Un4hsJO6Feod_c2RZZ-fem8wA0Pz5MH0VQ",
+      "developer": "BP3soft",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "net.gamebitapp.hiddencatkr",
+      "title": "숨은냥이찾기 - 잠금화면 숨은그림찾기",
+      "released": "2026-11-25T12:53:31Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbbAWkTdB9yHhSeFEpkwuSB42Qf-MQT-8lMSZYviDp1r_w7cVkowNIOuRxv6FYdrl_t9I4fRwTu5HR2TYDZlAiZvFAwXc8",
+      "developer": "Yessi · WellBit",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "dpe.hwpviewer",
+      "title": "푸른 한글 뷰어 - HWP·HWPX 문서 보기",
+      "released": "2026-11-25T12:53:17Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb0GxICf0aK7Q2mcRNmahYTczKdTv6tUywNmuAtD0JwkzJ-vb-RsVU61PPmIrXLjfzE719CFBbfUf4lbzHswFq2YMXBPg",
+      "developer": "DP.E",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.musedev.bitecho",
+      "title": "비트 에코",
+      "released": "2026-11-25T11:43:13Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbXcy6oXyy-wzKyMwGEH9IhVzVQgZ0pIA5oLcPd-OMPErIjc5luV7DuO3i0tNep4UDdnObnHs3S0D_6tsFfs15HaM8y7A",
+      "developer": "MUSE DEV",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
     {
       "id": "com.diaspoon.android",
       "title": "다이아스푼 - 노쇼는 아웃, 검증된 만남에 진심",
@@ -18,6 +435,96 @@
         "https://play-lh.googleusercontent.com/VhyfZiSqJiHU6rVrbqeIQcU_yq9jQmdbB-ykGo4vaoZg_a1ZW3r15i-YK2BZu9r9xWH4s71-KNEIepkPNovOaA"
       ],
       "details_version": 2
+    },
+    {
+      "id": "com.habitmonster.pixeladventure",
+      "title": "봉인 기사단 : 마계문 전쟁",
+      "released": "2026-11-25T04:52:13Z",
+      "icon": "https://play-lh.googleusercontent.com/tQ4sUwR1tJ3BbgMLbqs3alqjsz3lMJ8YZuPPdAC6P6v7EdPGZm68T5QLUxabMVmlQCgWxsQDkgfuFMOwJEP3lg",
+      "developer": "별뭉치 스튜디오",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "kr.photo.hanbang",
+      "title": "사진정리 한방 - 중복 사진·동영상 한번에 삭제",
+      "released": "2026-11-25T04:14:03Z",
+      "icon": "https://play-lh.googleusercontent.com/qc_2o8XDYt69jRHoSy-VrTNibZKtSBTTiSH3vLHg_NcCkPqiWRIy-BARZXr5F7Dk4b1oGk24d8bNWY5iZ4_L",
+      "developer": "곁에있는 개발자",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.whalescompany.garigonote",
+      "title": "가리고노트",
+      "released": "2026-11-24T17:43:40Z",
+      "icon": "https://play-lh.googleusercontent.com/xXbGxlDVKyCrZyvDNDvN8DjKiPLNuGiMlPaKFWycJ48tqR5pT-4rIydVqsbZQY6D2-8bqg4EZDFScQcPwBlGyA",
+      "developer": "(주)웨일즈컴퍼니",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.yellowappteam.fastingtimer",
+      "title": "간헐적 단식 타이머 - 단식 추적기, 공복타이머",
+      "released": "2026-11-24T16:38:15Z",
+      "icon": "https://play-lh.googleusercontent.com/62dbPFFFn_MTgz-GFEYGoJSq7ByT0KbEAma4b40fzfMnWx0E59wH7tN9DiDKx_3NdxE-6Y1o_BbSstBUK5hFYw",
+      "developer": "옐로우팀",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.bluepeoplesoft.kanawrite",
+      "title": "히라가나 가타카나 외우기 - 쓰기 · 오십음도 퀴즈",
+      "released": "2026-11-24T15:14:21Z",
+      "icon": "https://play-lh.googleusercontent.com/PiXv0QWwqIGcG-h7o6SYiGBqdjMLk7Dp_U0pc4eY0ZnthS2DLpqsZIXaeJwb571JYW0KK0DHeXe6Nwp_MLtimw",
+      "developer": "BluePeopleSoft",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.cy.padcheck",
+      "title": "패드체크: 게임패드 테스터 & 터치 매퍼",
+      "released": "2026-11-24T13:44:46Z",
+      "icon": "https://play-lh.googleusercontent.com/YBKAOLEGaLaam2QW3vMhaYFEx3DhQQI9OdaLJ4YntHEGbVFbXffbo1AsIZTq-oBG6BKLA7PtcYXNsOXTHvyqmA",
+      "developer": "chanyoung park",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "net.daydreamfactory.dailysign",
+      "title": "매일수어 - 수어·수화 배우기 하루 5단어",
+      "released": "2026-11-24T10:05:28Z",
+      "icon": "https://play-lh.googleusercontent.com/ksaEv-uTXOvMx_ZJfOhu64oKXS2OqPN5t4ekbcoS6OX9asEIq2XXbbYZJWJpDdICS1r37EddB935SInQj9ncD70",
+      "developer": "Daydream Factory",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "kr.mooin.cagongjungsuk",
+      "title": "카공의 정석",
+      "released": "2026-11-24T06:23:35Z",
+      "icon": "https://play-lh.googleusercontent.com/u631Rbnj6Bmuok6CtLHnKbNN0bKDDhBlDj_Yl2CWI0Jf9ZB4uph459_s6VToo5wBnooT1aZpqwvNtmEB04CXDos",
+      "developer": "ZeroEyes Dev",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "kr.smartswitcher.local",
+      "title": "스위치메이트 (아이오 I/O 스위처 호환 리모컨)",
+      "released": "2026-11-24T05:11:46Z",
+      "icon": "https://play-lh.googleusercontent.com/wvo8q4i3YMTHvRvswB0RYlwEEvA3OrfE7b9VdaM-FPxt0Pe-PE6HN17OWcL9QctMuXxTTO8LBkLit-DfqfAU",
+      "developer": "Sim Choi",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
     },
     {
       "id": "io.tripnote.tripnote",
@@ -37,6 +544,106 @@
       "details_version": 2
     },
     {
+      "id": "com.elyss.ygodecks.recorder",
+      "title": "YGO Decks 레코더",
+      "released": "2026-11-24T03:11:10Z",
+      "icon": "https://play-lh.googleusercontent.com/RBQFvntMiehnaXjFzk6-V56rZ8O0nqtlfwI5W0jBH5jSZjQE5-sxYkv4jhvnrNx33S5kgtM5DmaFE4FxDa_OCg",
+      "developer": "Elyss Studio",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.abledoplan.weightday",
+      "title": "몸무게 기록 달력 - 다이어트 기록, 눈바디 기록",
+      "released": "2026-11-23T20:56:19Z",
+      "icon": "https://play-lh.googleusercontent.com/Wq_GuJueldp0QaxIB2V8mZzYp5TKrEpZCFoWXlxQpf_MqrfdyAsPtjSTPE29xMTqtexB4mlLW7fhs6V5TfJO",
+      "developer": "에이블",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.betterlifeapps.jesa",
+      "title": "제사의 정석 - 기일관리, 제사 지방, 제사상 차례상",
+      "released": "2026-11-23T14:18:20Z",
+      "icon": "https://play-lh.googleusercontent.com/Ls3UyMtiMfEHUZcSVO916uUjHfSAko4tIMzB57h_3_0a4jj-7kPw77NnjoBPw5t5UdYBzYh6Y7_ju_Yr_wYps_M",
+      "developer": "BetterAppsSoft",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.aihaejwo.four_insure_health",
+      "title": "4대보험 건보료 계산기 - 지역가입·임의계속·피부양자",
+      "released": "2026-11-23T14:10:55Z",
+      "icon": "https://play-lh.googleusercontent.com/ZsrQNcFaluk9VWJVpVLUDmhTmF3q8ZGDNzv0yjc6mvRBMTms0F8imvLgdsNo9oNjaR7Amt1Cq9Vff7OuGQxJHg4",
+      "developer": "aiHaejwo",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.aihaejwo.auto_buy_lease_lab",
+      "title": "신차 할부 리스 렌트 비교기 - 취등록세·금리역산",
+      "released": "2026-11-23T14:07:46Z",
+      "icon": "https://play-lh.googleusercontent.com/Q0qXg_lWGVfeO-c66W81_2hrKwi_CWVRlHzc4nj0ZL2Nk1qfXbVQrJN-lUHMIo8lXQw86QtULQfABejBgZxwFA",
+      "developer": "aiHaejwo",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.aihaejwo.realty_fee_move",
+      "title": "복비 이사비용 계산기 - 중개보수·등기비·입주예산",
+      "released": "2026-11-23T14:05:04Z",
+      "icon": "https://play-lh.googleusercontent.com/0GSL-_nko-BlXcBVZYBJatTUzadxtaNPlaIzcg_S3UMSPvHaD683x0KimXuYZcBdjNWNcJ8Dz5cvI7-4Qhy3Ig",
+      "developer": "aiHaejwo",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.aihaejwo.capital_gains_home",
+      "title": "양도소득세 계산기 - 1주택 비과세·장특공제·공동명의",
+      "released": "2026-11-23T14:03:24Z",
+      "icon": "https://play-lh.googleusercontent.com/lhXv8kis7-N_eKBdwihxgedfeO2XGv4vPW8333LaImzLXstmLthRTQaAANrlkAHKeu1cUep6wO0QYeXVywoVdA",
+      "developer": "aiHaejwo",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.aihaejwo.gift_inherit_tax",
+      "title": "증여세 상속세 계산기 - 혼인출산·10년합산 절세",
+      "released": "2026-11-23T13:58:05Z",
+      "icon": "https://play-lh.googleusercontent.com/urB_AVu1VyFTUPGzhqTbiKYFytY03cKofHFmfcASlOBGvZ3beBlmcgZcyG8un-f7ksj7vPbGLv3QEoKWuyc0cNs",
+      "developer": "aiHaejwo",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.awesomedev.farumasil",
+      "title": "파루 마실 — 조선의 밤 주사위 놀이",
+      "released": "2026-11-23T08:58:14Z",
+      "icon": "https://play-lh.googleusercontent.com/bH8qxfQN3r2CAvuGxAHqjXe_pY7ryGMg9fFX6_wxO4RFs6ETg2OcKZciyFa3QpF7SmrrlGHMgKHLTvg9Q65laQ",
+      "developer": "AWESOME Dev.",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
+      "id": "com.wordwalk.word_search_quest",
+      "title": "Themed Word Search: 단어 찾기 퀘스트",
+      "released": "2026-11-23T07:18:11Z",
+      "icon": "https://play-lh.googleusercontent.com/_cUN1T4pWi8oPipFa--iF7vAaPTc8kfDbHyXR9y-OwCvsnKTUJMOY2p9uvXQ9XAWGC8pRDcsIO-0MYcndN6n8A",
+      "developer": "lumendex",
+      "description": "",
+      "screenshots": [],
+      "details_version": 0
+    },
+    {
       "id": "kr.wepair.shop",
       "title": "위페어 파트너스",
       "released": "2026-11-23T00:48:45Z",
@@ -49,21 +656,6 @@
         "https://play-lh.googleusercontent.com/oKzvIMIXX7spcfOeIfrWCMn1ITN7whnZszo5Ed1BgaRFiBEO5Wx_qAcOouaqFlMiLh6iJvdyAMZQX0-7MibD",
         "https://play-lh.googleusercontent.com/cMlTnX2WYNIbjCj-Z8h0qd-_ux-EpdNsDmKQl4IKbQgVvVdflp5VDwaMnx3xVKviWuQpeltivfUUXBt1SHfmSw",
         "https://play-lh.googleusercontent.com/rRKcvUEppbZLWjpLYMzj-KTSGLwIgdmN9AnhURFxAtO6qTsz_s8ybQPZ8PGUvu5sKnyw5BNv8lwNca4lOdxc"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.tonydev901.hwpx",
-      "title": "바로문서 - hwp · 한글 문서 편집기",
-      "released": "2026-11-22T04:55:13Z",
-      "icon": "https://play-lh.googleusercontent.com/FLPm0z31OfsyjVTCverXr3MnvXo6d_wZoinKHgCgyL8wxs6khHSe8FqRav6DIPWRrnxw8oiqB9HlDvP-0lo2",
-      "developer": "Wilgon Lab",
-      "description": "받은 한글 문서의 빈칸을 휴대폰에서 채우세요. 바로문서는 HWP·HWPX 문서를 열어 본문과 표의 글자를 고치고, 원본을 보존하면서 수정한 내용을 새 파일로 저장할 수 있는 문서 앱입니다.\n\n• 표의 빈칸과 누름틀을 찾아 하나씩 입력할 수 있습니다.\n• 기기에 저장한 내 정보를 입력할 때 활용할 수 있습니다.\n• 기기 안 작업본에 편집 상태를 보관해 다시 이어서 작업할 수 있습니다.\n• HWP·HWPX로 사본을 저장하거나, 문서 페이지를 이미지로 담은 PDF를 만들 수 있습니다.\n• PDF 파일은 열어 보고 사본으로 저장하거나 공유할 수 있습니다.\n\n문서 형식과 구성에 따라 일부 내용이나 배치가 원본과 다르게 표시될 수 있습니다. 표·그림이 함께 있는 일부 문단은 개체 보호를 위해 편집이 제한됩니다. 이미지로 출력한 PDF에서는 글자를 선택할 수 없습니다. DOC·DOCX 보기와 편집은 현재 지원하지 않습니다. 중요한 문서는 저장한 사본을 원래 사용하던 문서 프로그램에서도 확인해 주세요.\n\n홈 화면에는 광고가 포함됩니다.\n이 앱은 한글과컴퓨터의 공식 제품이 아닙니다.\n\n지원: tonydev901@gmail.com\n개인정보처리방침: https://wilgon456.github.io/barodocs-policy/privacy.html",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/MUwfiNozpFIgN7t_xTbeJrtgKn8WlUpOB_t1Y1yvQKEK8eULvdempnd7axj6jj79vKP5XAA0nV3sLV-YTZpEuWQ",
-        "https://play-lh.googleusercontent.com/72AFCgsF7r3-spGRvh759fCyYNKDKlHtca5ix7UGG3a32LPDt7pMDr1pFo9Zzd6KoSk_OO7r2KFr0vA6LSiK",
-        "https://play-lh.googleusercontent.com/6-4PmH9mc9cQCpA0EkiUwg0rq_blKtSr99ZRTkgXOYZgR0MS1duGaqpQhnWeAEIk5-3eil5wRKKOoTaVRIqoCg",
-        "https://play-lh.googleusercontent.com/DYZHXEYtOwy9JNpWhpVJ5dJz9A2_F7rT2qRrUVC4f9PgVAfSYBkwF3TJe0Wnyxh5XSTCggDQUo3tIDKim_td"
       ],
       "details_version": 2
     }
