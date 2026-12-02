@@ -1,0 +1,51 @@
+name: Generate and publish discovery cards
+on:
+  workflow_dispatch:
+    inputs:
+      category:
+        type: choice
+        options: [github, services, development, life, civic, insights]
+        required: true
+      count:
+        type: string
+        default: '3'
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate from public sources
+        env:
+          CATEGORY: ${{ inputs.category }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          bash feed/with_model.sh python3 feed/public_generation.py --generate "$CATEGORY" \
+            --count "$COUNT" --batch "$RUNNER_TEMP/discovery-batch.json"
+      - name: Publish validated cards
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            count="$(python3 feed/public_generation.py --apply --batch "$RUNNER_TEMP/discovery-batch.json")"
+            if [[ "$count" == 0 ]]; then
+              echo "새로 공개할 카드가 없습니다." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git add published.json
+            git commit -m 'Publish new discovery cards'
+            if git push origin HEAD:main; then
+              echo "새 카드 ${count}장 공개 완료." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          exit 1

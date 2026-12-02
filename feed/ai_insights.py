@@ -65,12 +65,12 @@ def candidates(feed, items, now):
     return result
 
 
-def ask_model(pool):
+def ask_model(pool, *, editor=EDITOR, schema=SCHEMA):
     payload = {
         "model": "qwen3-4b",
-        "messages": [{"role": "system", "content": EDITOR}, {"role": "user",
+        "messages": [{"role": "system", "content": editor}, {"role": "user",
                      "content": json.dumps(list(pool.values()), ensure_ascii=False)}],
-        "response_format": {"type": "json_object", "schema": SCHEMA},
+        "response_format": {"type": "json_object", "schema": schema},
         "temperature": 0.2,
         "max_tokens": 1300,
     }
