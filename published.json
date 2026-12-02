@@ -36,6 +36,12 @@
       "title": "AI 사용 허용 표시",
       "url": "https://agentsp.lease/",
       "description": "11월 18일 Show HN 공개 소개\n\n프로젝트에 AI 사용을 허용하거나 금지하는 상태를 표시하는 기능을 제공합니다. 사용자에게 명확한 가이드를 제공합니다.\n\nAI 도구를 사용할 때 프로젝트의 정책을 즉시 파악할 수 있도록 하는 간편한 시각적 도구입니다.\n\n생각해 볼 점 · 내가 개발하는 프로젝트에서 AI를 사용할 수 있는지, 금지할 수 있는지 어떻게 명확히 알려야 하나요?\n\nAI 작성 · 편집 검토"
+    },
+    {
+      "id": "auto-insights-d882350a878cfb0a1acaa66",
+      "title": "Microsoft Copilot를 활용한 공항 여행 디자인",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+      "description": "공식 발표 · AI 요약\n\nMicrosoft Copilot을 활용해 미래 공항 여행 경험을 설계하고 있다.\n\n공항에서 고객의 행동과 요구를 실시간으로 이해하고 맞춤형 서비스를 제공할 수 있다.\n\n생각해 볼 점 · 내가 여행을 할 때 공항에서 어떤 서비스를 더 편리하게 만들고 싶나요?"
     }
   ]
 }
