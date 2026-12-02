@@ -132,6 +132,8 @@ def candidates(group, rows, published, now):
         used_urls.add(original_key)
         result[ident] = {"id": ident, "title": title[:100], "source": summary[:620],
                          "url": url}
+        if group == "github":
+            result[ident].update(language=row.get("language"), weekly_stars=row.get("weekly_stars"))
         if len(result) == 9:
             break
     return result
@@ -185,10 +187,44 @@ def generate(group, count):
         except ValueError as error:
             print(f"{group}: invalid model response ({error})", flush=True)
             if size == 4:
+                if group == "github":
+                    return github_source_cards(pool, count)
                 raise
             continue
-        if result or size == 4:
+        if result:
             return result
+    return github_source_cards(pool, count) if group == "github" else []
+
+
+def github_source_cards(pool, count):
+    """Publish observed repository facts when a model summary cannot be verified."""
+    cards = []
+    for ident, row in pool.items():
+        url = urlsplit(row["url"])
+        if url.hostname != "github.com" or not re.fullmatch(r"/[\w.-]+/[\w.-]+/?", url.path, re.ASCII):
+            continue
+        title = url.path.strip("/")
+        details = []
+        language = row["language"]
+        if isinstance(language, str) and re.fullmatch(r"[A-Za-z0-9 +#.-]{1,32}", language):
+            details.append(f"GitHub 목록의 언어는 {language}입니다.")
+        weekly = row["weekly_stars"]
+        if type(weekly) is int and weekly > 0:
+            details.append(f"수집 당시 이번 주 별 증가량은 {weekly:,}개입니다.")
+        if not details:
+            continue
+        card = {"id": ident, "title": title, "url": row["url"],
+                "description": "GitHub 주간 인기 목록 · 수집 데이터\n\n"
+                               + " ".join(details)
+                               + " 기능과 설치 방법은 원문 README에서 확인할 수 있어요."}
+        try:
+            validate(card)
+        except ValueError:
+            continue
+        cards.append(card)
+        if len(cards) == count:
+            break
+    return cards
 
 
 def draft(group, pool, count):
