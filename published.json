@@ -60,6 +60,12 @@
       "title": "사용 기록 추적 기능 문서화",
       "url": "https://github.com/openinfraops/powershell-dsc-pullserver/issues/95",
       "description": "개발 문제 · AI 요약\n\n서버는 이미 사용 기록 이벤트를 기록하고 있지만, 이 기능에 대한 문서화가 부족하여 운영자들이 이 기능을 평가하거나 마이그레이션 시에 어려움을 겪고 있음.\n\n기존 Windows DSC Pull Server에서 mTLS를 사용하는 경우, 기록 기능의 구체적인 동작을 이해하기 위해 문서화가 필요함.\n\n생각해 볼 점 · 내가 사용하는 시스템에서 어떤 이벤트가 기록되고 있는지, 그 기록이 어떤 상황에서 유용할 수 있을까?"
+    },
+    {
+      "id": "auto-services-f19ccb29581d5f5bbfbf255",
+      "title": "TinyFloor 가상 사무실",
+      "url": "https://app.tinyfloor.com/lobby",
+      "description": "새로운 서비스 · AI 요약\n\n원격 팀이 가상 사무실에서 일할 수 있으며, 직원들이 일하는 동안 동료와 직접 대화할 수 있도록 프로ximity 콜 기능을 제공합니다.\n\n직접 만나는 것처럼 대화하는 기능은 팀 간의 신뢰와 소통을 강화할 수 있습니다.\n\n생각해 볼 점 · 내 팀이 자주 회의를 하지 않고 직접 대화를 나누는 걸 선호한다면, 이 도구를 어떻게 활용할 수 있을까요?"
     }
   ]
 }
