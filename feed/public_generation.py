@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 import ai_insights
-from publish_card import FEED, validate
+from publish_card import FEED, excluded_ids, validate
 
 SOURCES = {
     "github": ("trending.json", "repos", "GitHub 인기 프로젝트"),
@@ -94,7 +94,7 @@ def canonical(url):
 
 
 def candidates(group, rows, published, now):
-    used = {card["id"] for card in published}
+    used = {card["id"] for card in published} | excluded_ids()
     used_urls = {canonical(card["url"]) for card in published}
     result = {}
     for row in rows:
@@ -266,7 +266,7 @@ def apply(cards):
     if state.get("version") != 1 or not isinstance(state.get("cards"), list):
         raise ValueError("Unsupported feed")
     existing = state["cards"]
-    by_id = {card["id"] for card in existing}
+    by_id = {card["id"] for card in existing} | excluded_ids()
     urls = {canonical(card["url"]) for card in existing}
     new = []
     for card in cards:
