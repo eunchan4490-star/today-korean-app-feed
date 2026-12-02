@@ -221,15 +221,35 @@ def apply(cards):
     return len(new)
 
 
+def generate_daily(count):
+    cards = []
+    failed = []
+    for group in SOURCES:
+        try:
+            batch = generate(group, count)
+        except Exception as error:
+            print(f"{group}: {type(error).__name__}", flush=True)
+            failed.append(group)
+            continue
+        print(f"{group}: {len(batch)} validated", flush=True)
+        cards.extend(batch)
+    return cards, failed
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--generate", choices=SOURCES)
+    mode.add_argument("--generate", choices=[*SOURCES, "all"])
     mode.add_argument("--apply", action="store_true")
     parser.add_argument("--count", type=int, choices=range(1, 4), default=3)
     parser.add_argument("--batch", type=Path, required=True)
     args = parser.parse_args()
-    if args.generate:
+    if args.generate == "all":
+        cards, failed = generate_daily(args.count)
+        args.batch.write_text(json.dumps(cards, ensure_ascii=False))
+        if failed:
+            parser.exit(1, f"Some categories failed: {', '.join(failed)}\n")
+    elif args.generate:
         args.batch.write_text(json.dumps(generate(args.generate, args.count), ensure_ascii=False))
     else:
         print(apply(json.loads(args.batch.read_text())))

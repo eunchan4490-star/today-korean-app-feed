@@ -48,3 +48,17 @@ class PublicGenerationTest(unittest.TestCase):
                 self.assertEqual(public.apply([new]), 1)
                 self.assertEqual(public.apply([new]), 0)
             self.assertEqual(json.loads(path.read_text())["cards"], [old, new])
+
+    def test_daily_generation_keeps_successes_and_reports_failed_categories(self):
+        def generate(group, count):
+            self.assertEqual(count, 2)
+            if group == "civic":
+                raise OSError("Unavailable")
+            return [{"id": group}]
+
+        with patch.object(public, "generate", side_effect=generate):
+            cards, failed = public.generate_daily(2)
+
+        self.assertEqual(failed, ["civic"])
+        self.assertEqual([card["id"] for card in cards],
+                         [group for group in public.SOURCES if group != "civic"])

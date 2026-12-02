@@ -1,10 +1,12 @@
 name: Generate and publish discovery cards
 on:
+  schedule:
+    - cron: '0 22 * * *' # 07:00 Asia/Seoul
   workflow_dispatch:
     inputs:
       category:
         type: choice
-        options: [github, services, development, life, civic, insights]
+        options: [github, services, development, life, civic, insights, all]
         required: true
       count:
         type: string
@@ -17,19 +19,21 @@ jobs:
   generate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Generate from public sources
         env:
-          CATEGORY: ${{ inputs.category }}
-          COUNT: ${{ inputs.count }}
+          CATEGORY: ${{ inputs.category || 'all' }}
+          COUNT: ${{ inputs.count || '3' }}
         run: |
           bash feed/with_model.sh python3 feed/public_generation.py --generate "$CATEGORY" \
             --count "$COUNT" --batch "$RUNNER_TEMP/discovery-batch.json"
       - name: Publish validated cards
+        if: ${{ !cancelled() }}
         run: |
           set -euo pipefail
+          if [[ ! -f "$RUNNER_TEMP/discovery-batch.json" ]]; then exit 1; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3 4 5; do
