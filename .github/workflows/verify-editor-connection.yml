@@ -1,0 +1,12 @@
+name: Verify discovery editor connection
+
+on: workflow_dispatch
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm repository dispatch access
+        run: echo 'The editor can dispatch a workflow in this repository.'
