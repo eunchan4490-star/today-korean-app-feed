@@ -54,6 +54,12 @@
       "title": "OpenAI와 AWS, 사이버 보안 및 AI 생산 확대",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "description": "공식 발표 · AI 요약\n\nOpenAI와 AWS가 업계의 사이버 보안 강화와 AI 생산 도입을 돕기 위해 파트너십을 확대했다.\n\n기업이 실제 환경에서 AI를 안전하게 적용하고 보안을 강화할 수 있도록 지원한다.\n\n생각해 볼 점 · 우리 기업의 사이버 보안 전략에 AI를 어떻게 통합할 수 있을까?"
+    },
+    {
+      "id": "auto-development-7ddeba36759096a5aa26dc9",
+      "title": "사용 기록 추적 기능 문서화",
+      "url": "https://github.com/openinfraops/powershell-dsc-pullserver/issues/95",
+      "description": "개발 문제 · AI 요약\n\n서버는 이미 사용 기록 이벤트를 기록하고 있지만, 이 기능에 대한 문서화가 부족하여 운영자들이 이 기능을 평가하거나 마이그레이션 시에 어려움을 겪고 있음.\n\n기존 Windows DSC Pull Server에서 mTLS를 사용하는 경우, 기록 기능의 구체적인 동작을 이해하기 위해 문서화가 필요함.\n\n생각해 볼 점 · 내가 사용하는 시스템에서 어떤 이벤트가 기록되고 있는지, 그 기록이 어떤 상황에서 유용할 수 있을까?"
     }
   ]
 }
