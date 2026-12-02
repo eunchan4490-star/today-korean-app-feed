@@ -178,16 +178,50 @@ def generate(group, count):
     pool = candidates(group, rows, json.loads(FEED.read_text())["cards"], now)
     if not pool:
         return []
+    ai_insights.wait_for_model()
+    for size in (9, 4):
+        try:
+            result = draft(group, dict(list(pool.items())[:size]), count)
+        except ValueError as error:
+            print(f"{group}: invalid model response ({error})", flush=True)
+            if size == 4:
+                raise
+            continue
+        if result or size == 4:
+            return result
+
+
+def draft(group, pool, count):
     schema = json.loads(json.dumps(ai_insights.SCHEMA))
     cards = schema["properties"]["cards"]
     cards["maxItems"] = count
-    cards["items"]["properties"][EVIDENCE] = {"type": "string"}
+    fields = cards["items"]["properties"]
     cards["items"]["required"].append(EVIDENCE)
-    ai_insights.wait_for_model()
-    prompt = ai_insights.EDITOR + "\n" + INSTRUCTIONS + f"\n{SOURCES[group][2]} 카드 최대 {count}장."
-    prompt_pool = {ident: {key: value for key, value in row.items() if key != "url"}
-                   for ident, row in pool.items()}
-    response = ai_insights.ask_model(prompt_pool, editor=prompt, schema=schema)
+    options = {}
+    for index, (ident, row) in enumerate(pool.items(), 1):
+        code = str(index)
+        excerpt = row["source"][:100].rstrip()
+        options[code] = (ident, {
+            "id": code, "title": row["title"], "source": row["source"],
+            "allowed_evidence": excerpt,
+        })
+    fields["id"]["enum"] = list(options)
+    fields[EVIDENCE] = {"type": "string", "enum": list(dict.fromkeys(
+        row["allowed_evidence"] for _, row in options.values()
+    ))}
+    prompt = ai_insights.EDITOR + "\n" + INSTRUCTIONS + (
+        f"\n{SOURCES[group][2]} 카드 최대 {count}장. "
+        "각 카드의 id는 후보에 주어진 숫자 문자열을 쓰세요. "
+        "evidence_quote에는 같은 id 후보의 allowed_evidence를 한 글자도 바꾸지 말고 넣으세요. "
+        "회사의 지원 기능이나 사용자가 실제로 겪은 상황이 보이는 후보를 우선하세요."
+    )
+    public_inputs = {code: row for code, (_, row) in options.items()}
+    response = ai_insights.ask_model(public_inputs, editor=prompt, schema=schema)
+    if isinstance(response, dict) and isinstance(response.get("cards"), list):
+        for row in response["cards"]:
+            if isinstance(row, dict) and isinstance(row.get("id"), str) and row["id"] in options:
+                ident, original = options[row["id"]]
+                row["id"] = ident if row.get(EVIDENCE) == original["allowed_evidence"] else ""
     return prepare(group, response, pool, count)
 
 
