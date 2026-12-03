@@ -84,6 +84,12 @@
       "title": "자동화된 개발자 에이전트가 소프트웨어 엔지니어링을 변화시키고 있다",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "description": "공식 발표 · AI 요약\n\nGoogle Antigravity팀의 Varun Mohan은 자동화 에이전트와 Gemini 4가 일상적인 소프트웨어 개발을 어떻게 변화시키고 있는지 설명한다.\n\n개발자가 코드를 직접 작성하는 대신, AI 에이전트가 자동으로 분석하고 실행하는 작업을 수행할 수 있다.\n\n생각해 볼 점 · 내가 개발하는 프로젝트에서 AI 에이전트가 어떤 역할을 할 수 있을까?"
+    },
+    {
+      "id": "gpt-insights-8cf0f4d9-d53d-436a-83ad-1b28ab071ce9",
+      "title": "구글, 검색·지도·쇼핑 기록은 남기고 AI 학습은 끄는 설정 도입",
+      "description": "무엇이 나왔나\n구글은 검색 서비스 기록에 새 AI 학습 제어 설정을 배포 중이라고 밝혔다. 검색·지도·쇼핑 기록을 보관하면서도 해당 기록이 AI 모델 학습에 쓰이지 않도록 설정할 수 있다.\n\n왜 주목할까\n기록을 남길지와 학습에 제공할지를 따로 결정할 수 있어, 나중에 다시 찾아볼 기록을 지우지 않고도 데이터 사용 범위를 조절할 수 있다.\n\n생각해 볼 질문\n검색·지도·쇼핑 기록 중 나중에 다시 볼 필요는 있지만 AI 학습에는 쓰이지 않았으면 하는 기록은 무엇인가요?",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     }
   ]
 }
