@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "title": "비대면진료 후 조제약을 약국 밖에서 받을 수 있는 경우",
+      "law": "의료법 제34조의5",
+      "stage": "promulgated",
+      "effective_date": "2026-12-24",
+      "facts": "비대면진료 후 발급된 처방전에 따라 약국에서 조제한 의약품을, 법에서 정한 환자에게 약국 밖에서 인도할 수 있도록 근거가 마련됐다.",
+      "limits": "섬·벽지 거주자, 거동이 불편한 사람, 희귀질환자 등 법령에서 정한 환자가 대상이다. 약국개설자가 보건복지부령으로 정하는 지역에서 인도할 수 있는 조제약에 한하며, 일반 의약품의 온라인 판매를 허용하는 규정은 아니다.",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279731",
+      "verified_with": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785554"
+    },
+    {
+      "title": "해외 직구 어린이제품에도 정부 안전성조사",
+      "law": "어린이제품 안전 특별법",
+      "stage": "promulgated",
+      "effective_date": "2026-12-03",
+      "facts": "자가 사용을 목적으로 해외 플랫폼에서 직접 구매한 어린이제품에 대해 산업통상부장관이 안전성조사를 할 수 있게 된다.",
+      "limits": "위해 우려가 있는 제품에는 반송·폐기나 개선조치를 요청할 수 있다. 해외 플랫폼의 모든 상품에 안전 인증을 부여하는 제도는 아니다.",
+      "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A0%9C%ED%92%88%EC%95%88%EC%A0%84%ED%8A%B9%EB%B3%84%EB%B2%95",
+      "verified_with": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791663"
+    },
+    {
+      "title": "안전성이 확인된 페달 오조작 방지장치 튜닝 절차 간소화",
+      "law": "자동차관리법",
+      "stage": "promulgated",
+      "effective_date": "2026-12-17",
+      "facts": "법률에 페달 오조작 방지장치가 정의되고, 튜닝 승인권자가 안전성을 확인한 장치를 사용하면 튜닝 승인과 검사가 면제될 수 있다.",
+      "limits": "안전성이 확인된 장치를 쓰는 경우에 한한다. 정부가 비용을 지원할 법적 근거와 모든 운전자가 지원금을 받는 것은 구별된다.",
+      "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95",
+      "verified_with": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791663"
+    }
+  ]
+}
