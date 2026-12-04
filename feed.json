@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:11:44.566962+00:00",
+  "updated_at": "2026-12-04T12:25:05.445597+00:00",
   "source": "Play API",
   "apps": [
     {
@@ -55,7 +55,7 @@
     },
     {
       "id": "kr.co.luckytest",
-      "title": "행운테스트 - 로또번호·행운카드",
+      "title": "행운테스트 - 로또번호.사주",
       "released": "2026-11-29T11:22:22Z",
       "icon": "https://play-lh.googleusercontent.com/wfX3Aqomql-eSJ9rMwNYMELILQ-8eevCS3bAoapgfmx498oEvlK-940t82KohfI-hFcWE3qqw0M0dDB_-gRb",
       "developer": "PEPPERCODE",
@@ -156,7 +156,7 @@
       "id": "net.gamebitapp.janggicamp",
       "title": "켜자마자 장기 퍼즐 - 외통, 장군 묘수풀이",
       "released": "2026-11-27T08:37:20Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphahhtJ4L-F3oUw2oUN_Kb86IAC55myUS27pYGPiy-W3QHsZRuyILAsxu2J3zj9Wh3oBo9PVZ2DXvsrKm1F0uxpeARvUCw",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbJxhdbabiTL17PYtzj3eG0G1ttGuIhc_1j1OhvRWzH5BLhf44lPhiJTZSHddvPnVJYidDHEMzZZ95dawTE0oNksNW4RA",
       "developer": "Yessi · WellBit",
       "description": "폰을 켜면 잠금화면에 장기 묘수풀이가 기다리고 있어요.\n앱을 찾아 열 필요 없이, 그 자리에서 외통 문제들을 풀어 보세요.\n\n♟️ 잠금화면에서 바로 묘수풀이\n화면을 켜면 풀던 문제가 바로 떠 있어요.\n버스를 기다리는 1분에도 외통 한 번 부를 수 있어요.\n\n🎯 정해진 수 안에 외통\n1수 외통부터 5수 외통까지, 매 수 장군을 부르며 궁을 몰아붙여요.\n정해진 수 안에 외통을 부르는 그 한 수를 찾아보세요.\n\n🎁 3,000개의 묘수풀이가 100% 무료\n입문, 중수,고수 1,000문제씩, 3,000문제를 모두 무료로 풀 수 있어요.\n돈을 내야 열리는 문제는 하나도 없어요.\n\n📈 풀수록 내 실력에 맞춰지는 문제\n처음에 입문, 중수, 고수 중에 고르거나, 세 문제를 풀어 실력을 정해요.\n풀 때마다 레이팅이 오르내리고, 다음 문제가 그 실력에 맞춰 나와요.\n\n🔍 틀린 이유까지 그림으로\n틀린 수를 두면 '왜 틀렸나'에서 한이 어떻게 빠져나가는지 장기판 위에 그려 보여 줘요. '위험 보기'를 누르면 한이 노리는 외통 수도 미리 볼 수 있어요.\n\n📊 약한 유형만 모아 집중 훈련\n기록에서 유형마다 성공률을 보고, 가장 약한 유형을 알려 드려요.\n집중 팩을 고르면 그 유형 문제만 나와요.\n\n🪵 내 손에 맞는 장기판\n장기판은 원목 · 한지 · 밤 서재, 말 글자는 한자 · 한글 중에 골라요.\n말 놓는 소리도 원목 · 조약돌 · 펠트 중에서 고를 수 있어요.\n\n☕ 시간 제한 없이 편안하게\n제한 시간이 없으니 서두를 일도 없어요.\n한 수만 두고 나가도, 다음에 켜면 그 문제에서 이어져요.\n\n📌 이런 것도 할 수 있어요\n• 막히면 힌트를 두 번까지 받을 수 있어요. 처음엔 부를 수 있는 장군 수를, 다음엔 움직일 말을 알려 줘요.\n• 문제를 풀고 나면 외통까지의 수순을 한 수씩 되짚어 볼 수 있어요.\n• 기보 표기를 켜고 풀 수도 있어요.\n• 말은 눌러서 두거나 끌어서 둘 수 있어요.\n• 연달아 맞히면 연승이 쌓여요.\n• 소리 크기와 진동은 설정에서 조절하고, 잠금화면은 잠시 꺼 둘 수도 있어요.\n• 바라는 점이 있으면 설정의 의견 보내기로 알려 주세요.\n\n폰을 켤 때마다 외통 한 번. 잠금화면 장기훈련소에서 수읽기를 다져 보세요.",
       "screenshots": [
@@ -265,121 +265,6 @@
         "https://play-lh.googleusercontent.com/DMRVOOYbFwAyQ2TuRVnliyispEfYK_E5VzQ9u9bZFOQCDQ7c0itM7Xnv3XSit8MLBZHEJMcgU36zvpM4gxwH0Q8",
         "https://play-lh.googleusercontent.com/E-HTN5i3-PTZODeSDLuLWL6NESpcsIb87yasmXVIisP8zgC7moWNpsNFnn6u0C38CHDQMIkJIPQMHvfp8c6OFQ",
         "https://play-lh.googleusercontent.com/1DeaD233nH6xfY4dXFXCB0grJ9xLkQIa5jvtsm9AZeBCx_j5xpaTa8KTrOxaoaQWHTpOCIgjLpy2za5R1nlS"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.imagestory.memoryvault",
-      "title": "기억금고 - 1초 복약 주차 물건 위치 위젯",
-      "released": "2026-11-26T23:47:15Z",
-      "icon": "https://play-lh.googleusercontent.com/FKViCUi1-os8IcE51uWg8p0a5bICe-anmKUpabXEwGr5w-wPrWDyZaIfALQNUiYhfZAHW0HcVO4w1qOsPTvK",
-      "developer": "곁에있는 개발자",
-      "description": "매일 반복되는 일상, 더 이상 복잡하게 적고 헤매지 마세요!\n'기억금고'는 복잡한 가입이나 어려운 설정 없이, 꼭 기억해야 할 일상을 1초 만에 확인하고 안전하게 보관하는 초간단 프라이빗 유틸리티입니다.\n\n■ 핵심 주요 기능\n\n1. 💊 아침·점심·저녁 1초 복약 체크\n- \"아침 먹고 약 먹었나?\" 헷갈릴 필요 없이 원터치로 도장 쾅!\n- 복잡한 알람 설정 없이 [아침 / 점심 / 저녁] 즉시 완료 체크\n- 잊지 않도록 깔끔한 정시 리마인더 알림 제공\n\n2. 🚗 스마트 주차 타이머 & 위치 찾기\n- 넓은 마트나 지하 주차장에서 내 차 찾느라 헤매지 마세요.\n- 사진 한 장 찍으면 기둥 번호(B2, H-14 등) 0.05초 자동 인식!\n- 사진 찍은 순간부터 실시간 주차 경과 시간 초 단위 카운팅\n- 출차할 때는 카카오맵·네이버지도·티맵으로 1초 만에 도보 길찾기\n\n3. 📍 현장 장비 & 물건 위치 기록\n- 회사 에어컨, 현장 공구, 반출 비품이 어디에 있는지 1초 확인!\n- 사진 촬영 즉시 현재 도로명 주소 자동 태깅 및 상태 칩([사무실]/[현장반출]/[수리중]) 관리\n- 지도 길찾기 연동으로 외근 및 현장 이동 시 신속한 위치 확인\n\n4. 📱 2×2 컴팩트 네이티브 홈 위젯\n- 굳이 앱을 켜지 않아도 스마트폰 홈 화면에서 0초 확인!\n- 바탕화면에서 실시간 복약 도장 현황과 주차 경과 시간(⏱️)이 배터리 소모 0으로 실시간 표시\n\n5. 🔒 철저한 100% 온디바이스 개인정보 보안\n- '기억금고'는 외부 서버로 사진이나 개인정보를 단 1바이트도 전송하지 않습니다.\n- 모든 데이터는 내 스마트폰 내부 암호화 DB에만 안전하게 보관됩니다.\n- 지문 인식 생체 보안으로 중요한 메모와 사진을 안전하게 지켜드립니다.\n\n■ 이런 분들께 강력 추천합니다!\n- 매일 챙겨 먹어야 하는 약, 영양제 복약 여부를 자꾸 깜빡하시는 분\n- 넓은 주차장에 차를 대고 층수나 기둥 번호를 잊어버려 고생하셨던 분\n- 외근·시공 현장 장비나 물건의 위치를 사진과 주소로 즉시 기록해야 하는 분\n- 복잡하고 광고투성이인 무거운 앱 대신 1초 만에 끝나는 초간단 위젯을 원하시는 분\n\n지금 바로 '기억금고'로 일상의 번거로움을 1초 만에 가볍게 비워보세요!\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/lsHP52SBE1AV66ePUB9rBDlxFdG0pNDQ-xauHWBk_oaCPMWmPzWJOc7K1TSFdWMVKN77XYoi9ZZb2nBdyN_n",
-        "https://play-lh.googleusercontent.com/8yWcsUHPaH5ZtDAOajULq-P3ddk9UffdNaxxRVzbis8jtgbAxpS78BDMp66tXFH9zXcRioF7Abpem6wKjPQq",
-        "https://play-lh.googleusercontent.com/tozIPipD-XFdgGbMeK0tTXa-FV8j7_W28gHzBA2rHPBLoL2Oqkroh3zDCu35lBGM1raKfyNx2AP0UctGI-TbvQ",
-        "https://play-lh.googleusercontent.com/7hGHiCWxBREVefFlk30zim1nKAMWDbIFOeHh3K1kqKqkeqKlSCK_pKEjIPoJYQcJifj-LCmlx86_CpQnJtWqiOU"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "xyz.linkonomy.onemorerung",
-      "title": "한 줄만 더",
-      "released": "2026-11-26T23:40:27Z",
-      "icon": "https://play-lh.googleusercontent.com/-iGGrZ3K6kMzL8vPdwbVqbu1PoyNG_tEnl6_3yvXnjmHqwZBw0mY-3NWySUJpqHR44rM2UX6FHEjkq2Va5Yl",
-      "developer": "Linkonomy Inc.",
-      "description": "모루가 가시밭으로 향하고 있나요? 출발 전에 가로줄을 더하거나 지워 보물로 가는 길을 만들어 보세요. 탐험가는 가로줄을 만나면 건너가고, 포털을 만나면 지정된 칸으로 돌아가 다시 내려옵니다. 체력, 편집 횟수, 출구 보상을 살펴 한 수를 결정하세요.\n\n● 이야기 원정에서 6개 월드와 60개 스테이지를 탐험하세요. 같은 판에서도 남은 체력과 보물 등 목표에 맞춰 다른 길을 찾을 수 있어요.\n● 1-3을 클리어하면 별길 퍼즐 금고가 열립니다. 포털 타기, 보석 모으기, 편집 남기기 등 고정 퍼즐 60개에 도전하세요.\n● 자유 원정은 최대 6층입니다. 층 사이에서 유물을 고르고, 손에 든 별조각을 챙겨 귀환할지 다음 층으로 내려갈지 결정하세요.\n● 오늘의 별길에서 매일 바뀌는 판을 풀고, 도전 코드로 같은 판을 친구와 공유하세요. 받은 코드는 연습으로 열립니다.\n● 모루, 나리, 보리, 토토 중 동료를 고르고, 모은 별조각으로 원하는 외형을 해금하세요.\n\n첫 실행에서 기본 조작을 연습할 수 있습니다. 계정 없이 시작할 수 있으며 진행 기록은 기기에 저장됩니다. 이야기 원정과 퍼즐 금고는 오프라인에서도 플레이할 수 있습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/603yYCamYmfnRVp5cXp82stLrSCYJz31LCl2ruoJq-CsnB7UYdU73KGfYRcE3o-Olhdd1JDDmOR8b0sMPyuLxA",
-        "https://play-lh.googleusercontent.com/jL7ZBE_W7KWdWpEaZNdZJKAM-de6wFeLYXX0ggo7_2NL16X9y_u-UNtr96oZR99Ekm5w2NoSaW20R_gU3cm_kA",
-        "https://play-lh.googleusercontent.com/D_f9A2t24w9p63rUjf7PSDVx7G8P5VoTNZs73ymCcqnMDp7cGsiCtzwYQkZq56damydTEavdnrrU5n_Jvu1s",
-        "https://play-lh.googleusercontent.com/bkYTSsQULcZAkxWs0ObMfq7x1uDbANoHBURIDuv-mL_jH9fmUQaf-rq2_aaye2Ta2G7LKQ6w93lst724HPyQtA",
-        "https://play-lh.googleusercontent.com/nj-VMzlaPb0ntP_Kcs2IaRxCiis1ukJGTKLlgPoKMoexi-CL7MlbxBsbXxjLUAwzxGnjxQ4TaC2e7hQC0CIa6Q",
-        "https://play-lh.googleusercontent.com/_E3GMwKOzOy7h7Il5vMgTTYP8BNXb4Nfq__RqRXdKV4lnKPU4NtWNdJfynKbDF-ZJooze1rKyajaksn6azv0KQ"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.abledoplan.baseballcareer",
-      "title": "야구선수 키우기 - 고교 야구 · 야구 시뮬레이션 게임",
-      "released": "2026-11-26T17:07:08Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb_pge5Dnx575AOLcd6FUEba4dEJFtnMaJVXd2qcxt5f5DvPGI9iWyE2UdA8SLubSDTQwP9u3o2NzNxw58RfdLo1eF0Yw",
-      "developer": "에이블",
-      "description": "고교 1학년 야구부원으로 시작해 드래프트, 1군 데뷔, FA, 해외 진출, 그리고 은퇴까지. 한 선수의 야구 인생을 한 주씩 키워 가는 야구 시뮬레이션 게임이에요.\n\n■ 나만의 선수 만들기\n· 이름 · 등번호 · 출신 지역 · 야수/투수 · 포지션\n· 투타 5가지: 우투우타 · 우투좌타 · 좌투좌타 · 좌투우타 · 스위치\n· 성향 2개: 노력파 · 강심장 · 철인 · 천재 · 스타성 · 늦게 피는 꽃 등\n· 커리어 칸 5개로 여러 선수를 함께 키워요\n\n■ 한 주씩 키우는 성장\n· 이번 주 훈련과 강도를 고르고 한 주씩 넘겨요\n· 빨리 넘기기: 같은 훈련으로 계속, 또는 큰 일까지\n· 진로 카드로 지금 드래프트가 열리면 어디쯤인지 바로 보여요\n\n■ TV 중계처럼 보는 하이라이트\n· 중요한 타석 · 승부에서 노림수를 골라요(직구 · 변화구 · 공 보기 · 밀어치기)\n· 투수라면 구종과 코스를 골라 던져요\n· 투구 장면 뒤 그라운드에서 타구와 주자가 움직여요\n\n■ 보정 없는 공정한 계산\n· 안타 · 장타 · 볼넷 · 삼진 · 범타 확률이 그대로 보여요\n· 능력치와 운으로만 결과가 정해져요\n\n■ 갈림길마다 선택\n· 이벤트 글에서 고른 대로 이야기가 달라져요\n· 드래프트 · 1군 콜업 · 군 복무 · FA 계약 · 트레이드 · 해외 리그 · 국제 대회\n\n■ 기록 · 팀 · 명예\n· 능력치 그래프로 또래 평균 · 상위 10%와 견줘요\n· 시즌 · 통산 · 해마다 기록, 기대 vs 실제\n· 가상 10구단 리그 승률표, 우리 팀 전력과 상대 일정\n· 대회 우승 · 수상 트로피 진열장, 명예의 전당\n\n■ 은퇴 엔딩\n· 은퇴하면 커리어의 명장면을 한 장씩 돌아봐요\n· 커리어 카드를 그림으로 공유해요\n· 유산 포인트로 새 커리어를 조금 더 앞서 시작해요\n\n■ 설정\n· 소리 · 진동 켜고 끄기, 빨리 넘기기 기본값, 구단 이름 바꾸기\n\n※ 로그인 없이 바로 시작하고, 인터넷이 없어도 끝까지 즐길 수 있어요. 기록은 폰 안에만 남아요.\n※ 리그 · 구단 · 선수 · 대회 이름은 모두 가상이며 실제 리그 · 구단과 관계없어요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbRU1_9UNYcJHvG2M0HN1enGs309XXbbX0rqSHX7mi64s6JfSYninp6SgJuITvdv2iEZowaxVh8YNYeiezp5DnL11_Uges8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbyVPCcaSHqEV3X7oZfKOwvD_rLu-0CHXEdQ_xyaTpBDSTX1uZ5mH-3JfXdPdMTYldY5OYtyHKBvDo-X0t-KJeKDcLLknI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaHGRKJdUVUaS3_kmU6d_BhCGBwxg_-C-XPpG9VY-zCU0Cz5l1VTny9df3m9_ZakuE_QGOlAwG3Oz4JUkuZ1AiAkipFul1w",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphburj4nTddsUzUWuEcYuQqQFfmagVNHU7w7RxVontyCIZqbnn7zV_75x9v7HPJa14lk1c_3hKRNqqhy51_tmpDG-wrTFQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaevjU8lR5CmysiYJT4xWsTyqdCBDN3jWuBr5OisPz9uK6dTqqAPa-nzlYRy8ZcrQDBu_Z2uP57BJZI9vkrKuYP9hx__Vlp",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaR-nzG4-45UWQEPvQRvZVLgsspVkfSaZWwrsNN7-qjkRyfTwxxsKyiPesWrYYbZR9ew9iay4xv6jxK-YUt_f7cQ6eDldU"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.paddlekayak.game",
-      "title": "영차영차 카약: 보트 레이싱 게임",
-      "released": "2026-11-26T15:57:08Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0AQ4MnZOv2CWqclz9uNBIyfdxOTXWvHHPHIHf7gcW8lDLI8ukBDLn-fhniSzdk6b-rvk8wAdeJyVy6guZPK5iWL6l3fs",
-      "developer": "Daehwan",
-      "description": "영차영차 카약은 한 손으로 즐기는 보트 레이싱 게임입니다.\n화면 왼쪽을 누르면 왼쪽 노, 오른쪽을 누르면 오른쪽 노. 번갈아 누르면 곧게 나아가고 한쪽만 누르면 배가 돕니다. 조작은 이것뿐이라 누구나 10초면 익힙니다.\n\n다섯 판마다 열리는 카약 경주\n- 셋, 둘, 하나, 출발! 다른 카약 세 대와 나란히 출발하는 레이싱\n- 부딪히면 서로 밀리고, 좁은 틈에서는 자리 싸움\n- 물길의 마지막 판은 챔피언전. 1등으로 도착하면 별 셋\n\n판마다 다른 장애물 피하기\n- 돌다리: 바위가 강을 막고 빈틈은 하나뿐\n- 모래섬: 왼쪽으로 돌까, 오른쪽으로 돌까\n- 떠다니는 통나무와 빙글 도는 통나무: 타이밍을 보고 통과\n- 큰 동전: 바위 사이 위험한 자리에 놓인 보너스\n- 밤 물길: 등불이 비추는 데만 보입니다\n- 소용돌이, 물살 띠, 오리 가족, 거북이, 옆에서 미는 파도\n\n게임 구성\n- 산골 계곡, 연꽃 호수, 협곡 급류, 바닷가 네 물길 60판\n- 얼마나 멀리 가는지 겨루는 끝없는 강\n- 동전으로 모으는 카약 여섯 가지\n- 판마다 별 셋에 도전\n\n이런 분께 추천합니다\n- 짧게 즐기는 캐주얼 게임, 킬링타임 게임을 찾는 분\n- 자동차 말고 색다른 레이싱 게임을 해 보고 싶은 분\n- 래프팅, 카누, 보트 같은 물놀이를 좋아하는 분\n- 와이파이 없이 하는 오프라인 게임이 필요한 분\n\n한 판은 30초 남짓. 출퇴근길이나 쉬는 시간에 한 판씩 하기 좋은 무료 게임입니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbQd_oaA5eRVXoAuKtkAgZ7Gd0bhtNgU8bSZz_wy7lza3kJNqcBe4zClw1Uz7mzj55ZUrikSfA6pJXSnFdgISYyNgFE4LU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYuVlzcZXZqcxDT4tPV4eO5zuZC-mhygm-RGThfygx_YZMyheSIc25W8e9tR_00VWmyNMeQMu52I9hZTrxHmo8NTW9kmw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbM6wwi8fv4CJilta6I523dKInln0FoiEqcPAtLjbBkSS62HfrmzoeaOKWnfW0qLZo9sJwDI1c0uHEuUp-1tQgU47aALNWG",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbedkYABx4SVlHeOPIH1AlVfkHUu-G5VtnuOFwfG1o4h7IMkj0a4tgpDf2uEcIj10cYkos9A_WJ_pxmpgQi4_IUszhkGf9q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphahT4ms4H-tH24nj7zfmgDcOs4fIHCc577TQjOOurwueB1ANnizuz2byU_baHmUn-P7uZHiLXnOMadJ4mIG9TxUKeVjYg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZNsGOMs9QnDOGXPfYtktQSdXI_K9tLHq8KjvAXB-uU5LST6703mdhSTkSCRGbWDr0mb0KI6rNpG9IEefm7p9UQk4qfJGrO"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.easybook.ledger",
-      "title": "이지 가계부 - 자동 영수증 등록·다이어리·예산,",
-      "released": "2026-11-26T15:07:32Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaAvgD3CzDpUeVcseJsMa5eOabn7NlvEiMGP8cA9VbXSqxKXRXw76DHrOYvaiK7XMPcuzEmduGOyMOjUN2hfNgL3ETsw7w",
-      "developer": "Ciel Line",
-      "description": "이지 가계부(EasyBook)는 매일 펼치고 꾸미고 싶어지는 아날로그 문구 다이어리 감성의 스마트 가계부입니다.\n\n■ 나만의 다이어리 꾸미기 (다꾸 & 잉크 감성)\n• 다이어리 종이 & 잉크 테마 4종\n차콜(Charcoal), 테라코타(Terracotta), 세이지(Sage), 딥 블랙(Deep Black) 등 취향에 맞는 종이 질감과 만년필 잉크 컬러 테마를 골라 나만의 가계부 분위기를 완성하세요.\n\n• 기분 스티커 & 무지출 스티커\n매일의 기분과 소비 상태를 귀여운 스티커로 달력에 붙이고, '이달의 무지출 스티커' 개수를 모아 절약 습관을 재미있게 기록할 수 있습니다.\n\n• 포토 스티커 & 소비 일기\n오늘의 영수증, 카페 사진, 소소한 일상 사진을 포토 스티커로 달력 날짜에 붙이고 만년필 감성의 소비 일기와 한 줄 메모를 함께 남기세요. (일기 제목은 달력 칸에 바로 표시됩니다)\n\n• 소비 습관 트래커 & 체크리스트\n원하는 소비 습관과 할 일을 체크리스트로 만들어 매일 도장 찍듯 체크하며 달력을 풍성하게 채울 수 있습니다.\n\n■ 스마트 가계부 핵심 기능\n• 날짜별 통합 속지 피드\n달력에서 날짜를 누르면 그날의 수입·지출 내역, 소비 일기, 기분·포토 스티커, 영수증 사진, 체크리스트를 한 화면에서 깔끔하게 관리할 수 있습니다.\n\n• 영수증 카메라 촬영 & OCR 자동 인식\n영수증을 촬영하거나 갤러리에서 선택하면 상호·금액·날짜를 자동으로 읽어옵니다. 오인식된 항목도 저장 전에 바로 수정할 수 있어 빠르고 정확합니다.\n\n• 월급날·자동결제일·기념일 달력 관리\n매월 반복되는 월급날, 월세·관리비·통신비·구독료 자동결제일, 가족 생일과 기념일까지 달력에 자동으로 표시되어 자금 흐름을 한눈에 파악할 수 있습니다.\n\n• 실용적인 생활 금융 도구 내장\n자주 쓰는 내역 원터치 입력, 결제 문자 자동 기록함, 모임 정산을 위한 1/N 더치페이 계산, 전용 계산기 패드까지 앱 하나에 모두 담았습니다.\n\n• 안전한 로컬 저장 & 자유로운 백업\n모든 가계부·일기·사진 데이터는 내 기기 내부에만 안전하게 저장됩니다. SQLite(.db), JSON, CSV 내보내기 및 로컬 스냅샷 복원을 지원해 기기 변경 시에도 데이터를 그대로 옮길 수 있습니다.\n\n• 14개국어 완벽 지원\n스마트폰 시스템 언어에 맞춰 한국어, 영어, 일본어, 중국어(간체/번체), 스페인어, 프랑스어, 독일어, 포르투갈어, 러시아어, 베트남어, 태국어, 인도네시아어, 아랍어(RTL)로 자동 전환됩니다.EasyBook is an aesthetic stationery-inspired budget tracker and daily money diary designed to make organizing and decorating your finances a pleasure every day.\n\n■ Aesthetic Diary Customization\n• 4 Paper & Fountain-Pen Ink Themes\nSwitch between Charcoal, Terracotta, Sage, and Deep Black ink & paper themes to match your personal stationery mood.\n\n• Mood Stickers & No-Spend Badges\nDecorate your calendar with daily mood stickers and collect monthly \"No-Spend Stickers\" to make saving money fun and rewarding.\n\n• Photo Stickers & Spending Journal\nAttach café moments, receipts, or daily snapshots as photo stickers to any date, paired with fountain-pen style journal entries whose titles appear right on your calendar.\n\n• Habit Tracker & Daily Checklists\nCreate custom spending habits and checklists to stamp off each day and bring your monthly calendar to life.\n\n■ Smart Budgeting & Everyday Tools\n• All-in-One Daily Ledger & Diary Feed\nTap any date on the calendar to view and record expenses, income, spending diaries, mood & photo stickers, receipts, and checklists together on one clean page.\n\n• Receipt Camera & Smart OCR Scanner\nSnap a photo of a receipt or pick one from your gallery to automatically extract merchant, amount, and date. Quickly review and edit any item before saving.\n\n• Paydays, Bills & Anniversaries on Calendar\nAutomatically highlight monthly paydays, recurring bills (rent, utilities, subscriptions), and important anniversaries directly on your calendar.\n\n• Built-In Everyday Money Tools\nIncludes one-tap frequent templates, SMS/notification expense capture box, 1/N bill splitting calculator, and a built-in numeric keypad.\n\n• Private Local Storage & Flexible Backup\nYour financial records, diaries, and receipt photos stay safely on your device. Export and restore anytime with SQLite (.db), JSON, and CSV support.\n\n• 14 Languages Supported\nAutomatically adapts to your device language across English, Korean, Japanese, Chinese (Simplified & Traditional), Spanish, French, German, Portuguese, Russian, Vietnamese, Thai, Indonesian, and Arabic (RTL).\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaikfNq1QVkd0Pj9f4G-c0vd4GJehzF1lBL-1A3oXpFhSB58E07-ZWs9THrg_7HcYzQljTNR91R7brr4t-OWZi8TUtJGNc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbSUc8C5LgC9YiWOj5PG_XfGNa0z4Ed13ekSREPrBvdnjFZSUGocGRxw5sGECUNlIK-qCA0qukEMff8WJ8Z6JFNPbEksck",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZL8gHjfXaJMZUddVPTaCFUvzS2gYQfHpRnsku3QE6i8Eh-OLDLpvKL15mIUua57_94MpDrRdZPml5LJc9IZwHiuxttNE3q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphamPrZ76V4vFyqptU7CRKaRjmPgcbYXsCb_NykrrZ1xCDpOhw5x2MD6q_Vh5hUYySKUelCFci1gu0uo9C5VjrUrp2DpUtc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZrDDDy72Xc4eMfpRbdaerYkL4S6q35uJ1UAkeKIcvUy-N7x39Sr9mL5ZW7c9yauF3rYzdxbCI0PaFVDeeT52eLpVnbpsM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb_0_jP_HGliFLvv0AIXwfYpTebMmsYaN4BmevrflV8MPy-Hw6HDEyI6FOL3nCTWsE65BIHzOjLzcIGywHc3Yqw_z7-kP1Q"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.dreamwareapps.mechkeyboard",
-      "title": "기계식 키보드 - 키보드 소리 바꾸기 · 키보드 꾸미기",
-      "released": "2026-11-26T10:19:35Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha1VkrmEw4ZDMKd3cGsE_fETdfME99LG7Voe-WRXSwox6RFuKQxzoRrcz3omq3wUMIELK3D20S3LwfLHLmm2cB-YSZJySM",
-      "developer": "드림웨어",
-      "description": "누를 때마다 딸깍! 축 소리와 진동, 눌리는 키캡이 보이는 기계식 키보드예요. 입력한 글은 저장하거나 보내지 않아요.\n\n■ 축 5가지 · 소리 테마 6가지\n· 적축 · 갈축 · 청축 · 저소음 · 무접점, 축마다 다른 소리와 손맛\n· 소리 테마: 축 소리 · 바삭 · 똑 · 뽁 · 찰박 · 보글\n· 소리 크기 · 뗄 때 소리 · 진동 세기를 따로 정해요\n· 키보드 안 축 판에서 치다가 바로 바꿔요\n\n■ 한글 자판 4가지\n· 두벌식(쿼티) · 천지인 · 나랏글 · 단모음\n· 키보드 위 줄 단추로 천지인 ↔ 두벌식(쿼티)을 바로 바꿔요\n· 영문 · 기호 · 숫자판 · 이모지\n\n■ 키보드 꾸미기\n· 키캡 재질 · 키캡 색 12가지 · 판 색 · LED 빛 · 각인 글꼴\n· 미리 보기로 보고 [키보드에 적용]\n· [써보기]로 그 자리에서 바로 쳐 봐요\n\n■ 편하게\n· 한손 모드 · 키 높이 5단계 · 키 미리보기 · 길게 눌러 숫자\n\n■ 타건 기록\n· 오늘 친 수 · 레벨 · 날 · 주 막대 · 축마다 친 수 · 배지\n· 어떤 글자를 쳤는지는 남기지 않고, 친 수만 폰 안에서 세요\n\n■ 광고 없애기 + 모두 열기\n· 한 번 결제(3,300원)로 광고가 사라지고 잠긴 꾸미기가 모두 열려요\n\n■ 소리 · 진동은 폰 모드를 따라요\n· 진동 모드에서는 진동만, 무음 모드에서는 소리 · 진동 모두 나지 않아요\n\n※ 키보드 안에는 광고가 없고, 입력한 글 · 비밀번호는 어디에도 저장하거나 보내지 않아요.\n※ 로그인 없이 바로 쓸 수 있어요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb1rrJZKzCONsiI5DDJQ_3cspdQ1me4QtKAV_VzSsKjY8LXtI5ikxKco-_9hu7-9HJbNWSHLWWCfsvV0Gzg0ytIXeIjHA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYwvvrfO0UQwDZsuKrnMK1QXyFUlt5TwgIpu9GlP2m6mfbKtg084zmXBs8N4YkCFMi734n1C26-G4YHPqC2WfBudVtlJHE",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaGeo8p_h68AQia81_Lit1ZU-5oSVXEIoYjXo5payH8aFmXaO_r_Zl6t0tKxRI_suHlT-9500vcNayU1LeJ3mLYG0G9Wf7b",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphayAmErQ1mq8xEnbmfitIqPY9WqF4WxVoTfjBc7DZxFDsW57hRz_1dMqdbrPdxkPyigU7FDgRr-2KHAagUMMCy85qV6KA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb33p5qJgSBov49QdCSptO0ey61ALM8-VHvRgRXYkA65fMuMrnsSAcRtvdTxMb7lM5paFY5Ew5avFMB2VSv0UINE5mx6aU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZEi6tzAdrkL4sX8YV5x89DWiMzCGW99X0qONRs3MhI4zFxIVp1sVQMkMhkP7H3uPNyNo60BSe9ziAjTqXJgajDaVHkJsTn"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.richplus0987.chinesenote",
-      "title": "중국어 배우기 - 기초 회화 단어장",
-      "released": "2026-11-26T08:51:09Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8vu0KPL6bhHqfALSTtaN9tL8Z3_p1qLK0AbLI96_sQWFoNoyM76788m7VodH-B25kjie3NgdwGFSTvEPLSWL09TsFyqsE",
-      "developer": "Rich Plus",
-      "description": "중국어를 처음 배우시나요?\n\n중국어 배우기 - 기초 회화 단어장은 중국어를 처음 시작하는 분부터 기초 실력을 다지고 싶은 분까지 단계적으로 학습할 수 있도록 구성된 중국어 공부 앱입니다.\n\n중국어 발음의 기본인 병음과 성조부터 한자, 필수 단어, 일상 회화, 여행 중국어, 기초 문법, HSK 유형 연습까지 다양한 학습 콘텐츠를 제공합니다.\n\n매일 조금씩 중국어를 배우고, 듣고, 복습하며 자신만의 속도로 공부해 보세요.\n\n주요 학습 기능\n\n1. 중국어 병음과 성조 학습\n\n중국어 공부의 첫걸음인 병음과 성조를 기초부터 익힐 수 있습니다.\n\n중국어 성모와 운모 학습\n\n병음 읽기와 발음 듣기\n\n1성, 2성, 3성, 4성 및 경성 학습\n\n성조별 발음 비교\n\n병음과 성조 구분 퀴즈\n\n2. 중국어 기초 단어장\n\n일상생활에서 자주 사용하는 중국어 단어를 주제별로 학습할 수 있습니다.\n\n중국어 간체자와 병음 확인\n\n한국어 뜻과 예문 학습\n\n숫자, 가족, 음식, 시간, 교통, 여행 등 주제별 단어\n\n단어 발음 듣기\n\n즐겨찾기 및 나만의 단어 폴더\n\n플래시카드와 반복 복습\n\n3. 중국어 한자 학습\n\n중국어 간체자의 읽기와 뜻을 익히고 실제 단어와 문장 속에서 학습할 수 있습니다.\n\n기초 한자 학습\n\n한자별 병음과 한국어 뜻\n\n관련 단어 및 예문\n\n한자 획순과 쓰기 연습\n\n4. 일상 회화와 여행 중국어\n\n다양한 상황에서 사용하는 중국어 표현을 배워보세요.\n\n인사와 자기소개\n\n공항과 호텔\n\n음식점 주문\n\n쇼핑과 가격 묻기\n\n길 찾기와 대중교통\n\n약속과 일상 대화\n\n중국어 문장과 병음, 한국어 번역을 함께 확인하고 음성을 들으며 표현을 익힐 수 있습니다.\n\n5. 중국어 듣기와 말하기 연습\n\n중국어 단어와 회화 문장을 들으며 발음에 익숙해질 수 있습니다.\n\n중국어 단어 발음 듣기\n\n회화 문장 반복 듣기\n\n느리게 듣기\n\n듣기 이해 퀴즈\n\n문장을 듣고 따라 말하는 연습\n\n일부 음성 기능은 기기의 운영체제와 음성 지원 환경에 따라 이용 방식이 달라질 수 있습니다.\n\n6. 기초 중국어 문법\n\n일상 회화에 필요한 문법을 예문과 함께 학습합니다.\n\n중국어 기본 어순\n\n긍정문과 부정문\n\n의문문\n\n양사와 시간 표현\n\n자주 사용하는 문법 구조\n\n문법 퀴즈와 문장 배열 문제\n\n7. HSK 유형 연습\n\n중국어 학습 내용을 점검할 수 있도록 HSK 시험 유형을 참고한 연습 콘텐츠를 제공합니다.\n\n중국어 어휘 연습\n\n문법 및 독해 문제\n\n듣기 문제\n\n정답과 해설\n\n오답 복습\n\n영역별 학습 결과 확인\n\n8. 퀴즈와 반복 복습\n\n학습한 내용을 다양한 문제로 확인하고 다시 공부할 수 있습니다.\n\n중국어 단어 뜻 맞히기\n\n병음·성조 퀴즈\n\n한자 읽기 문제\n\n문법 빈칸 문제\n\n문장 순서 배열\n\n듣기 이해 문제\n\n오답노트 및 플래시카드\n\n9. 나만의 학습 관리\n\n개인 학습 목표와 진행 상황을 확인하며 꾸준히 공부할 수 있습니다.\n\n하루 학습 목표 설정\n\n학습 진도 확인\n\n저장한 단어 관리\n\n학습 완료 기록\n\n주간·월간 학습 통계\n\n복습할 학습 내용 확인\n\n이런 분들께 추천합니다\n\n중국어를 처음 배우는 분\n\n중국어 병음과 성조부터 공부하고 싶은 분\n\n중국어 단어를 꾸준히 외우고 싶은 분\n\n중국 여행을 준비하는 분\n\n실생활 중국어 회화를 배우고 싶은 분\n\n중국어 문법과 한자를 익히고 싶은 분\n\nHSK 유형 문제를 연습하고 싶은 분\n\n중국어 독학을 시작하려는 분\n\n매일 조금씩 시작하는 중국어 공부\n\n오늘은 병음과 성조를 배우고, 내일은 새로운 단어와 짧은 중국어 문장을 공부해 보세요.\n\n학습한 내용을 듣기, 퀴즈, 단어장, 플래시카드로 반복하며 자신에게 맞는 속도로 학습을 이어갈 수 있습니다.\n\n중국어 배우기 - 기초 회화 단어장과 함께 중국어 공부를 시작해 보세요.\n\n학습 콘텐츠 및 면책 안내\n\n본 앱은 중국어 입문자와 초급자의 학습을 돕기 위한 독립적인 교육 서비스입니다.\n\n앱에서 제공하는 병음, 성조, 한자, 단어, 문법, 회화 및 퀴즈 자료는 일반적인 언어 학습을 위한 참고용 콘텐츠입니다. 중국어 표현과 발음은 지역, 문맥 및 사용 상황에 따라 차이가 있을 수 있습니다.\n\n음성 듣기 기능은 기기의 TTS(음성 합성) 기술을 활용할 수 있으며, 기기와 음성 엔진에 따라 발음 및 음질에 차이가 발생할 수 있습니다.\n\nHSK 관련 콘텐츠는 중국어 학습을 위한 비공식 연습 자료입니다. 본 앱은 HSK 시험 주관기관의 공식 앱이 아니며, 해당 기관의 인증이나 제휴를 의미하지 않습니다. 앱의 학습 결과가 공식 시험 성적이나 합격을 보장하지 않습니다.\n\n학습 자료 및 출처\n\n본 앱은 자체 구성한 중국어 학습 콘텐츠를 중심으로 제공됩니다.\n\n외부 학습 자료 또는 공개 데이터를 활용하는 경우 해당 자료의 저작권과 이용조건을 준수하며, 출처 표시가 필요한 자료는 앱 내부에서 별도로 안내합니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaMGfAIAEpoivTWwUJ0HINvM-rBQgs7VGBnP-YYZufZTewcNyVwQnkADn0u5VlMJ2TLkLAWdya8vlMZ-ubW6dydBpaFOWk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYdNyp4OoTye-Be2ONo0ZJh19uYOJlZm5OVTWqN1Q-ymcPG_1Ck2iqcox5317BlNFIB-crV9zIthQCPTnFnO7E9k_pinko",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphahKkpwHQpaDnduqzwOk7AY81S1AUbNnGVhDMklL_TCFe7DJu7D-J4yO3Eb1pU90zltekNSoeNde5bQvlbWHkxGPXW6xf8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaj0_khAWq5fdnb744RkfsIz0kZl84gj3Vb0YFT7NB6LiaP35cabL960grkzTe5iAFemXAcFH0NXlw65CcK0v34tgQs-mg"
       ],
       "details_version": 2
     }
