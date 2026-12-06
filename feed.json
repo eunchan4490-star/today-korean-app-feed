@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-05T05:35:47.118986+00:00",
+  "updated_at": "2026-12-06T05:15:16.526299+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.kakimind.yunhwasa",
+      "title": "온라인 사찰에서 108배와 명상 : 연화사",
+      "released": "2026-12-04T06:51:05Z",
+      "icon": "https://play-lh.googleusercontent.com/TOm5XnHRc8nNym7rnrKt4rRQQhes87tE3D6ZslVe7QmtGzpDYVU-rlYF_3lYsSa6CMr963hkcdTbaGOa7Tw1cQ",
+      "developer": "kakimind",
+      "description": "문턱 없는 법당, 연화사.\n새벽이든 한밤이든, 앱을 열면 3D 법당 안입니다. 바닥을 누르면 그쪽으로 걸어가고, 방석에 앉으면 절을 시작할 수 있습니다.\n\n■ 온라인 사찰에서 108배\n법당에 들어서면 문 앞에서 시작해 빈 방석까지 걸어갑니다. 불단 쪽을 향해 서면 삼배와 108배를 할 수 있고, 횟수는 앱이 대신 셉니다. 이마가 가장 낮아지는 순간마다 방석 스치는 소리가 한 번 납니다.\n· 삼배 — 짧게 세 번\n· 108배 — 108번, 중간에 멈췄다 이어서 해도 이어집니다\n\n■ 법당 세 곳\n들어갈 때 고릅니다.\n· 정적당 — 말없이 앉아 있는 법당\n· 백련당 — 연등이 가장 많이 걸린 법당\n· 새벽당 — 예불을 함께 듣는 법당\n\n■ 명상 3·5·10분 — 무료 명상 앱\n숨에 맞춰 커졌다 작아지는 원을 따라갑니다. 명상하는 동안에는 화면이 꺼지지 않고, 법당에 흐르는 염불은 저절로 잦아듭니다. 처음이면 3분부터.\n\n■ 향과 연등\n향로 앞으로 걸어가 향을 피우고, 소원 마흔 자를 적어 연등을 답니다. 연등은 함께 걸 수도 있고, 비공개로 돌리면 내 기기에만 남습니다. 남의 연등에는 이름표가 붙지 않아 천장은 이름 없는 불빛으로 찹니다.\n\n■ 오늘의 법문\n하루에 한 장, 짧은 글귀 카드. 마음에 남는 글은 이미지로 만들어 그대로 보낼 수 있습니다.\n\n■ 함께 참배\n혼자 앉아 있어도 같은 시각에 앉은 사람이 보입니다. 지금 법당에 들어와 있는 사람들의 동자승이 목에 염주를 걸고 각자의 자리에서 절을 하고, 누군가를 눌러 합장으로 인사할 수 있습니다. 공동 예불은 새벽 다섯 시와 저녁 여섯 시, 삼십 분씩입니다.\n서버에 닿지 않을 때는 혼자 쓰는 법당으로 자동으로 바뀝니다. 절도 명상도 향도 인터넷 없이 그대로 됩니다.\n\n■ 시각과 계절이 그대로 들어옵니다\n법당 안의 빛은 한국 시각을 따라 새벽·낮·저녁·밤으로 바뀌고, 창밖에는 벚꽃과 반딧불, 단풍과 눈이 철 따라 날립니다. 마음에 드는 순간은 한 장으로 담아 저장하거나 보낼 수 있습니다.\n\n■ 참배 등급\n연속으로 참배한 날수를 따라 장삼 색이 조금씩 밝아집니다. 광고나 결제로는 오르지 않습니다.\n\n■ 조용한 앱\n· 회원가입도, 로그인도 없습니다. 앱을 열면 바로 법당입니다.\n· 참배한 날수와 쌓인 횟수는 기기 안에만 남습니다.\n· 배너 광고, 전면 광고, 앱을 열 때 뜨는 광고는 없습니다.\n· 보상형 광고는 직접 누를 때만 재생되고, 절하기·예불·소원 쓰기가 진행되는 동안에는 버튼 자체가 화면에서 사라집니다. 보고 받는 것은 금빛 연등 하나뿐이고, 공덕이나 참배 기록은 광고로 오르지 않습니다.\n· 결제가 없습니다. 앱은 전부 무료입니다.\n· 서버는 지금 법당에 들어와 있는 사람들을 서로에게 보여 줄 뿐입니다.\n\n종교를 권하려는 앱이 아니라, 절에 가고 싶은 마음이 절에 갈 수 없는 시각에 찾아올 때를 위한 법당입니다. 108배를 처음 해보는 분, 잠이 오지 않는 밤에 마음을 가라앉히고 싶은 분, 무료 명상 앱을 찾던 분께 권합니다.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/ofsAXoYWip5SixtRP47sWLG7DSz1kMK8xIYw_NBkTTyUbptX-XtUMJXk2UqAOaVs-I963xiytDoyxLvdP8hIIg",
+        "https://play-lh.googleusercontent.com/W6VtYqc6YxXMTiW8kgIkfCqcDFMxiAXg5P5pP3GY3Eo-xDft2raK_UfjLwPcQo55AgTqICcQfAvNgvqUBkX0LQ",
+        "https://play-lh.googleusercontent.com/0aJSMLLWiK8HzVL2LXk3vCaZoBeT8ua_nzwTxGLJdoSzo9KnFmYjCgBGC3gb3FwjONENQ_jVzA5x0DibcO76Tg",
+        "https://play-lh.googleusercontent.com/05v5X6ZjCq6vcTJvHyBaeWneG0bhGHFNUawS8915HycZsS_5yG06hXtGfrc8WwJWYzRvVbrMUVa8VMmXYc5YxQ",
+        "https://play-lh.googleusercontent.com/qt1iuY7GrmDApltOwtGHWeSTTr4QORk-E-6FMahGyFpUheDXohbd8E91PCpkVD5luBqFVNZWtxfgPUjPsV9EEw"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "ai.incredible.lumiel",
+      "title": "루미엘 - 다 큰 어른들의 과몰입 AI 캐릭터 채팅",
+      "released": "2026-12-03T10:57:30Z",
+      "icon": "https://play-lh.googleusercontent.com/t_ofBhksiNYVbdrme88VAQeDNwKLlEQsmGtjWG8bdv943r66He80UX-_PZnOeP9XB7fH5RvcEfqy6hQ7vF3znQ",
+      "developer": "LUMIEL",
+      "description": "루미엘은 다 큰 어른들이 과몰입하는 AI 캐릭터 채팅 앱입니다.\n\n■ 대화가 이야기가 된다\n저마다 다른 성격과 사연을 가진 캐릭터들이 기다리고 있습니다. 정해진 대본이 아니라, 당신이 무엇을 말하느냐에 따라 관계도 이야기도 달라집니다. 채팅은 무료로 마음껏 나눌 수 있어요.\n\n■ 첫 장면부터 결말까지\n오프닝 장면으로 시작해 이야기 속 사건을 하나씩 지나고, 마지막엔 당신이 고른 결말에 닿습니다. 연애, 판타지, 미스터리, 일상까지 취향대로 골라 시작하세요.\n\n■ 그래 결심했어! 시리즈\n인생을 건 한 판, 할까 말까? 주인공은 바로 당신입니다. 결정적인 순간이 오면 둘 중 하나를 고르고, 고른 쪽 인생을 끝까지 직접 살아봐요. 대박일 수도, 쪽박일 수도. 갈래마다 엔딩이 둘, 어느 쪽에 닿을지는 당신 하기 나름입니다. 다른 쪽이 궁금하면 처음부터 다시 살아보세요.\n\n■ 함께한 순간이 포토카드로\n캐릭터와 함께한 장면을 사진으로 남기고, 선물을 건네고, 쌓인 순간들을 앨범과 포토카드로 모아보세요.\n\n■ 매달 찾아오는 새 프리미엄 캐릭터\n매달 새로운 이야기를 가진 프리미엄 캐릭터가 출시됩니다. 프리미엄을 구독하면 더 많은 캐릭터를 만날 수 있습니다.\n\n■ 내가 만드는 캐릭터\n외모, 성격, 말투, 세계관까지 직접 설정해 나만의 캐릭터를 만들 수 있습니다. 만든 캐릭터는 공개해서 다른 사람들과 나눌 수도, 나만 간직할 수도 있습니다.\n\n■ 안전하게\n부적절한 콘텐츠나 사용자는 언제든 신고할 수 있고, 보고 싶지 않은 사용자는 차단할 수 있습니다. 만 15세 이상 이용할 수 있습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/l4a-etj26K2LaOaTzAcMy6Qg9atXHRZZ8PUj6Fwmi8QejWmgOCL0jb5vaJrBYzf8Yk0GXuryZoVknPM0iYm49A",
+        "https://play-lh.googleusercontent.com/POAGCiUCrg2bNuFfjna_e-0VlUN-tG339qEs9kl5_whYCcnM6SO3lqh6Eo_UA_wS2Glc3TJzddeFbp4nFlvm",
+        "https://play-lh.googleusercontent.com/Tbz0CIzMicALdXZX8sJgN2fV4F5tO1vb5LCZHJjr7HHTTsohJmAIuMzoAz5MzcPdCP6uzIUYDeXKO9pu3NuP",
+        "https://play-lh.googleusercontent.com/QheAO1wKtq8sFe9Q1zFq5v-tHOxDVVZH0idVecVR2TcSJ6Lls-5mMx_gLlx0f16v0t3m0yblU1Mocq_Y-3XCQw",
+        "https://play-lh.googleusercontent.com/WkEJk7V6v5LtxgzHsOKJeOQ2mEzLK5nGnuBvjnaBcS8tckflji4CwMMjlHMOcVISynjdwprZ8DHVdTy9td4B5g",
+        "https://play-lh.googleusercontent.com/6rznbiAHVP39a7xDokmJx0mW5MNLuvjp1oFLFOLN2-Gg4Fbe3NA_x50xr812TYonoJsZb9qBdg0Lhny-qFWmVHo"
+      ],
+      "details_version": 2
+    },
     {
       "id": "com.soldocapp",
       "title": "솔닥 - 비대면진료 소비자만족지수 1위",
@@ -66,72 +99,6 @@
         "https://play-lh.googleusercontent.com/919ii7vRmCCUzMSeA_hXDzt3rW_bDtPINOtCm9zfWZXCiO2I-SrHRT-ONtu2uiZ3b7ae_camjbeCrQoI1Axj",
         "https://play-lh.googleusercontent.com/GDaEK-7F_jyv__hJf8xvxX3dVFFR2_LKPc7yiONp3rBMTubPDTwdCoGY3Fkrqi5A-TNnxS6f1X0cGrq8jjqe7fI",
         "https://play-lh.googleusercontent.com/dN6SRzwNPYIjME5aBP9yYO-LEUw1FfzhTwIQgMGOroFeKNk3gXYknKeIRljn21-NDyj1thIIYvnDakAy_kCfBAs"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.alasfit.app",
-      "title": "알아서핏 - 다이어트 식단·체중 기록",
-      "released": "2026-11-28T09:24:23Z",
-      "icon": "https://play-lh.googleusercontent.com/sHtW0L2eZu3MZ5j7OCKTj8PYk3bkA6v0sfIOUDfkffY-u5XCgV_pmDmNr575rlQi6y3MAsqfvJ1hSU0qgfFeGwE",
-      "developer": "GJ Corp",
-      "description": "알아서핏은 매주 알아서 맞춰주는 칼로리 코치예요.\n\n대부분의 다이어트 앱은 공식으로 목표 칼로리를 한 번 정하고 끝나요. 하지만 사람마다 실제로 쓰는 에너지는 다르고, 살이 빠지면 필요한 양도 달라져요. 알아서핏은 기록한 체중 변화와 먹은 양으로 내 실제 소비 에너지를 계산하고, 매주 체크인 때 목표 칼로리를 다시 맞춰 드려요.\n\n■ 매주 알아서 조정되는 목표\n· 주간 체크인에서 평균 섭취량, 추세 체중 변화, 추정 소비량을 한눈에\n· 새 목표 칼로리와 단백질·탄수화물·지방 목표를 제안하고, 수락·유지·직접 조정 중에 선택\n· 왜 이렇게 바뀌었는지 숫자로 보여주는 코칭 리포트\n· 체중이 정체되면 원인과 방법을 안내하고, 다이어트 휴식(유지 기간)도 지원\n\n■ 쉽고 빠른 식사 기록\n· 식약처 식품영양성분 데이터베이스 기반 음식 검색\n· 편의점, 프랜차이즈 메뉴까지 약 30만 개 식품\n· 띄어쓰기 없이 입력해도, 입력 중이어도 알아서 찾아주는 검색\n· \"현미밥 1공기, 계란 2개\"처럼 문장으로 입력하면 한 번에 기록\n· 최근 먹은 음식, 자주 먹는 식사 저장으로 두 번 탭이면 끝\n· 아침·점심·저녁·간식 끼니별 기록, 같은 음식은 ×2, ×3으로 묶어서\n\n■ 영양을 한눈에\n· 남은 칼로리와 단백질, 탄수화물, 지방 진행 막대\n· 당류와 포화지방은 하루 권장 상한과 함께 표시\n· 자주 먹는 음식을 더 가벼운 음식으로 바꿔보는 제안\n\n■ 흔들리지 않는 체중 추세\n· 매일의 수분 변화를 걸러낸 추세선으로 진짜 변화를 확인\n· 목표 체중 도달 예상 시기\n· 섭취 칼로리 그래프와 목표 비교\n· 체지방률, 골격근량 추이와 근육 감소 알림\n· 근력운동·유산소 기록과 주간 운동 목표 달성률\n\n■ 꾸준함을 돕는 작은 장치\n· 연속 기록 스트릭과 이번 주 기록 현황\n· 오늘의 한 줄 코칭\n· 기록을 잊었을 때 알려주는 알림 (끌 수 있어요)\n\n■ 로그인 없이 바로 시작\n· 회원가입 없이 모든 기능을 쓸 수 있어요\n· 카카오나 구글로 로그인하면 여러 기기에서 기록이 동기화돼요\n· 광고 없음\n\n이 앱은 의학적 조언을 제공하지 않아요. 질환이 있거나 임신·수유 중이라면 먼저 전문가와 상담해 주세요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/SZklMznYmUU-o7TSnkAJdH0my6GQr3QPf0S-_X1pnokcw3astrMsmpAOsiDNqeZ4cqF-I3AJTuFbVJ5KXv9pbQ",
-        "https://play-lh.googleusercontent.com/W1JR74r_gQWsV5k_5Z58PUwwDCUod0Nj2dZljR_Io5FYLqHWFlj-tseluhUV6_BG0JgPVLMBQqsJ3aRjrQeOWg",
-        "https://play-lh.googleusercontent.com/UWwZMWuqpiFYEy4IKLaisSmRRg60A9zuPLW1AIuaUerk1rPeBVQjnZw1NuGT_s3jF_G8Sr4nV4AnK9sqtZAy01Y",
-        "https://play-lh.googleusercontent.com/qAuI-3KMtsUwq7E6c3dxMSQKXW4vVfpj7Q2m7KVUW4T01PTXFNZ_rZNgAaK59F3cZNRSoz0lf8JvKn9Dsx5DmA",
-        "https://play-lh.googleusercontent.com/4SUMLyRiP93z0ZGuJTyndKUGqCI0rz4a9GlLAbsjU80vhsmQbYXSbSqx1TwoWFmuY3m8FQBPA-VbE2cMSKfmFA",
-        "https://play-lh.googleusercontent.com/AGYvl3ULCFpocMFkPfsI5ANu0AGkxqrytoSXfnr3Rx3qeMouZ2tfDbHJTWIc0csFYFigsdKlUTucN2y6K5Bx8Q"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.freescience.app",
-      "title": "프리사이언스 - 3D 과학 실험실",
-      "released": "2026-11-28T06:52:09Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbEabm_6_HTbX4QedkgB6LZUyxTZgqgzE7zaRxdYPVnutL51MEvyhrRR3WRKVZ9xFOuF6LHcm4_i8GcR7adC916_sUCl3C4",
-      "developer": "BigJoy",
-      "description": "프리사이언스는 실측 자료와 전문 지식으로 만든 3D 과학 실험실 모음입니다.\n인체 해부학, 우주, 지구과학, 화학, 세포, 신경과학, 물리, 수학, 공학까지 38가지 과학 도구를 한 앱에서 가입 없이 무료로 씁니다.\n그림을 보기만 하는 것이 아니라, 진짜 관측·실험 자료와 과학 법칙의 식으로 계산한 3D 를 직접 돌리고, 나누고, 바꿔 보며 배웁니다.\n\n■ 3D 인체 해부학\n- 뼈·근육·신경·혈관·내장 4,064개 실측 3D 구조\n- 계통별로 켜고 끄기, 층별로 벗기기, 단면으로 잘라 보기\n- 전문 백과 2,278항목, 해부 그림 3,425장\n\n■ 실측 우주 3D\n- 가이아·HYG 관측 자료로 진짜 자리에 놓은 별 303만 개\n- 외계행성 6,424개, 소행성, 은하까지\n- 시간을 앞뒤로 돌려 천체의 움직임 보기, 우주 백과 402항목\n\n■ 실측 지구과학 3D\n- 실시간 지진(USGS)·화산 1,214곳·바람과 날씨를 3D 지구 위에\n- 10억 년 대륙 이동과 기후 변화를 NASA·NOAA 관측 자료로\n\n■ 화학 반응 3D 시뮬레이션\n- 시약 81가지를 섞으면 실제 열역학 자료(NBS·CODATA)로 계산한 반응이 3D 실험대에\n- 대표 실험 49가지, 적정·전기화학·반응 속도, 118개 원소 주기율표\n\n■ 3D 로켓 — 역사와 공학\n- 화약 로켓부터 V-2, 새턴 V, 우주왕복선, 누리호, 팰컨 9, 스타십까지 실측 치수 3D\n- 궤도 발사 기록 7,416회, 로켓 방정식·노즐·엔진 사이클을 공학 식으로 계산\n\n■ 33개 분야 3D 실험실\n물리 · 세포·분자생물학 · 신경과학 · 생리·의학 · 고생물·진화 · 생물 다양성 · 생태학 · 생화학 · 발생생물학 · 미생물학·면역학 · 조직학·병리학 · 약학 · 심리학·인지과학 · 농학·식품과학 · 분자 화학 · 물리화학 · 무기화학 · 분석화학 · 재료과학 · 화학공학 · 대기·해양 과학 · 지질학 · 환경과학 · 천체물리 · 원자력·방사선 · 공학 · 생명공학·의공학 · 수학 · 통계학 · 컴퓨터과학 · 과학의 방법 · 과학철학\n- 모두 합쳐 3D 체험 854가지, 눌러서 설명을 여는 부분 8천 곳 이상\n- 장면마다 대학 교재 수준 해설과, 신뢰할 수 있는 채널의 참고 영상 2,700편 이상\n- 예) DNA·단백질은 RCSB PDB 실제 원자 좌표로, 활동 전위는 호지킨-헉슬리 방정식으로, 티라노사우루스는 스미스소니언 실물 화석 스캔으로\n\n■ 이런 분께\n- 교과서 그림만으로는 이해가 안 되는 중·고등학생\n- 전공 공부를 눈으로 확인하고 싶은 대학생\n- 수업 화면으로 쓰고 싶은 선생님\n- 과학이 궁금한 누구나\n\n■ 찾기\n- 모든 분야를 한 번에 찾기: 「크렙스 회로」, 「판구조론」, 「푸리에 변환」처럼 낱말 하나로 바로 그 장면으로\n- 초성으로도 찾을 수 있습니다\n\n■ 이렇게 운영합니다\n- 가입·로그인 없음, 광고 없음, 무료\n- 개인 식별 정보를 받지 않습니다\n- 해설은 교재·논문·공식 기관 자료를 바탕으로 AI가 쓰고 다른 AI가 수치·인용을 다시 대조했습니다. 틀린 곳은 화면의 「틀린 곳 알리기」로 알려 주시면 고칩니다.\n- 의학·약학 내용은 공부용이며 진단이나 처방을 대신하지 않습니다.\n\n3D 화면이 많아 와이파이와 최신 크롬에서 가장 부드럽게 동작합니다.\n\n웹: https://freescience.kr\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYDnh_KEvjt2KXbJ6JRfmMFb5b_N81Z8ANxS2HK2St4EdwSUZjMjPLkZmATp5pnIdGdnt2tM7r5XJyTgxklx-SDHqyoa4wU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbOpl1gST4ffM0vtJcJuBx2UlMKE62cw_uJIgEvv8mGBm1D_8yGH__7x8mB1-ExOxQ8snkftv9MRQvuCIoG-rqHrhli7g",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbwZRDvyqe-J02Ic7A8LlQ4vCPr5t-TnuNQpZ0oYb_QHt0ZetWRj7po5M6uPyqC5szyoKRs-jQhLq-Fm5NGrWbxEGcECpI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYfly2Zpoeop2Lu8bR3RNrKPbOG7mLAtGcyxn8mNkx3MY88LXpzRVl1dzPzL0WvlAUsCB-tQlXyBqGmxC1i6OsdYh8ESQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphantp7oFax9_NeG3gCPEqUGaLXhtzNe6ZzpgamUNzwpPug18NK5mn045WmIVzH-W83a0x8PdoPYE7HrdncxNKR3Asqteg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbMW5c-iNLSvFQMYmsTMGWj4J3W_QY6VZR-E12bT9XaIVTkKKeufX7TagyCX4VfJRD93f6Fov3J9UVkG_3kIcQlxbiy6RQ"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.shutternote.app",
-      "title": "셔터노트-필름카메라 시뮬레이터",
-      "released": "2026-11-28T06:47:41Z",
-      "icon": "https://play-lh.googleusercontent.com/jbkZ9sUdWtRrqVql-1ZtnFuu_3UPofQO0EukbtCayVa6eskgElqcq_IQOVUWK3kczjQaIN9Lzc2ACqkKYlb0S9E",
-      "developer": "KB STUDIO",
-      "description": "필름 한 롤에 담긴 장면과 촬영 과정을 기록하세요.\n\nShutterNote는 필름카메라 촬영을 돕는 앱입니다. 촬영 전 노출에 따른 밝기와 구도를 살펴보고, 촬영한 장면을 롤과 컷별로 정리할 수 있습니다. 현상 후에는 필름 스캔본을 연결해 촬영 당시의 기록과 함께 비교해 보세요.\n\n■ 수동 노출 프리뷰\nISO, 조리개, 셔터속도를 직접 선택하고 설정에 따른 밝기 변화를 확인하세요. 노출 효과를 반영한 사진을 촬영하고 저장할 수 있습니다.\n\n■ 화각 프리뷰\n기본 화각과 35mm·40mm·50mm 환산 화각을 선택해 구도를 살펴보세요.\n\n■ 중앙 피사체 거리 측정\n지원 기기에서 화면 중앙의 피사체까지 거리를 확인하세요. 측정이 어려운 상황에는 재측정을 위한 안내를 표시합니다.\n\n■ 롤과 컷별 필름 노트\n필름 롤을 만들고 사진, 촬영 설정, 촬영 일시와 메모를 컷별로 기록하세요. 위치 권한을 허용하면 촬영 장소를 기록할 수 있고, 지도에서 위치를 직접 추가하거나 수정할 수도 있습니다.\n\n■ 필름 색감 보정과 원본 비교\n앱에서 촬영한 사진에 필름별 색감과 입자 보정을 적용하고 원본과 비교하세요. 원하는 결과를 갤러리에 저장할 수 있습니다.\n\n■ 필름 스캔본 연결\n현상한 필름의 스캔 사진을 해당 컷에 연결하세요. 노트 사진과 나란히 비교하거나 확대해 살펴볼 수 있습니다.\n\n■ 롤 사진 ZIP 내보내기\n롤에 보관한 촬영 사진을 ZIP으로 내보내 PC에서도 확인하세요. ZIP에는 촬영 사진이 포함되며, 메모·위치·연결한 스캔본을 포함한 전체 기록 백업은 제공하지 않습니다.\n\n■ 네 가지 언어 지원\n한국어, 영어, 일본어, 프랑스어를 지원합니다.\n\n사용 안내\n• 노출·화각 프리뷰와 필름 보정은 촬영 참고용이며, 실제 필름 촬영·현상·스캔 결과와 다를 수 있습니다.\n• 스마트폰의 조리개와 렌즈 특성에 따른 심도·보케를 재현하지 않습니다.\n• 거리 측정에는 ARCore 및 Depth 지원 기기가 필요하며, 조명과 피사체 상태에 따라 측정이 제한될 수 있습니다.\n• 위치 기록은 선택사항이며, 온라인 지도 표시에는 인터넷 연결이 필요합니다.\n• 앱 내부 사진과 노트는 앱 삭제 또는 데이터 초기화 시 삭제되므로 필요한 사진은 미리 저장하거나 내보내 주세요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/61G7Z40O8pIOid4k66mp9szVlE1rwEI3j4f7ZXQq29ncWGwqwyZx2HucHaWJdDGVXYQ0fd7KRnflhZEKZhudjw",
-        "https://play-lh.googleusercontent.com/n0CdOPueP6uMa9to6L3AVPP9gftuz4J4ADyoVDrEj5Rl5qROQ19nrc53ZKs4A-7kUgGD74i7s51EpzZVRevEuw",
-        "https://play-lh.googleusercontent.com/iY4VRzRgPDuGHFEm8oTz8T23w0bEfBeaBGegGpNc5va2Nd34dU7mCSmtARoG2U4lofREd8l4Yps69t3l_LNRP_4",
-        "https://play-lh.googleusercontent.com/ZMw7IOtvplgp197UIEPyvDrvz6r8hxI3P2HMFkiJdIWKl_GZZXZOuPDqRlFTaVUZO7f3PJP0M7sIIm30MWtMwg"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.chicpea.iamaprincess",
-      "title": "나는 공주다 : 7일의 엔딩",
-      "released": "2026-11-28T01:10:43Z",
-      "icon": "https://play-lh.googleusercontent.com/LWtN96JpJqxphbNCuaa9FKRVVCJAsnzAHOOrXkBVhyCMMAW84eA0_ie-8_nHxNhtfrnbm4JdD83wCLfHbFrr",
-      "developer": "chicpea",
-      "description": "\"나는 공주다 : 7일의 엔딩\"\n\n매일의 할 일이 공주의 운명을 바꾼다면?\n\n\"나는 공주다\"는 일상의 목표 관리와 캐릭터 육성을 결합한 새로운 형태의 일정 관리 게임입니다.\n\n매일 해야 할 일을 등록하고 하나씩 완료해 보세요. 작은 성취가 쌓일수록 공주의 능력치가 성장하고, 일주일 동안의 활동에 따라 공주의 미래가 달라집니다.\n\n평범한 일상을 특별한 이야기로 만들어 보세요!\n\n■ 할 일을 완료하고 공주를 성장시키세요\n\n공부, 운동, 독서, 청소 등 원하는 목표와 일정을 자유롭게 등록할 수 있습니다.\n\n할 일 하나를 완료할 때마다 체력, 근력, 지성, 매력, 창의력, 생활력의 6가지 능력치가 최대 10점씩 성장합니다. 일정 이름을 쓰면 어울리는 능력치를 자동으로 추천해 줘서, 고민 없이 바로 시작할 수 있어요.\n\n어떤 활동에 집중하느냐에 따라 공주는 서로 다른 모습으로 성장합니다.\n\n■ 일주일의 기록이 하나의 엔딩으로!\n\n\"나는 공주다\"의 가장 특별한 기능은 매주 결정되는 엔딩입니다.\n\n월요일부터 일요일까지 일주일 동안 쌓아온 능력치와 활동 결과에 따라 공주의 미래가 결정됩니다. 능력치는 매주 0부터 다시 시작되니, 이번 주에는 또 다른 공주를 만날 수 있어요.\n영화감독, 우주비행사, 아이돌, 해녀, 마왕, 진짜 공주 까지!\n71가지 엔딩을 발견하고 수집하는 재미를 느껴 보세요. 어떤 엔딩이 기다리고있을지는 다음 주 월요일이 되어야 알 수 있습니다.\n\n■ 새 미니게임: 배달 아르바이트\n골드가 더 필요할 땐 아르바이트 게시판을 열어 보세요.\n공주가 서울 거리를 달리며 도시락을 배달해요. 화면을 터치해 택배 상자와 도로콘을 뛰어넘고, 반짝이는 보석을 모아 최고 기록에 도전하세요.\n\n한 판에 배달 5건을 성공하면 골드를 받을 수 있어요. 서빙, 요리, 판매 아르바이트도 곧 찾아옵니다!\n\n■ 나만의 공주와 방을 꾸며 보세요\n\n할 일을 완료하면 게임 속 골드를 얻을 수 있습니다. \n모은 골드로 다양한 의상과 가구, 소품을 구매해 공주와 방을 원하는 스타일로 꾸며 보세요.\n\n하루하루 성장하는 공주와 함께 나만의 공간도 완성할 수 있습니다.\n\n■ 일상에 재미를 더하는 이벤트와 스토리\n\n매주 펼쳐지는 특별한 이벤트와 공주의 이야기를 만나 보세요. \n평범한 일정 관리에 작은 즐거움과 예상하지 못한 이야기가 더해집니다.\n\n■ 나의 성장 기록을 확인하세요\n\n매일의 활동과 능력치 변화, 지난 주의 엔딩과 한마디를 기록 탭에서 다시 볼 수 있습니다.\n어떤 목표를 꾸준히 실천했는지 돌아보고, 다음 주에는 새로운 목표에 도전해보세요. \n \n■ 이런 분들에게 추천해요!\n\n- 할 일 관리 앱을 설치해도 금방 사용하지 않게 되는 분\n- 게임처럼 재미있게 습관을 만들고 싶은 분\n- 귀여운 캐릭터를 키우고 꾸미는 것을 좋아하는 분\n- 매일의 작은 성취를 눈으로 확인하고 싶은 분\n- 다양한 엔딩을 발견하고 수집하는 것을 좋아하는 분\n\n오늘의 작은 실천이 내일의 공주를 만듭니다. \n완벽한 하루가 아니어도 괜찮아요.\n하나씩 할 일을 완료하고, 조금씩 성장하는 공주를 만나 보세요.\n당신의 일주일은 어떤 엔딩으로 끝날까요?\n \"나는 공주다\"에서 당신만의 이야기를 시작하세요!\n\n서비스 이용약관: https://daisy-orangutan-485.notion.site/3f565373b380801a9005e68cc19b1c5c\n개인정보처리방침:https://daisy-orangutan-485.notion.site/3f565373b38080a58f42fbb3c988642d\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/_Bh7E-sxCYGYZB6z_a7cQe7-ecjE1oE7WLHWMcFt1mTDJ_3tX2oojHgZsQd1j40MLD8tg9sd02T2PchaFaTKozQ",
-        "https://play-lh.googleusercontent.com/3Yd73z05tVjlRRgA_ICzPKZrGV1PDuoKzO9EGYXG6qFjj73eMsyFlVLPBH5E3zclxpmah33MkFfvQjyUQ9C2",
-        "https://play-lh.googleusercontent.com/-KMS_OVxayPQ-zBV5ieQ1pOvSXJTwzL2q0Pca7wGW15UdFDaTcN52eDlfxz5TQm9r3BKwBGLCHrOYpDrvc1P",
-        "https://play-lh.googleusercontent.com/Jk5B_JITRofi85jqMR1R2lhL_5Ik-tgzVi2WYO5h16Gf3Yp_GPYwhVyDnRKYwYU_bqDFkavVgvFPeujTmVPqVw",
-        "https://play-lh.googleusercontent.com/z2P0L75Q7Hkyp0PpvEWw_Bwn6fgufAgCbUiQwzlu7omc1C82hWFprx7XQnAfyPKNgu3LUElB2JeaikCrLPOkEw",
-        "https://play-lh.googleusercontent.com/7Vnw5ONbCOHyyPf636HmZxgSM3Xef_f7piWjkP_1EyJ-FHZnA4Vq_A4LW7EX3YKNsEj876rmr6mYCgrLeqAN"
       ],
       "details_version": 2
     }
