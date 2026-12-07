@@ -92,12 +92,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     {
-      "id": "gpt-github-f684e654-caf5-4be5-872f-e16d3e73fe85",
-      "title": "diagram-design: HTML과 SVG로 만드는 편집용 다이어그램",
-      "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nClaude Code, Codex, GitHub Copilot 등에서 사용할 수 있는 편집용 다이어그램 디자인 프로젝트입니다. 54가지 유형을 제공하며, 결과물은 HTML과 SVG만으로 구성됩니다.\n\n왜 주목할까\n여러 유형 중 전달하려는 내용에 맞는 형식을 고를 수 있고, 결과물이 자체 완결형이라 특정 다이어그램 렌더러에 의존하지 않고 활용할 수 있습니다.\n\n생각해 볼 질문\n같은 내용을 여러 다이어그램 유형으로 그려 본다면, 독자가 가장 쉽게 이해하는 형식을 어떻게 고를 수 있을까요?",
-      "url": "https://github.com/cathrynlavery/diagram-design"
-    },
-    {
       "id": "gpt-services-688479d1-d848-40c7-93da-8e2ee3159942",
       "title": "랜드마크와 지프니 요금까지 담는 길 안내 지도",
       "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nRouteTwelve는 장소를 지도에 표시하고, 랜드마크나 지프니 요금 같은 안내를 덧붙여 하나의 지도로 공유하는 웹앱입니다.\n\n왜 주목할까\n처음 오는 사람에게는 목적지 핀만큼이나 무엇을 보고 길을 찾을지, 교통비가 얼마인지가 중요할 수 있습니다. 지도와 별도로 보내던 설명을 한곳에 모을 수 있다는 점이 눈에 띕니다.\n\n생각해 볼 질문\n처음 방문하는 사람에게 길을 알려준다면, 지도에 어떤 현지 정보를 가장 먼저 덧붙이고 싶나요?",
