@@ -92,12 +92,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     {
-      "id": "gpt-github-af4ba8f1-1f08-4ae5-b728-49d6530d31ec",
-      "title": "awesome-design-md: 브랜드 디자인을 담은 DESIGN.md 모음",
-      "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\n인기 브랜드의 디자인 시스템을 분석한 DESIGN.md 파일 모음입니다. 프로젝트에 파일을 추가하면 코딩 에이전트가 이를 참고해 해당 스타일에 맞는 UI를 생성합니다.\n\n왜 주목할까\n디자인 기준을 파일로 전달할 수 있어, 화면마다 같은 스타일을 프롬프트로 다시 설명하는 수고를 줄일 수 있습니다.\n\n생각해 볼 질문\n브랜드 스타일을 참고하되 프로젝트만의 개성을 살리려면 DESIGN.md의 어떤 부분을 바꾸면 좋을까요?",
-      "url": "https://github.com/VoltAgent/awesome-design-md"
-    },
-    {
       "id": "gpt-github-ed50afa6-f0eb-4585-bcab-165c07df2822",
       "title": "AutoClip: 긴 영상을 짧은 클립으로 바꾸는 오픈소스 도구",
       "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\n로컬 우선 AI 영상 편집 데스크톱 도구입니다. 팟캐스트·인터뷰·강의 같은 긴 영상을 짧은 클립으로 자동 편집하고, 자막·표지·게시 문구를 생성합니다.\n\n왜 주목할까\n영상 자르기와 자막·표지·문구 준비를 한 도구에서 처리할 수 있어, 긴 영상으로 숏폼 게시물을 만드는 과정을 줄일 수 있습니다.\n\n생각해 볼 질문\n자동으로 잘라낸 클립이 원본 영상의 맥락을 잘 살렸는지 어떤 기준으로 확인하면 좋을까요?",
