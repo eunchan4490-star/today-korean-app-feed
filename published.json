@@ -92,12 +92,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     {
-      "id": "gpt-github-ed50afa6-f0eb-4585-bcab-165c07df2822",
-      "title": "AutoClip: 긴 영상을 짧은 클립으로 바꾸는 오픈소스 도구",
-      "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\n로컬 우선 AI 영상 편집 데스크톱 도구입니다. 팟캐스트·인터뷰·강의 같은 긴 영상을 짧은 클립으로 자동 편집하고, 자막·표지·게시 문구를 생성합니다.\n\n왜 주목할까\n영상 자르기와 자막·표지·문구 준비를 한 도구에서 처리할 수 있어, 긴 영상으로 숏폼 게시물을 만드는 과정을 줄일 수 있습니다.\n\n생각해 볼 질문\n자동으로 잘라낸 클립이 원본 영상의 맥락을 잘 살렸는지 어떤 기준으로 확인하면 좋을까요?",
-      "url": "https://github.com/zhouxiaoka/autoclip"
-    },
-    {
       "id": "gpt-github-f684e654-caf5-4be5-872f-e16d3e73fe85",
       "title": "diagram-design: HTML과 SVG로 만드는 편집용 다이어그램",
       "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nClaude Code, Codex, GitHub Copilot 등에서 사용할 수 있는 편집용 다이어그램 디자인 프로젝트입니다. 54가지 유형을 제공하며, 결과물은 HTML과 SVG만으로 구성됩니다.\n\n왜 주목할까\n여러 유형 중 전달하려는 내용에 맞는 형식을 고를 수 있고, 결과물이 자체 완결형이라 특정 다이어그램 렌더러에 의존하지 않고 활용할 수 있습니다.\n\n생각해 볼 질문\n같은 내용을 여러 다이어그램 유형으로 그려 본다면, 독자가 가장 쉽게 이해하는 형식을 어떻게 고를 수 있을까요?",
