@@ -45,6 +45,11 @@
       "source": "https://github.com/cathrynlavery/diagram-design",
       "image": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/hero/hero-light.webp",
       "kind": "readme"
+    },
+    "gpt-services-688479d1-d848-40c7-93da-8e2ee3159942": {
+      "source": "https://route12.app/",
+      "image": "https://route12.app/og-image.png",
+      "kind": "publisher"
     }
   }
 }
