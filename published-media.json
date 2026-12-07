@@ -36,11 +36,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
       "kind": "publisher"
     },
-    "gpt-github-f684e654-caf5-4be5-872f-e16d3e73fe85": {
-      "source": "https://github.com/cathrynlavery/diagram-design",
-      "image": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/hero/hero-light.webp",
-      "kind": "readme"
-    },
     "gpt-services-688479d1-d848-40c7-93da-8e2ee3159942": {
       "source": "https://route12.app/",
       "image": "https://route12.app/og-image.png",
