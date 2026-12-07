@@ -92,12 +92,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     {
-      "id": "gpt-services-354a220b-1c69-4507-b202-91cf18c6e087",
-      "title": "MCP 서버를 폴더로, 도구를 명령어로",
-      "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nMcpmount는 MCP 서버를 폴더로 마운트해 각 도구를 명령어처럼 실행하고, 파이프로 연결하거나 스크립트에서 쓸 수 있게 합니다. Windows, macOS, Linux를 지원합니다.\n\n왜 주목할까\nMCP 도구를 명령어로 다룰 수 있으면, 기존 셸 작업에 끼워 넣거나 여러 도구를 한 스크립트에서 이어 쓰기 쉬워질 수 있습니다.\n\n생각해 볼 질문\nMCP 도구를 셸 명령어처럼 쓸 수 있다면, 어떤 반복 작업에 먼저 연결해 보고 싶나요?",
-      "url": "https://github.com/Xopoko/mcpmount"
-    },
-    {
       "id": "gpt-development-08b1b5ff-25a7-480c-a8ab-8eb793cc7736",
       "title": "ThetaData 옵션 데이터의 월별 파일 누락",
       "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\n2026년 12월 3일 기준, 다운로드 이슈는 ThetaData가 일부 날짜에 데이터를 반환하지 않아 월별 파일 94개에 각각 하루치 데이터가 빠졌다고 기록했다.\n\n왜 주목할까\n월별 파일이 있다는 사실만으로는 해당 월의 데이터가 완전하다고 볼 수 없다. 파일 유무와 날짜별 데이터 유무를 따로 확인할 필요가 있다.\n\n생각해 볼 질문\n날짜별 누락을 어떤 기준으로 확인하고, 복구가 끝났는지는 어떻게 검증할까?",
