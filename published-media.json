@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "cards": {
+    "insight-20261117-designed-to-scale": {
+      "source": "https://designed-to-scale.vercel.app/",
+      "image": "https://designed-to-scale.vercel.app/og.jpg",
+      "kind": "publisher"
+    },
+    "insight-20261118-mai-code-2": {
+      "source": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+      "image": "https://microsoft.ai/wp-content/uploads/2026/11/MAI-Code-2-Ignite-WithHeader-16x9-1.jpg",
+      "kind": "publisher"
+    },
+    "ai-show-hn-50541736": {
+      "source": "https://github.com/hernandp/OpenHPZJS1005-x64-drv",
+      "image": "https://raw.githubusercontent.com/hernandp/OpenHPZJS1005-x64-drv/main/docs/benteveo-and-hp.png",
+      "kind": "readme"
+    },
+    "ai-show-hn-50541729": {
+      "source": "https://agentsp.lease/",
+      "image": "https://agentsp.lease/og.jpg",
+      "kind": "publisher"
+    },
+    "auto-services-f19ccb29581d5f5bbfbf255": {
+      "source": "https://app.tinyfloor.com/lobby",
+      "image": "https://www.tinyfloor.com/og/lobby-en.jpg",
+      "kind": "publisher"
+    },
+    "auto-github-31fef3665a2aaa2be74365e": {
+      "source": "https://github.com/backnotprop/plannotator",
+      "image": "https://raw.githubusercontent.com/backnotprop/plannotator/main/.github/assets/banner.webp",
+      "kind": "readme"
+    },
+    "auto-insights-4fa80021a48c66145771947": {
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+      "kind": "publisher"
+    },
+    "gpt-github-ed50afa6-f0eb-4585-bcab-165c07df2822": {
+      "source": "https://github.com/zhouxiaoka/autoclip",
+      "image": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/v1.6/style-cloner-bar.png",
+      "kind": "readme"
+    },
+    "gpt-github-f684e654-caf5-4be5-872f-e16d3e73fe85": {
+      "source": "https://github.com/cathrynlavery/diagram-design",
+      "image": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/hero/hero-light.webp",
+      "kind": "readme"
+    }
+  }
+}

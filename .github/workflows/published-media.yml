@@ -1,0 +1,42 @@
+name: Update public card covers
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Publish a reviewed discovery card", "Generate and publish discovery cards"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '41 */4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: published-card-media
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify cover URLs and update the public index
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 feed/published_media.py
+            git add published-media.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Refresh verified public card covers'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
