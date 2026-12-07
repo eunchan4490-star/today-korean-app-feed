@@ -92,12 +92,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     {
-      "id": "gpt-insights-2da2f547-88af-4195-a8cb-5d3d225b95db",
-      "title": "NVIDIA, 텍스트를 블록 단위로 생성하는 Nemotron-Labs-Sigma 공개",
-      "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nNVIDIA는 Nemotron-Labs-Sigma를 Hugging Face에 공개했다. 이 모델은 텍스트를 한 토큰씩 이어 쓰는 대신, 노이즈에서 시작해 텍스트 블록 전체를 점차 다듬는 방식으로 생성한다.\n\n왜 주목할까\n같은 프롬프트를 순차 생성 모델에도 넣어 보면, 블록 단위 생성이 응답 시간과 결과물 품질에 어떤 차이를 만드는지 자기 작업 기준으로 비교할 수 있다.\n\n생각해 볼 질문\n어떤 작업을 골라 블록 단위 생성과 순차 생성의 응답 시간과 품질을 비교해 보고 싶나요?",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research"
-    },
-    {
       "id": "gpt-insights-2155bc89-9246-4108-b02d-a28e9558a025",
       "title": "Google·Kaggle, 5일 AI 평가 집중 과정 등록 시작",
       "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nGoogle과 Kaggle은 AI 평가를 주제로 한 5일 집중 과정을 발표하고 참가 등록을 열었다.\n\n왜 주목할까\nAI 기능을 만들었지만 무엇을 기준으로 개선 여부를 판단할지 정하지 못했다면, 과정을 계기로 실제 사용 사례와 실패 사례를 평가 항목으로 정리해 볼 수 있다.\n\n생각해 볼 질문\n내가 만든 AI 기능의 평가 세트를 구성한다면, 어떤 실패 사례를 가장 먼저 넣고 싶나요?",
