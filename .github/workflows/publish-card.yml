@@ -4,16 +4,20 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "publish 추가·수정 / remove 공개 내리기"
+        description: "publish 수동 공개 / publish-scheduled 예약 생성분 공개 / remove 공개 내리기"
         type: choice
-        options: [publish, remove]
+        options: [publish, publish-scheduled, remove]
         required: true
       data:
-        description: "publish는 앱에서 복사한 카드 데이터, remove는 카드 ID"
+        description: "publish는 카드 JSON, publish-scheduled는 카드 JSON 배열, remove는 카드 ID"
         type: string
         required: true
       reviewed:
         description: "공개할 내용과 출처를 검토했습니다"
+        type: boolean
+        default: false
+      scheduled:
+        description: "관리자가 생성 앱에서 예약 자동 공개를 활성화했습니다"
         type: boolean
         default: false
 
@@ -26,7 +30,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main' && (inputs.reviewed || inputs.action == 'remove')
+    if: github.ref == 'refs/heads/main' && ((inputs.reviewed && inputs.action == 'publish') || (inputs.scheduled && inputs.action == 'publish-scheduled') || inputs.action == 'remove')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -46,7 +50,7 @@ jobs:
             python3 feed/publish_card.py
             git add published.json excluded-card-ids.json
             if git diff --cached --quiet; then exit 0; fi
-            git commit -m 'Update reviewed public cards'
+            git commit -m 'Update public discovery cards'
             if git push origin HEAD:main; then exit 0; fi
             sleep "$attempt"
           done
