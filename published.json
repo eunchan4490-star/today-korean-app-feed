@@ -92,12 +92,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
     },
     {
-      "id": "gpt-insights-2155bc89-9246-4108-b02d-a28e9558a025",
-      "title": "Google·Kaggle, 5일 AI 평가 집중 과정 등록 시작",
-      "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\nGoogle과 Kaggle은 AI 평가를 주제로 한 5일 집중 과정을 발표하고 참가 등록을 열었다.\n\n왜 주목할까\nAI 기능을 만들었지만 무엇을 기준으로 개선 여부를 판단할지 정하지 못했다면, 과정을 계기로 실제 사용 사례와 실패 사례를 평가 항목으로 정리해 볼 수 있다.\n\n생각해 볼 질문\n내가 만든 AI 기능의 평가 세트를 구성한다면, 어떤 실패 사례를 가장 먼저 넣고 싶나요?",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027"
-    },
-    {
       "id": "gpt-github-af4ba8f1-1f08-4ae5-b728-49d6530d31ec",
       "title": "awesome-design-md: 브랜드 디자인을 담은 DESIGN.md 모음",
       "description": "AI 작성 · 새로운 발견 편집팀\n\n무엇이 나왔나\n인기 브랜드의 디자인 시스템을 분석한 DESIGN.md 파일 모음입니다. 프로젝트에 파일을 추가하면 코딩 에이전트가 이를 참고해 해당 스타일에 맞는 UI를 생성합니다.\n\n왜 주목할까\n디자인 기준을 파일로 전달할 수 있어, 화면마다 같은 스타일을 프롬프트로 다시 설명하는 수고를 줄일 수 있습니다.\n\n생각해 볼 질문\n브랜드 스타일을 참고하되 프로젝트만의 개성을 살리려면 DESIGN.md의 어떤 부분을 바꾸면 좋을까요?",
