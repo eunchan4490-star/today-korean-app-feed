@@ -35,6 +35,21 @@
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
       "kind": "publisher"
+    },
+    "gpt-github-75a619fa-6061-47f5-a933-74277e4c6932": {
+      "source": "https://github.com/zhouxiaoka/autoclip",
+      "image": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/v1.6/style-cloner-bar.png",
+      "kind": "readme"
+    },
+    "gpt-github-5faa9646-38bd-4a0e-a888-1729fe2a19ea": {
+      "source": "https://github.com/thesysdev/openui",
+      "image": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png",
+      "kind": "readme"
+    },
+    "gpt-services-ca80707e-629a-471b-bf18-f6b85074252e": {
+      "source": "https://route12.app/",
+      "image": "https://route12.app/og-image.png",
+      "kind": "publisher"
     }
   }
 }
