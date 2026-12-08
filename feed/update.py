@@ -1,11 +1,30 @@
 import datetime, html, json, os, re, time, urllib.parse, urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 KEY = os.environ['PLAY_API_KEY']
 BASE = 'https://playapi.info/api/v1/'
 OUT = Path('feed.json')
 now = datetime.datetime.now(datetime.timezone.utc)
 since = (now.date() - datetime.timedelta(days=7)).isoformat()
+seoul = ZoneInfo('Asia/Seoul')
+today = now.astimezone(seoul).date()
+monday = today - datetime.timedelta(days=today.weekday())
+week_only = os.environ.get('PLAY_WEEK_ONLY') == 'true'
+if week_only:
+    # The provider accepts a UTC date, so include Sunday UTC before filtering by Korea time.
+    since = (monday - datetime.timedelta(days=1)).isoformat()
+
+def in_korean_week(released):
+    if not isinstance(released, str):
+        return False
+    try:
+        timestamp = datetime.datetime.fromisoformat(released.replace('Z', '+00:00'))
+        if timestamp.tzinfo is None:
+            return False
+        return monday <= timestamp.astimezone(seoul).date() <= today
+    except ValueError:
+        return False
 
 def request(path, params):
     url = BASE + path + '?' + urllib.parse.urlencode(params)
@@ -22,10 +41,16 @@ if OUT.exists():
         previous[item['id']] = item
 
 items = []
+fetched = 0
+korean_titles = 0
 for page in range(1, 6):
     result = request('new', {'lang':'ko', 'since':since, 'per':100, 'page':page})
     for a in result.get('results', []):
+        fetched += 1
         if not re.search(r'[가-힣ㄱ-ㅎㅏ-ㅣ]', a.get('title', '')):
+            continue
+        korean_titles += 1
+        if week_only and not in_korean_week(a.get('released')):
             continue
         item = {k: a.get(k) for k in ('id','title','released','icon')}
         item['developer'] = (a.get('developer') or {}).get('name', '')
@@ -37,6 +62,8 @@ for page in range(1, 6):
     if page >= result.get('pages', 1):
         break
     time.sleep(2)
+
+print(f'Fetched {fetched} results since {since}; {korean_titles} Korean titles; {len(items)} matched')
 
 # Spend at most 20 detail tokens per scheduled update; unchanged details are cached.
 limit = min(int(os.environ.get('DETAIL_LIMIT', '20')), 100)

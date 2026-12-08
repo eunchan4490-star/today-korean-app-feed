@@ -1,6 +1,11 @@
 name: Update app feed
 on:
   workflow_dispatch:
+    inputs:
+      week_only:
+        description: Publish only apps released this calendar week in Korea
+        type: boolean
+        default: false
   schedule:
     - cron: '0 0 * * *'
 permissions:
@@ -16,6 +21,7 @@ jobs:
       - name: Update feed
         env:
           PLAY_API_KEY: ${{ secrets.PLAY_API_KEY }}
+          PLAY_WEEK_ONLY: ${{ inputs.week_only || false }}
         run: python3 feed/update.py
       - name: Publish changes
         run: |
