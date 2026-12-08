@@ -90,6 +90,12 @@
       "title": "구글, 검색·지도·쇼핑 기록은 남기고 AI 학습은 끄는 설정 도입",
       "description": "무엇이 나왔나\n구글은 검색 서비스 기록에 새 AI 학습 제어 설정을 배포 중이라고 밝혔다. 검색·지도·쇼핑 기록을 보관하면서도 해당 기록이 AI 모델 학습에 쓰이지 않도록 설정할 수 있다.\n\n왜 주목할까\n기록을 남길지와 학습에 제공할지를 따로 결정할 수 있어, 나중에 다시 찾아볼 기록을 지우지 않고도 데이터 사용 범위를 조절할 수 있다.\n\n생각해 볼 질문\n검색·지도·쇼핑 기록 중 나중에 다시 볼 필요는 있지만 AI 학습에는 쓰이지 않았으면 하는 기록은 무엇인가요?",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+    },
+    {
+      "id": "gpt-insights-543d763b-7a8b-443b-8817-ca2334b5b9b5",
+      "title": "NVIDIA, 영역별로 학습한 추론 모델과 블록 단위 생성 모델 공개",
+      "description": "무엇이 나왔나\nNVIDIA는 추론 모델 Nemotron-Cascade의 모델과 학습 데이터를 Hugging Face에 공개했다. Cascade는 여러 영역의 데이터를 한 번에 섞는 대신 영역을 하나씩 순차적으로 학습하며, NVIDIA 연구진은 앞 단계에서 익힌 능력이 대체로 유지됐다고 보고했다. 함께 공개한 Nemotron-Labs-Sigma는 텍스트를 한 단위씩 이어 쓰는 대신, 노이즈에서 시작해 텍스트 블록을 한꺼번에 다듬어 생성한다.\n\n왜 주목할까\n추론 모델을 조정하는 연구팀은 Cascade의 공개 학습 데이터를 살펴보고, 새 영역을 학습한 뒤에도 기존 과제 성능이 유지되는지 자체 평가로 확인해 볼 수 있다. NVIDIA 발표 기준으로 140억 매개변수 Cascade는 코딩 벤치마크에서 교사 모델인 DeepSeek-R1-0528을 앞섰지만, 이 결과만으로 다른 영역에서도 우위라고 볼 수는 없다. Sigma는 생성 방식을 비교할 실험 후보지만, 제공된 원문에는 속도 비교 수치가 없다.\n\n생각해 볼 질문\n새 영역을 순차적으로 학습한 모델이 기존 능력을 유지하는지 확인하려면 어떤 과제를 전후로 비교하면 좋을까요?",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research"
     }
   ]
 }
