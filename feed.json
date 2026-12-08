@@ -1,5 +1,36 @@
 {
-  "updated_at": "2026-12-07T05:40:08.399437+00:00",
+  "updated_at": "2026-12-08T01:05:28.882299+00:00",
   "source": "Play API",
-  "apps": []
+  "apps": [
+    {
+      "id": "app.plusgame.sweetmerge",
+      "title": "디저트 뚱냥이 합체 대소동",
+      "released": "2026-12-07T12:11:10Z",
+      "icon": "https://play-lh.googleusercontent.com/lkqeSSC8zgADeWs159xJzWPdTJ966S2NZaChRAm7RpwysxpabNfzs8VrGn_6h4izkFBI-5RAmyn1PclaNTDX",
+      "developer": "플러스앱(plusgame)",
+      "description": "같은 디저트 동물을 떨어뜨려 합치고, 더 큰 디저트를 만들어 주문을 완성하세요. 통 안의 공간과 떨어뜨리는 위치를 잘 고르는 것이 승부를 가릅니다.\n\n• 90초 대결에서 필요한 디저트를 합쳐 주문을 먼저 포장하세요.\n• 큰 디저트가 공간을 차지하기 전에 다음 합체 자리를 마련하세요.\n• 방해가 들어오면 쌓인 모양을 살피고, 연쇄 합체로 다시 흐름을 잡아 보세요.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/CBhff68tHazAkt6StGGB89rdZD9H2ftR581thj2cquud-dabChr512ERaRWakImhGfWxbE2WE_WfrFViG0LicA",
+        "https://play-lh.googleusercontent.com/Qe4rB6FWh3bxJImtXtPTdsNZcc4vgSkzVbPqC_xXmMtOV7EU8WeP0l-yqaDyge-REVu58oeeS3lQTy8og5NUKg"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "app.todok.todok",
+      "title": "토독 - 모바일 기계식 키보드",
+      "released": "2026-12-07T11:46:28Z",
+      "icon": "https://play-lh.googleusercontent.com/Xb3CD78uQ6YRm0wn1GltBnp7eOmDG4l6Oh6vEh6K_40M5oLkVez5cvQ5un6y95W6699W93pINRgmwTtIyi85eQ",
+      "developer": "티알스튜디오 (TR Studio)",
+      "description": "화면을 두드리면 기계식 키보드 소리가 바로 나요.\n스위치·보강판·폼을 골라 소리를 조립하고, 키캡 색과 백라이트로 내 키보드를 꾸며요.\n토독 Pro(처음 7일 무료 체험)면 메시지·메모·검색창에서도 그 타건음으로 입력해요.\n로그인 없이 열자마자 쓸 수 있고, 광고가 없습니다.\n\n■ 스위치·보강판·폼을 조립하면 소리가 바뀝니다\n· 클리키 — 걸렸다가 \"딱\" 풀리는 찰칵\n· 택타일 — 잘게 부서지는 또각또각\n· 리니어 — 조용히 스치는 스윽\n변형도 하나씩 더 있습니다(가벼운 클리키·부드러운 택타일·묵직한 리니어).\n보강판(알루미늄·황동·폴리카보네이트)과 폼을 바꾸면 같은 스위치도 소리가 달라집니다.\n\n■ [Pro] 토독 키보드 — 다른 앱에서도 이 소리로\n토독 Pro(처음 7일 무료 체험)로 휴대전화 설정에서 토독 키보드를 켜면 메시지·메모·검색창 어디서나 타건음과 함께 입력합니다.\n· 한글 두벌식·영문·숫자·기호·이모지\n· 입력한 글자는 저장하거나 보내지 않습니다\n※ Pro 가 아니면 토독 키보드는 기본 자판(글자 입력·폰 기본 키보드 소리)으로만 동작합니다.\n\n■ 외형 꾸미기\n· 키캡 색과 재질(무광·유광·반투명·투명)\n· 케이스 색\n· 백라이트: 꺼짐·단색·호흡\n\n■ 내 보드 · 두드린 기록\n소리와 외형을 한 벌로 저장하고(무료 3개), 연타 콤보와 오늘 두드린 횟수를 보여 줍니다.\n\n■ 토독 Pro\n· [Pro] 토독 키보드에서 내가 조립한 소리·노브(볼륨)·불빛·꾸밈\n· [Pro] 고급 라이트 — 물결·무지개·무지개 파장·파문·반응, 라이트 속도\n· [Pro] 키별 꾸밈 · 직접 고른 색\n· [Pro] 내 보드 20개까지 저장\n처음 한 번, '7일 무료로 시작'을 누르면 7일 동안 Pro 를 무료로 씁니다. 결제는 되지 않아요. 그 뒤에는 월 ₩1,100 또는 평생 ₩17,000 중에 고르세요.\n\n■ 구독·구매 안내\n· 토독 Pro 월 구독: ₩1,100/1개월, 자동 갱신\n· 토독 Pro 평생: ₩17,000, 한 번 구매\n· 결제는 Google Play 계정으로 청구되며, 구독은 해지하기 전까지 매달 자동으로 갱신됩니다.\n· 구독 관리·해지: Play 스토어 > 프로필 > 결제 및 정기 결제 > 정기 결제\n· 7일 무료 체험은 앱 안에서 한 번만 시작할 수 있고, 끝나도 자동으로 결제되지 않습니다.\n\n개인정보 처리방침: https://coflanet.github.io/todok/privacy/\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYzFdR-0dqYyMXMabPOa5rA3cnAuPc10IcqHPpDkDxHVG1P61wh3-5xYUnNArvq_gcByvLhmRYyTU5JfQpdLu4R5Rl5kHU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZZadwo8Sqh37eS5zZ_ln0rfTVHfmJItwPkuonM9ga8MtcYF-gcfwY3jhdl11Ok6j9xILVKF0FkEa99kkjkmYKlf7-PseM6",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbt3mOnvbTd94G1GlrH6vXs6JVadhSK2MzoqFfKtWs-tpJNPMw7DR3Q_ifv_nvAv7iOA0GFT2e5670EoPXIk5hUiXszKVQi",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbIKozixCxbr1XIunbBrqpJaSQHVR-6Szf6TY3u63Ry0cI4X3W0dnXam49OE-i50OW4eRvKRd3uUmLNrGe15yAfwlwpBg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbwHdZyQC2vDdOEQwfe1vKYSK6ROkObXvaYNhj7G37pe5Ii0U6rhQMoBiqC-P5ZPJiwGoAMLUfu9GSD707nQSlBhyf3ROE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaKWNay1ofP1XS9ubQ6RYoazvxRBJfAG0hFRlcVq0H2ndBE2xhFAmsRsV2pbP_TSPU0om0oxEZ8oVJ_MJHc7TdywawPi6ua"
+      ],
+      "details_version": 2
+    }
+  ]
 }
