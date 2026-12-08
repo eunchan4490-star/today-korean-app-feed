@@ -21,6 +21,11 @@
       "image": "https://agentsp.lease/og.jpg",
       "kind": "publisher"
     },
+    "auto-insights-d882350a878cfb0a1acaa66": {
+      "source": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+      "image": "https://sourceemea.thesourcemediaassets.com/2026/12/DSCF9843-1.jpg",
+      "kind": "publisher"
+    },
     "auto-services-f19ccb29581d5f5bbfbf255": {
       "source": "https://app.tinyfloor.com/lobby",
       "image": "https://www.tinyfloor.com/og/lobby-en.jpg",
@@ -34,6 +39,26 @@
     "auto-insights-4fa80021a48c66145771947": {
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+      "kind": "publisher"
+    },
+    "gpt-insights-8cf0f4d9-d53d-436a-83ad-1b28ab071ce9": {
+      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+      "kind": "publisher"
+    },
+    "gpt-insights-543d763b-7a8b-443b-8817-ca2334b5b9b5": {
+      "source": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+      "kind": "publisher"
+    },
+    "gpt-insights-c2bd6bdc-fa57-4a31-9c9b-90a3b199fe75": {
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "kind": "publisher"
+    },
+    "gpt-insights-2b165ff1-6943-4cd3-8c1d-82c445dc8bec": {
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png",
       "kind": "publisher"
     },
     "gpt-github-75a619fa-6061-47f5-a933-74277e4c6932": {

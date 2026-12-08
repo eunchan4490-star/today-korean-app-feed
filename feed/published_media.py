@@ -4,7 +4,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
@@ -17,7 +17,7 @@ PAGE_HOSTS = {
     "www.whatupsf.com": ("www.whatupsf.com",),
     "route12.app": ("route12.app",),
     "microsoft.ai": ("microsoft.ai",),
-    "news.microsoft.com": ("news.microsoft.com",),
+    "news.microsoft.com": ("news.microsoft.com", "sourceemea.thesourcemediaassets.com"),
     "openai.com": ("images.ctfassets.net",),
     "blog.google": ("storage.googleapis.com", "lh3.googleusercontent.com"),
     "blogs.nvidia.com": ("blogs.nvidia.com",),
@@ -120,12 +120,38 @@ def image_candidates(source, page):
 
 def verified_image(address):
     try:
-        with request(address, "HEAD") as response:
+        try:
+            response = request(address, "HEAD")
+        except HTTPError as redirect:
+            with redirect:
+                target = safe_url(redirect.headers.get("Location"))
+                source = safe_url(address)
+                prefix = "/source/emea/wp-content/uploads/"
+                if (redirect.code not in (301, 302, 307, 308) or not source or not target
+                        or source.hostname != "news.microsoft.com" or not source.path.startswith(prefix)
+                        or target.hostname != "sourceemea.thesourcemediaassets.com"
+                        or target.path != "/" + source.path[len(prefix):]):
+                    return None
+            address = target.geturl()
+            response = request(address, "HEAD")
+        with response:
             size = response.headers.get("Content-Length")
-            return (response.headers.get_content_type() in IMAGE_TYPES
-                    and (size is None or 1 <= int(size) <= MAX_BYTES))
+            if response.headers.get_content_type() in IMAGE_TYPES and (size is None or 1 <= int(size) <= MAX_BYTES):
+                return address
     except (URLError, ValueError, OSError):
-        return False
+        pass
+    return None
+
+
+def article_page(source, url):
+    try:
+        return request(source)
+    except HTTPError as redirect:
+        with redirect:
+            canonical = url._replace(path=url.path.rstrip("/") + "/").geturl()
+            if redirect.code not in (301, 302, 307, 308) or canonical == source or redirect.headers.get("Location") != canonical:
+                raise
+        return request(canonical)
 
 
 def resolve(card):
@@ -136,14 +162,16 @@ def resolve(card):
     if url.hostname == "github.com" and not REPO_PATH.fullmatch(url.path):
         return None
     try:
-        with request(source) as response:
+        with article_page(source, url) as response:
             if response.headers.get_content_type() != "text/html":
                 return None
             page = Page()
             page.feed(response.read(MAX_BYTES).decode(response.headers.get_content_charset() or "utf-8", errors="replace"))
-        for address, kind in dict.fromkeys(image_candidates(source, page)):
-            if verified_image(address):
-                return {"source": source, "image": address, "kind": kind}
+            page_url = response.geturl()
+        for address, kind in dict.fromkeys(image_candidates(page_url, page)):
+            verified = verified_image(address)
+            if verified:
+                return {"source": source, "image": verified, "kind": kind}
     except (URLError, LookupError, ValueError, OSError):
         return None
     return None
