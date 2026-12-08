@@ -11,6 +11,11 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
       "kind": "publisher"
     },
+    "gpt-insights-2281074e-6d3a-4c36-a452-9f7f5dc3ce8e": {
+      "source": "https://openai.com/index/expanding-ai-access-california-government",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "kind": "publisher"
+    },
     "gpt-github-1090d4e8-6e36-4026-a17c-8697a7501297": {
       "source": "https://github.com/zhouxiaoka/autoclip",
       "image": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/docs/images/v1.6/style-cloner-bar.png",

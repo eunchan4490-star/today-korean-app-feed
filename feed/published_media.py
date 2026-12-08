@@ -152,7 +152,8 @@ def article_page(source, url):
     except HTTPError as redirect:
         with redirect:
             canonical = url._replace(path=url.path.rstrip("/") + "/").geturl()
-            if redirect.code not in (301, 302, 307, 308) or canonical == source or redirect.headers.get("Location") != canonical:
+            location = redirect.headers.get("Location") or ""
+            if redirect.code not in (301, 302, 307, 308) or canonical == source or urljoin(source, location) != canonical:
                 raise
         return request(canonical)
 
