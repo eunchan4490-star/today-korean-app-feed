@@ -1,51 +1,6 @@
 {
   "version": 1,
   "cards": {
-    "insight-20261117-designed-to-scale": {
-      "source": "https://designed-to-scale.vercel.app/",
-      "image": "https://designed-to-scale.vercel.app/og.jpg",
-      "kind": "publisher"
-    },
-    "insight-20261118-mai-code-2": {
-      "source": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-      "image": "https://microsoft.ai/wp-content/uploads/2026/11/MAI-Code-2-Ignite-WithHeader-16x9-1.jpg",
-      "kind": "publisher"
-    },
-    "ai-show-hn-50541736": {
-      "source": "https://github.com/hernandp/OpenHPZJS1005-x64-drv",
-      "image": "https://raw.githubusercontent.com/hernandp/OpenHPZJS1005-x64-drv/main/docs/benteveo-and-hp.png",
-      "kind": "readme"
-    },
-    "ai-show-hn-50541729": {
-      "source": "https://agentsp.lease/",
-      "image": "https://agentsp.lease/og.jpg",
-      "kind": "publisher"
-    },
-    "auto-insights-d882350a878cfb0a1acaa66": {
-      "source": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-      "image": "https://sourceemea.thesourcemediaassets.com/2026/12/DSCF9843-1.jpg",
-      "kind": "publisher"
-    },
-    "auto-services-f19ccb29581d5f5bbfbf255": {
-      "source": "https://app.tinyfloor.com/lobby",
-      "image": "https://www.tinyfloor.com/og/lobby-en.jpg",
-      "kind": "publisher"
-    },
-    "auto-github-31fef3665a2aaa2be74365e": {
-      "source": "https://github.com/backnotprop/plannotator",
-      "image": "https://raw.githubusercontent.com/backnotprop/plannotator/main/.github/assets/banner.webp",
-      "kind": "readme"
-    },
-    "auto-insights-4fa80021a48c66145771947": {
-      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
-      "kind": "publisher"
-    },
-    "gpt-insights-8cf0f4d9-d53d-436a-83ad-1b28ab071ce9": {
-      "source": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
-      "kind": "publisher"
-    },
     "gpt-insights-a912e011-7892-4038-8c81-40227a9fcd7a": {
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
