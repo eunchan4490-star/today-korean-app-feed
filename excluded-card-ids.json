@@ -1,4 +1,14 @@
 [
+  "ai-show-hn-50541729",
+  "ai-show-hn-50541736",
+  "auto-civic-a26044130c91562e6986d04",
+  "auto-development-7ddeba36759096a5aa26dc9",
+  "auto-github-31fef3665a2aaa2be74365e",
+  "auto-insights-0578a492dd719d53474689d",
+  "auto-insights-4fa80021a48c66145771947",
+  "auto-insights-c342853d324ffd162b14ad2",
+  "auto-insights-d882350a878cfb0a1acaa66",
+  "auto-services-f19ccb29581d5f5bbfbf255",
   "gpt-civic-068f0791-1c76-439c-977e-76e4c7850bee",
   "gpt-civic-3229be5b-cb59-4f08-a387-f66c81e35e08",
   "gpt-civic-5345d294-e7aa-43b0-9948-e47316197a0c",
@@ -22,6 +32,7 @@
   "gpt-insights-2da2f547-88af-4195-a8cb-5d3d225b95db",
   "gpt-insights-543d763b-7a8b-443b-8817-ca2334b5b9b5",
   "gpt-insights-5b175fba-dbbd-40ff-a3af-5e78879ee88e",
+  "gpt-insights-8cf0f4d9-d53d-436a-83ad-1b28ab071ce9",
   "gpt-insights-bf3c1705-e7b7-4d3b-bfe1-36e2ce213ae8",
   "gpt-insights-c2bd6bdc-fa57-4a31-9c9b-90a3b199fe75",
   "gpt-law-1ca604f9-d5e8-477b-9262-46a7b61909d6",
@@ -41,5 +52,9 @@
   "gpt-services-688479d1-d848-40c7-93da-8e2ee3159942",
   "gpt-services-7317bb7c-2bd8-40b9-858b-547a6273928d",
   "gpt-services-8783dc62-2179-4419-a869-e1d2d870706b",
-  "gpt-services-ca80707e-629a-471b-bf18-f6b85074252e"
+  "gpt-services-ca80707e-629a-471b-bf18-f6b85074252e",
+  "insight-20261117-designed-to-scale",
+  "insight-20261118-alloy-css",
+  "insight-20261118-mai-code-2",
+  "openstreetmap-id"
 ]
