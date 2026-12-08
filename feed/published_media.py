@@ -1,6 +1,8 @@
 """Resolve public cover links from approved publishers and repository READMEs."""
 import json
+import os
 import re
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
@@ -26,6 +28,7 @@ IMAGE_TYPES = {"image/jpeg", "image/png", "image/webp"}
 RASTER_PATH = re.compile(r"\.(?:jpe?g|png|webp)$", re.IGNORECASE)
 REPO_PATH = re.compile(r"/([\w.-]+)/([\w.-]+)/?")
 MAX_BYTES = 3 * 1024 * 1024
+HINTS = Path("published-media-hints.json")
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -177,13 +180,60 @@ def resolve(card):
     return None
 
 
+def allowed_hint(source, related):
+    article, page = safe_url(source), safe_url(related)
+    return (article and page and article.hostname == page.hostname and page.hostname in PAGE_HOSTS
+            and page.hostname != "github.com" and len(page.path) > 1
+            and article.path.rstrip("/") != page.path.rstrip("/"))
+
+
+def load_hints():
+    return json.loads(HINTS.read_text(encoding="utf-8")) if HINTS.exists() else {}
+
+
+def record():
+    cards = {card["id"]: card for card in json.loads(Path("published.json").read_text(encoding="utf-8"))["cards"]}
+    old = load_hints()
+    hints = {key: value for key, value in old.items() if key in cards and value.get("source") == cards[key]["url"]}
+    action = os.environ.get("CARD_ACTION")
+    raw = os.environ.get("CARD_MEDIA", "")
+    if action in ("publish", "publish-scheduled") and raw and len(raw) <= 18_000:
+        try:
+            incoming = json.loads(os.environ["CARD_DATA"])
+            pages = json.loads(raw)
+            if isinstance(pages, dict):
+                for card in [incoming] if action == "publish" else incoming:
+                    key, source = card["id"], card["url"]
+                    page = pages.get(key)
+                    if key in cards and cards[key]["url"] == source and allowed_hint(source, page):
+                        hints[key] = {"source": source, "page": page}
+        except ValueError:
+            pass
+    HINTS.write_text(json.dumps(hints, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def related_or_original(card, hints, resolver=resolve):
+    original = resolver(card)
+    if original:
+        return original
+    hint = hints.get(card["id"], {})
+    source, page = card["url"], hint.get("page")
+    if source != hint.get("source") or not allowed_hint(source, page):
+        return None
+    media = resolver({"url": page})
+    if media:
+        return {**media, "source": source, "media_source": page}
+    return None
+
+
 def main():
     cards = json.loads(Path("published.json").read_text(encoding="utf-8"))["cards"]
     target = Path("published-media.json")
     previous = json.loads(target.read_text(encoding="utf-8")).get("cards", {}) if target.exists() else {}
+    hints = load_hints()
     results = {}
     with ThreadPoolExecutor(max_workers=8) as pool:
-        for card, media in zip(cards, pool.map(resolve, cards)):
+        for card, media in zip(cards, pool.map(lambda card: related_or_original(card, hints), cards)):
             old = previous.get(card["id"])
             if media:
                 results[card["id"]] = media
@@ -194,4 +244,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) == 2 and sys.argv[1] == "record":
+        record()
+    else:
+        main()

@@ -20,6 +20,9 @@ on:
         description: "관리자가 생성 앱에서 예약 자동 공개를 활성화했습니다"
         type: boolean
         default: false
+      media:
+        description: "선택 입력 · 카드 ID별 공식 관련 페이지"
+        type: string
 
 permissions:
   contents: write
@@ -40,6 +43,7 @@ jobs:
         env:
           CARD_ACTION: ${{ inputs.action }}
           CARD_DATA: ${{ inputs.data }}
+          CARD_MEDIA: ${{ inputs.media }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
@@ -48,7 +52,8 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python3 feed/publish_card.py
-            git add published.json excluded-card-ids.json
+            python3 feed/published_media.py record
+            git add published.json excluded-card-ids.json published-media-hints.json
             if git diff --cached --quiet; then exit 0; fi
             git commit -m 'Update public discovery cards'
             if git push origin HEAD:main; then exit 0; fi
