@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-08T09:20:55.853778+00:00",
+  "updated_at": "2026-12-09T08:59:02.326606+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.picfit.app",
+      "title": "픽핏: 오늘의 운세 · 사주 · 타로 · 궁합",
+      "released": "2026-12-08T09:20:48Z",
+      "icon": "https://play-lh.googleusercontent.com/0WGV0q8mMsO07B6D7wyppnPpPLZBWl737vdZC5PHFAOHpzhOJOGWrdmCDR8dAJag13FlbuLaocXaE0peK4jq",
+      "developer": ".IGP.",
+      "description": "오늘의 나를 챙겨요 픽핏으로.\n하루의 운세부터 마음속 고민, 소중한 사람과의 관계까지 살펴보세요.\n읽고, 듣고, 직접 질문하며 나만의 운세를 만나 보세요.\n\n■ 1. 마스터 목소리로 듣는 운세\n다른 일 하면서 들으세요. 단추 하나로 자세한 운세를 읽어 줘요.\n1.0배·1.2배·1.4배 중 원하는 빠르기를 선택하고, 듣고 싶은 문장을 눌러 보세요.\n사주와 띠는 차분한 남자 목소리로, 그 밖의 운세는 그날의 마스터에 맞춘 목소리로 들려줘요. 설정에서 여자·남자 목소리를 선택할 수 있고, 화면을 꺼도 끝까지 읽어 줘요.\n\n■ 2. 사주·별자리·띠를 함께 보는 종합 운세\n하나의 운세만으로 아쉬웠다면 여러 운세를 함께 살펴보세요.\n오늘의 타로·사주·별자리·띠 운세를 한 화면에서 확인할 수 있어요.\n종합 운세 달력과 사주·띠를 조합한 2027년 월별 운세로 하루와 한 해의 흐름을 살펴보세요.\n\n■ 3. 켈틱 크로스로 더 정확한 타로 상담\n열 장의 카드로 고민을 여러 방향에서 살펴보는 켈틱 크로스 타로를 만나 보세요.\n78장의 카드 중 마음이 이끄는 카드를 직접 선택해요.\n원 카드·쓰리 카드·호스슈·켈틱 크로스까지 네 가지 배열로 고민의 깊이에 맞춰 상담할 수 있어요.\n\n■ 4. 내 고민을 직접 적어 묻는 운세\n정해진 질문만 고르지 않아도 돼요. 지금 마음속에 있는 고민을 직접 적어 보세요.\n카드 배열과 주제를 선택하고, 고민을 적은 뒤 카드를 직접 골라요.\n나만의 질문을 중심으로 상황과 마음을 살펴볼 수 있어요.\n\n■ 5. 함께하는 사람들을 위한 그룹 사주\n우리 가족은 어떤 기운을 가지고 있을까요? 친구나 직장 동료와는 어떤 조화를 이룰까요?\n가족·친구·직장·모임·게임 팀까지 3~6명의 기운과 궁합을 12장으로 살펴봐요.\n우리 팀 사주는 무료 맛보기로 먼저 만나 볼 수 있어요.\n\n■ 6. 사주와 타로로 만나는 연애 코칭\n좋아하는 사람에게 어떻게 마음을 전할지 고민이라면 3주 연애 작전을 만나 보세요.\n어울리는 차림과 색, 장소부터 대화를 시작할 때 참고할 문장까지 알려줘요.\n연애 타로 세 장과 사주 궁합으로 상대와의 관계를 함께 살펴보세요.\n\n■ 7. 결제 전에 충분히 즐기는 무료 운세 87가지\n다양한 주제의 무료 운세 87가지를 만나 보세요.\n첫 운세와 내 질문 타로 처음 한 번은 무료로 이용할 수 있어요.\n그룹 사주도 무료 맛보기로 확인하고 원하는 콘텐츠를 선택해 보세요.\n\n■ 8. 내 취향대로 꾸미는 나만의 운세 공간\n배경만 바뀌는 것이 아니라 아래 메뉴 아이콘과 타로 카드 뒷면까지 달라져요.\n15가지 유료 테마로 나만의 분위기를 만들어 보세요.\n앱을 5번 공유하면 유료 테마를 무료로 만날 수 있어요.\n\n오늘의 운세부터 내일의 계획까지, 하루에 잠깐 나를 돌아보는 시간을 가져 보세요.\n\n분석 화면에 광고가 나와요. 유료 운세는 앱 안 화폐 PP로 열어요.\n중요한 결정은 스스로 충분히 생각해서 내려요.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaAsRD57f1f6bgVYZbYNVX8si_F4O2bWyZG7cy5c_y_hKUfCtSOlXgsnvzQGS24v_boYBT0LeMg6OJwsdJyfHMGXAZySYA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYzSfckRx1-w9Kv5EXrYGbzP2ipPLcreKxSGsFhMOQrIcTkcJInG3zM5ptgdqcOKmdJNJOWjYtIqt244Si3Sv7KQA5gnn8l",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbJ1Q58IuJPsRG82y2cJleAHNIoxtgIF0W0m1FYfr-BXDT7iwa_99a8hVXgO6Ew1792z5g0xSQVsytVCE8I8zOLQgrwsA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha4RKCVznyksNmSERqJfq6TmpiZV5zwPo6D67r_yeXzWLOfG4mVxjRErh6sJ0N5T8mkGPJPBbJYp305iyVuQL8uPJ2S-tg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbw8zKeZD2H28TkdPpcCTtfpNWFfvJxqlpjoGM50UFoKGiuxNk33VLq4mNceuRLKT7mPUFq956_GN_z-2QhqWPAEkvKbrU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaQGEc_IavSm-hfRMJ0FJm9-2THdXHloYCux_o6-wymw154UnP0yJzDcP2kfYCXCD5rVbf1Ib1kbeZu9X3ULR6L-zGEMA0"
+      ],
+      "details_version": 2
+    },
     {
       "id": "me.ponglife.lumi",
       "title": "루미 - 하루 한 줄 마음기록",
@@ -251,7 +268,7 @@
     },
     {
       "id": "com.audrey.sajuphysiognomy",
-      "title": "천기명감(사주·관상)",
+      "title": "2027 사주·관상·손금·궁합 (천기명감)",
       "released": "2026-12-04T00:13:06Z",
       "icon": "https://play-lh.googleusercontent.com/ST6Y9WRZxh2n9HhWrwVEHWYLqjGdIhASEM6eavXLpFo2OvdNLF36FFFNYeAq_cTtZABJ41o2W7lphDzr0U3anw",
       "developer": "넷월드시스템(주)",
@@ -302,7 +319,7 @@
     },
     {
       "id": "com.company.ggukggukmungmung.lite",
-      "title": "꾹꾹멍멍 - 강아지 고양이 건강 기록·반려동물 수첩",
+      "title": "꾹꾹멍멍 - 강아지 고양이 건강수첩, 반려동물 기록",
       "released": "2026-12-03T16:00:23Z",
       "icon": "https://play-lh.googleusercontent.com/F2OWM4gZWfUHpNDSMwRXtzLrJQDYGWshKKweUV3EpbBuePd5NMm_UGByOUXrVf5fJFNu2w1vSBqyfgeIzcXtfQ",
       "developer": "Soon_Dubu",
@@ -372,9 +389,16 @@
       "released": "2026-12-03T02:42:50Z",
       "icon": "https://play-lh.googleusercontent.com/K-Ev7pHmNDlMSVv-pvhmoHdHlqQO0dNidu1QBGM_g0wz7ISVQ1QhqhIRUY-Lb4AuLmsFbJIqj_0dnsCiark9Ew",
       "developer": "황민영",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
+      "description": "평범한 하루를 살아낸 것도 성취예요.\n\n하루살이는 반복되는 일상을 보내는 사람을 위한 루틴 기록 앱입니다. 기상, 물 마시기, 출퇴근, 식사처럼 매일 하는 일을 체크하면 하루가 쌓이고, 쌓인 하루로 나를 닮은 미니미의 방을 꾸밀 수 있어요.\n\n■ 내 루틴을 직접 만들어요\n요일마다 다른 루틴을 설정하고, 오늘 할 일만 모아서 봅니다.\n\n■ 하루를 채우면 보상이 쌓여요\n루틴을 70% 이상 달성하면 경험치와 코인을 받아요. 레벨이 오르면 새 아이템이 열립니다.\n\n■ 코인으로 나만의 공간을 꾸며요\n가구, 의상, 액세서리를 모아 미니미와 방을 꾸며보세요.\n\n■ 나의 하루를 기록하고 돌아봐요\n지난 기록을 한눈에 확인할 수 있어요.\n\n하루살이는 생산성 앱이 아니에요. 루틴을 놓친 날에도 벌점이나 연속 기록 끊김이 없고, 언제든 다정하게 다시 시작할 수 있습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/2nUdP75dFM9HP1zGXcEca9MQqUJ2W1wGipBNJY4S9xyImjUzPem9zl3BiegMEK9_yyTjXurMG7IO-R4GIqAqux0",
+        "https://play-lh.googleusercontent.com/opqFaA_hLYa9KEknlq4ob06cJPrh4RnnDr0yE5GY2FA2D3rObv0BtAFX-PqcrkONJkzNoO0HU5CnJqU8g6kh8Q",
+        "https://play-lh.googleusercontent.com/U5fNQl95sqQWYyVyXn4jwstC2zBcO1OQyxqicUEWINzoUcwCVewX3bY6GOCp3OW9R731IRpqLk76g0FgZVfnkMo",
+        "https://play-lh.googleusercontent.com/_U4cwGdBK4uADh6tlgT973oz514XHn4Nxg93GcWPT8-xAj_C1IJMZiLvTwIRtJAgeMcE1OM2AxEcGNByEzT3BXU",
+        "https://play-lh.googleusercontent.com/1cv6xV7a-NdSaD_x6iw72iMdtJl6KM2HPX-ne4fBAPHYZ4zMXKrYgNrSZ8qJSZ2sHsB3aY-SJXY_gE2Jzz9HFg",
+        "https://play-lh.googleusercontent.com/ABFj_yGRuX4Xtp8XNMxZsst26xvoWYSubc_N4obW8InfSiDAr7x7OQ1LljuC4dxNf_ID7KFQGm1i0rahtDuTgbw"
+      ],
+      "details_version": 2
     },
     {
       "id": "com.yellowappteam.progamercareer",
@@ -382,9 +406,16 @@
       "released": "2026-12-02T21:06:13Z",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY452nbBxUzyAqz-Wo9ERiMp0_1C1pZrl4YfTxnQ3-__NPmb2XX67N_55Du5rQDvDBAfJR-4JDRHK-wGlDXnKjeDKGPi8AU",
       "developer": "옐로우팀",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
+      "description": "열다섯 살, 모두 잠든 새벽에 랭크를 돌리던 아이가 세계 대회 무대에 서기까지. 프로게이머 한 사람의 인생을 한 주씩 살아 보는 e스포츠 게임이에요. 종목은 이 게임을 위해 만든 가상의 5대5 팀 대전 「크라운 필드」입니다.\n\n■ 하루를 셋으로 나누는 시간표\n낮 · 저녁 · 새벽 칸에 랭크 게임, 캐릭터 연습, 영상 분석, 반응 훈련, 1대1 연습, 운동, 쉬기, 개인 방송을 넣어요. 무리하면 피로와 손목 통증이 쌓이니 쉬는 칸도 필요해요. [다음 주]를 누르면 오른 능력치가 눈앞에 떠오릅니다.\n\n■ 밴픽부터 이미 경기\n상대가 금지한 캐릭터, 내 숙련, 조합 상성을 보고 한 명을 골라요. 패치가 나올 때마다 강한 캐릭터가 바뀌니 손에 익은 것만 고집할 수 없어요. 캐릭터는 모두 30명, 다섯 역할마다 6명씩 있어요.\n\n■ 승부처 · 확률 막대\n경기를 가르는 순간에는 판세를 읽고 직접 골라요. 고르면 이김 · 비김 · 짐 확률이 막대로 펼쳐지고 바늘이 멈춘 자리가 결과예요. 몰래 하는 보정 없이 능력치와 운으로만 계산해요.\n\n■ 지도 위에서 보는 경기\n풀밭 지도 위에서 기사 · 사냥꾼 · 마법사 · 궁수 · 수호자 다섯이 움직이고, 캐스터와 해설이 글로 중계해요. 1배 · 2배로 보거나 건너뛸 수 있어요.\n\n■ 선수 생활에 생기는 일들\n입단 테스트, 2군과 데뷔, 이적 제의, 해외 리그, 국가대표, 병역, 주장, 올스타, 번아웃과 손목 부상. 60가지가 넘는 이벤트에서 고른 답이 다음 이야기를 바꿔요.\n\n■ 번 돈은 내 자리에\n연봉 · 승리 수당 · 대회 상금을 모아 책상 위 장비를 Lv 20까지 업그레이드해요. 헤드셋 · 키보드 · 마우스 · 모니터 · 의자까지 색을 맞춘 장비 세트 30가지 가운데 골라요. 번 돈과 쓴 돈은 「수입 · 지출」에서 한눈에 봐요.\n\n■ 은퇴한 뒤에도 남는 것\n트로피 진열장, 해마다의 전적, 명예의 전당, 그림으로 나눌 수 있는 커리어 카드. 은퇴한 선수가 문을 연 아카데미에서 다음 선수를 시작할 수도 있어요.\n\n■ 알아 두세요\n· 남녀 캐릭터 60가지 · 커리어 칸 5개 · 주마다 저절로 저장\n· 로그인과 결제가 없고, 인터넷이 없어도 은퇴까지 즐길 수 있어요. 기록은 폰 안에만 남아요.\n· 소리 · 진동은 설정에서 따로 켜고 끌 수 있어요.\n· 종목 · 리그 · 팀 · 선수 · 캐릭터는 모두 지어낸 것이며 실제 게임이나 단체와 관계없어요.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY6DY90Mi9Y36YtTtGJ2TIlcH4yR18SdiUsHV-2fHRneNY1UxLeQeyEPQDWyVAAgPmatasoVIScUX_qBUY52XY1fa-g4A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYeiq5oQKTouoUg5ZyYKaQcyStT6pklILIqhl3WTFEgdKc-lgud2rMuUcY5RyX6Uc6lUfz3hnx_hB0coqgQqVx7wfcN5jg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaiAwjYnWdzaWuMzhiDgxCFYdojRJIhrpCOaO1vOOmxigPa6UA_O_iM7ZLA6Ig9dxjvEHEiQPzXxorDG2L8t6A2k64XTuY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZBLWQ4DQ8P8-OF6I1QhRentmiqYBqx9ANY9JW-ds0Ll2N-6sSOkvNhaDRi4RirmhJL_7b_qMA1YmPLHLVby6dCipi7WgA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphawuVSw3znajNWrP361qorZs6tyMcCh7A3BVaoTR48ahYStNUBtrTzReBKz05nS1nUxmQOMsvcJw_VB1bR1CYJ4mHJgeQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYGljOZZS09eJDOc5ekHRAcMuPKqzS5BTLxAJGjVe2MgSfz3SruEzuhKqg7BJOz_Wz6n15YBEmprxlpPd4JWCKYc6ueaKE"
+      ],
+      "details_version": 2
     },
     {
       "id": "kr.co.historianews",
@@ -392,9 +423,16 @@
       "released": "2026-12-02T14:09:48Z",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZNCHctwLool609_y92TFPtSPLsDvTOLbZ0dZ_367ZKqm8vmB8CGbnnyRLpQIZCCP2qsglOidyVSiI9eaSf8qSrPzjokZU",
       "developer": "BigJoy",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
+      "description": "히스토리아 뉴스는 역사만 다루는 전문 뉴스입니다.\n한국사와 세계사, 고고학 발굴, 문화유산, 역사 속 인물, 국내외 학술 소식까지 — 오늘 새로 밝혀진 역사를 출처와 함께 전합니다.\n\n■ 역사만 전하는 분야별 뉴스\n· 한국사 · 세계사 · 고고학·발굴 · 문화유산 · 인물\n· 국내외 학술 · 전시·행사 · 책 · 오피니언 · 사설\n· 분야마다 시대 단추(선사·고대·중세·근세·근대·현대 등)로 원하는 시대만 골라 읽기\n· 기획 연재를 회차 순서대로 이어 읽기\n· 많이 본 기사(오늘·이번 주·이번 달), 최신 기사, 날짜별 「오늘의 역사」\n\n■ 믿을 수 있는 기사\n· 실명 확인을 거친 기자가 이름을 걸고 씁니다\n· 편집장이 사실관계와 출처를 확인한 기사에는 「편집장 확인」 표시\n· 모든 기사에 출처·참고자료와 각주 — 사료, 논문, 원문을 밝힙니다\n· 「이 기사 인용하기」: 국문·APA·MLA·BibTeX·RIS 형식을 바로 복사\n· 수정 이력과 정정 보도를 숨기지 않고 공개합니다\n· 기사 속 낱말로 역사 통합검색 「히스토리아」에서 사료를 바로 찾아보기\n\n■ 매일 아침 가로세로 역사 퀴즈\n· 매일 오전 9시, 역사 낱말 10문제가 새로 나옵니다\n· 맞힌 낱말에서 관련 기사와 사료로 바로 이동\n· 지난 퀴즈 달력으로 놓친 날도 이어 풀기, 연속 완성 기록\n\n■ 새 역사 논문 · 영상 뉴스\n· 한국교육학술정보원(RISS)에 새로 올라온 역사학·고고학·문화·인류학·문화재 분야 논문과 학위논문, 단행본을 모아 보기\n· 국내외 방송·통신사·공공기관이 전하는 역사 영상을 분야별로 — 해외 영상은 한글 자막과 함께\n\n■ 독자와 함께\n· 구글 계정으로 간편 가입·로그인\n· 댓글과 답글, 공감, 기사 추천\n· 기사 저장, 좋아하는 기자 구독과 새 기사 알림\n· 제보하기, 정정·반론 요청\n\n■ 읽기 편한 화면\n· 기기 설정을 따르는 밤 모드\n· 글자 크기 키우기, 공유, 인쇄\n· 휴대폰과 태블릿 모두에 맞춘 화면\n\n■ 광고 없이, 권한 없이\n· 광고가 없습니다\n· 앱은 휴대폰의 어떤 권한(위치·연락처·사진 등)도 요청하지 않습니다\n· 웹(historianews.co.kr)과 같은 계정을 쓰며, 탈퇴는 「내 정보」에서 언제든 할 수 있습니다\n\n문의: thegamsakr@gmail.com\n웹사이트: https://historianews.co.kr\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbotfRmIFu64r6hlQE0xua3KBIeCIT47k-bprt2p5Z4ElYGViZzmFgUGnKdk7lKGbBj339Bn0CIZHjxZf2rqUeI4XhKnUs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbjgokniwbMlosUiQVCpCh5PtG1dT07zD2SAm9prWG1DtbEdgpKAD3bizuB-5wNwmJay4Ldo15E6xcsM1vwH-2tTXX2ZKoA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYslOxzPgLMiSjwQOZPmVGeqj7xsMJh0FBuOMOIorWV4CoqKDMaKT9jQ_THitv6VEZ0bgDb8fcknuLKmVBaAupC40mdNQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYzVfKGUZAEO8bnKTcEtQMGciXxpC3qxZuMbHpgiKcud9Q1KlJIccZg914I2YPGbeq1b7LwpXT5d2Y1ot0n0DoPAx_NJzQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaEYqunCaTVXHJVZE0uYQxOIg9qyZF5l9eGR1hs083-QRpiwq3jG_kJu-9XYzEehl7UN3ToTUhO0ypPIpC73qikSNa17rU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYQioLxpnjSwIiZavjUV2uyw2WKbufhxn9f0spfkCzM401akcos0zdhuYVyXgVh4m3tg1kO0nrc3wWwWkYx5yrq3eW9L6o"
+      ],
+      "details_version": 2
     },
     {
       "id": "com.cafe24.ec.pluspatinagold",
@@ -402,79 +440,15 @@
       "released": "2026-12-02T08:41:09Z",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYH-scS-6TbmE9wlDZEiVEEhJf0UO7akf-kSlWD4-rBDA7rPgCVCf1DDdIDZD1WqImOvlS4csaGwp9gu56SJT4EY3fOuME",
       "developer": "cafe24 PRO 4",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.campdalstudio.burnisle",
-      "title": "번아일 - 16:8 간헐적 단식 & 공복 타이머",
-      "released": "2026-12-01T23:05:13Z",
-      "icon": "https://play-lh.googleusercontent.com/pVsY6fItlF8Fx1_YIPOducKSeHkPY0ZAygU3bOL5t4zuCdO-y-IjLHLXybLxWyyYhDO7r_KT6sonIKTAhIrYcg",
-      "developer": "Campdal.studio",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.norangsoft.fightercareer",
-      "title": "격투기 선수 키우기 - MMA 파이터 커리어",
-      "released": "2026-12-01T22:40:05Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYoW6yuIi67ClU47MHCL66FC8YMnA5lmgFaEqQJpzoDkdHiwGi2rM3dNOFkLW18tA7ZVydHPPA5TDQWekmV15XgHn5Eqgw",
-      "developer": "노랑소프트",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.kratos.pentakey",
-      "title": "펜타키 - 5방향 스와이프 한글 키보드",
-      "released": "2026-12-01T11:42:30Z",
-      "icon": "https://play-lh.googleusercontent.com/_hf3-Ucd-ojZ9jjeDLNKtQNCi1oHVJj-lim3qFc7i4QvELAJ4gvkHPrktomhXKQjcbEZ9KA7KgI03dzAlfrN",
-      "developer": "Kratos Corp",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "net.gamebitapp.omok",
-      "title": "켜자마자 오목 퍼즐 - 잠금화면 오목 묘수풀이",
-      "released": "2026-12-01T10:59:34Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaOqnA0N8f2YYSL6eTdgdKMEdyRDkASuFYxM7n5HgWQOjXAQOSXOeG5C0_vVIEohTs_Q89v0gawjkJ_VNlJTJNxdJyoeg",
-      "developer": "Yessi · WellBit",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.paydaylab.yodadi",
-      "title": "요다디: 요트 다이스 디펜스",
-      "released": "2026-12-01T06:52:54Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaSW3ik6MHXhROxgx1KVjXvWgDzZSEVzAGOnnsfP5gRp-Qv1I1Q16wVADBOMOIgW6NKD9BiOtDnaUmbNuIVHZ5tArjaIniL",
-      "developer": "PAYDAY Lab",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.soldocapp",
-      "title": "솔닥 - 비대면진료 소비자만족지수 1위",
-      "released": "2026-12-01T05:16:46Z",
-      "icon": "https://play-lh.googleusercontent.com/JWYYE4lJuTPF7_8qgE9XV3GRMfKLhGBhrbQvBYtIEZLspp87q8bkVBJuSIezRraa7rSWIRz61vcUSybjVTefKg",
-      "developer": "솔닥주식회사",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.daramboapp.shotssaverfree",
-      "title": "숏츠저장소",
-      "released": "2026-12-01T00:24:15Z",
-      "icon": "https://play-lh.googleusercontent.com/bg-O-uQWJ3pATSrvu-u84GrM_15gOI18ymVeqES23n1wNmOuXGFwuey4tpTKMIMP6iBEfyxc4V3AAvsS6HGaG0M",
-      "developer": "np20",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
+      "description": "Use the mobile app to enjoy features optimized for mobile devices and access exclusive special offers.\n\nMain features:\n\nEnjoy exclusive coupons and discounts\n\nUse automatic login\n\nCheck and track your orders\n\nManage your shopping cart and shipping info\n\nReceive store notifications\n\nAccess social media channels\n\nContact Customer Service",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbWPrP3dKeOfc_B4EAT6IG57x2lhUTlQGn5Zsbx1LyQpqh1JxDizZI3MoaOo_E42iVvs3Qrj1e_RoiXyhFhCnTd7KE8h1HK",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha6w06XXR79yfRKl3PAOYezm190H0Bk8jMGp4Peq4JS3huGSqeOqmEaYImQBIkSGg2kLIA3pDfB7SXJHesLdyLX388Vqg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZqlAyKt-Cdt8DooN44uZEMhpMk8SJzaUArA5if7-D9_DZvB3H2N6oRjNFt6Mk6xiVxE4b322iorve7niXbm6SBKaLyTes",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYAX3KC5xBD0YfQErS6aNduKnOBkK1b_YqBU5VXGg10ONRQwt_-W0Bmn6z8JsKNwN-LaF9s4I-7FQxmq8qD4C8FEBwaaQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphai4IlCbr_bY8mAMBwCqrlNtsvK4UvXBsvAwOeChdgPmQjZLDzefRTx-4CTwek4kf29XdFf4MDDDiS7deiREVIFgYlGCYY"
+      ],
+      "details_version": 2
     }
   ]
 }
