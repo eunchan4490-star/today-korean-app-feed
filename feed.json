@@ -1,48 +1,38 @@
 {
-  "updated_at": "2026-12-10T12:28:33.195409+00:00",
+  "updated_at": "2026-12-11T13:08:49.439917+00:00",
   "source": "Play API",
   "apps": [
     {
-      "id": "com.kkun.quick_scan_log",
-      "title": "빠른 QR 바코드",
-      "released": "2026-12-09T19:02:00Z",
-      "icon": "https://play-lh.googleusercontent.com/buHRCnx_NjSGZuIAlXkRvyAuJMw6bDw4BkMJnzlplR4hKeq2WPz_OkveL2rOUFuDj_XefSbTrsHCH9ijXJB9LQ",
-      "developer": "AF ENC",
-      "description": "빠른 QR 바코드\n\nA focused utility app for organizing small everyday tasks and records with less manual work.\n\nKey features:\n- Quick add\n- Local history\n- Priority view\n- Checklist and templates when available\n\nYour records are designed to stay on your device unless a feature clearly says otherwise.",
+      "id": "com.pinklnk.qk",
+      "title": "꾸란 한국어",
+      "released": "2026-12-10T13:35:10Z",
+      "icon": "https://play-lh.googleusercontent.com/mzDaJ9lWhUi9gONkgJ8ogBj95cUUmDZeKAF_lrHmQD5QbqODdBt9w-ZW7yc6kJinzxPWHrFnnWTrScVXV5XCI-E",
+      "developer": "PINKLINK",
+      "description": "이제 한국어 꾸란을 더 매끄럽고 편안하게 읽어보세요.\n\n파하드 국왕 꾸란 출판청의 공인 번역 데이터를 바탕으로 여러 웹사이트 등에 있는 한국어 띄어쓰기와 오타를 바로잡았으며, 다크 모드와 한국어 전용 모드로 언제 어디서든 나만의 읽기 환경을 설정할 수 있습니다. \n\n* 구절별 해설은 지속적으로 추가될 예정입니다.\n----",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/ieN4axTfQNJc9TojymR2P9kdmZqQWn4-kFZM0fbydhWfmVXJ_dBMhCyamQifFtBl3kVkCMu88q-7bqganFA-cg",
-        "https://play-lh.googleusercontent.com/a3Fslf_rHAYfSCZY7dsmFm0lF7-0eP09sxnUnPe248Ik4HlMWIuQGEgE3fpzIe-TEPlJWL9FL2zd7eMo9SAGkw",
-        "https://play-lh.googleusercontent.com/gSnt1mQRn_Um9gN6vCa4bC9DCMVmX7F9hjVlsOlnjqaNQ4doZ_EEjEozgiJ0dmIeY0WbP3DPEk8BQaEGmfGl"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb5gZYPYc5Y3gZLcirUtPc0wvchH4Jm6y6I_i0o3QkhStABFOhelCJv4QCtRekDdIfpKbRTTka63DZspOGUE1GAkYgGEwGB",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY8tUdLpn3vymGrbDHiwyNf4YVvW5bbNMe2CacSRCprRwGHd1id2ZpCLTTCYfhGnUp3GgiDJyr2mb9tLCHhVYf7YZo4-_8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb_IM22BzkzQ16yMjlHKd_-batEbIp72pm6iHca3k0yFg4qMX6iOF3GufwKvmPRSyafazqyAEsQL9WabUiiNopYGCtLCA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaqLZrbTa9gPOvMH4VAhyGae9EFBB_7yYRG7YGhDUoZ0Y6VlVe9LYK1TNp_sIiJDj_1sjLeSSRyybb3KwKpk7OTTcZMLdI",
+        "https://play-lh.googleusercontent.com/Hdl5jHQUorpyNPM5c8cWJ9-QUs_5OKCeNlwx8X8tgewStYEZvs4XkPZoAnDzeAfrpoN7umutHOei6CwhH3aRgvM",
+        "https://play-lh.googleusercontent.com/ePjUtjHJSBlO3GCAzwYx1rpuehbntFayOAv-5eM_gF_q-MXzRSCvixAtwk7U9q9p0wDYNEUYBcHiQ5sOA2BS"
       ],
       "details_version": 2
     },
     {
-      "id": "com.kkun.parking_photo_log",
-      "title": "주차 위치 메모",
-      "released": "2026-12-09T19:00:48Z",
-      "icon": "https://play-lh.googleusercontent.com/vzuGtEyuzPtzsUZmKRc9unsTP8VXv43uafZhAj5VK43bnzZQCqKAANO6wFCbZiZFnmg-vdQzVw5Wq-aZma9iSg",
-      "developer": "AF ENC",
-      "description": "주차 위치 메모\n\nA focused utility app for organizing small everyday tasks and records with less manual work.\n\nKey features:\n- Quick add\n- Local history\n- Priority view\n- Checklist and templates when available\n\nYour records are designed to stay on your device unless a feature clearly says otherwise.",
+      "id": "kr.ironlab.zzigin",
+      "title": "찍인 - 사진 편집, 워터마크, 모자이크",
+      "released": "2026-12-10T09:26:35Z",
+      "icon": "https://play-lh.googleusercontent.com/bnMBemWBwbOifJ9wEVRwTC2hZys3se2rhbdrbJMaFbTZ5t5tfWK64-qjC5g9UZl0YZq4fvdLliaMd9aJuByLnQ",
+      "developer": "아이언랩스",
+      "description": "잘 나온 사진은 혼자 보기 아깝잖아요.\n찍인은 여러 장의 사진에 내 서명이나 로고를 워터마크로 넣고, 가리고 싶은 곳은 모자이크로 가리고, 사진 합치기까지 한 번에 하는 사진 편집 앱이에요.\n\n■ 사진 워터마크\n- 손글씨 사인, 도장, 로고 이미지를 워터마크로 등록해 두고 계속 써요.\n- 사진마다 원하는 자리와 크기로 넣고, 투명도도 조절해요.\n- 여러 장에 같은 워터마크를 한 번에 적용해요.\n\n■ 사진 모자이크\n- 가리고 싶은 부분은 손가락으로 칠하거나 사각형으로 골라 모자이크로 가려요.\n- 택배 송장, 화면 속 개인정보처럼 보여 주기 곤란한 곳을 깔끔하게 가려요.\n\n■ 사진 합치기, 레이아웃\n- 편집한 사진을 콜라주처럼 한 장에 묶어 보여 줘요.\n- 칸 배치와 배경색을 고르고, 페이지 전체에 워터마크를 넣을 수 있어요.\n\n■ 여러 장을 한 번에 편집\n- 여러 장을 골라 한 화면에서 차례로 편집해요.\n- 틀을 고정하고 사진을 움직여 구도를 잡고, 필터와 밝기, 색 조절을 지원해요.\n- 구도를 한 번 정하면 모든 사진에 같이 적용할 수 있어요.\n\n■ 저장과 공유\n- 편집한 사진을 갤러리에 저장하거나 다른 앱으로 바로 공유해요.\n- 같은 편집 내용은 다시 저장하지 않아 갤러리에 중복 사진이 쌓이지 않아요.\n- 하던 편집은 나중에 이어서 할 수 있어요.\n\n■ 찍인 Basic (선택 구독)\n- 광고 없이 쓰고, 한 번에 더 많은 사진을 편집해요.\n- 앱을 나가도 저장이 백그라운드에서 이어져요.\n- 워터마크를 클라우드에 보관해서 다른 기기에서도 그대로 써요.\n\n■ 안심하고 쓰세요\n- 사진은 휴대폰 안에서만 편집되고 서버로 올라가지 않아요.\n- Basic 구독자가 로그인해서 보관한 워터마크 이미지만 서버에 저장돼요.\n- 로그인 없이도 편집 기능을 쓸 수 있어요. 로그인은 선택이에요.\n\n문의: support@ironlabhq.net\n개인정보처리방침: https://ironlabhq.net/zzigin/privacy/\n----",
       "screenshots": [
-        "https://play-lh.googleusercontent.com/zTEla_-Dn_h8rLUJu9X_3fVapHXYnCtKkIODeKZEYGWzOz8dTb--4-uooEnenI1bqcXz9FQt0CC7I0jARLqVaJI",
-        "https://play-lh.googleusercontent.com/YfSVhOfwCMCcHnJnzMciikUR1u4Orliia1TMef2xq7-xnzGcJE4ZS7hA-5mFRr4Y-k4dYsEEbvKErjIqTIYXzw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.picfit.app",
-      "title": "픽핏: 오늘의 운세 · 사주 · 타로 · 궁합",
-      "released": "2026-12-08T09:20:48Z",
-      "icon": "https://play-lh.googleusercontent.com/0WGV0q8mMsO07B6D7wyppnPpPLZBWl737vdZC5PHFAOHpzhOJOGWrdmCDR8dAJag13FlbuLaocXaE0peK4jq",
-      "developer": ".IGP.",
-      "description": "오늘의 나를 챙겨요 픽핏으로.\n하루의 운세부터 마음속 고민, 소중한 사람과의 관계까지 살펴보세요.\n읽고, 듣고, 직접 질문하며 나만의 운세를 만나 보세요.\n\n■ 1. 마스터 목소리로 듣는 운세\n다른 일 하면서 들으세요. 단추 하나로 자세한 운세를 읽어 줘요.\n1.0배·1.2배·1.4배 중 원하는 빠르기를 선택하고, 듣고 싶은 문장을 눌러 보세요.\n사주와 띠는 차분한 남자 목소리로, 그 밖의 운세는 그날의 마스터에 맞춘 목소리로 들려줘요. 설정에서 여자·남자 목소리를 선택할 수 있고, 화면을 꺼도 끝까지 읽어 줘요.\n\n■ 2. 사주·별자리·띠를 함께 보는 종합 운세\n하나의 운세만으로 아쉬웠다면 여러 운세를 함께 살펴보세요.\n오늘의 타로·사주·별자리·띠 운세를 한 화면에서 확인할 수 있어요.\n종합 운세 달력과 사주·띠를 조합한 2027년 월별 운세로 하루와 한 해의 흐름을 살펴보세요.\n\n■ 3. 켈틱 크로스로 더 정확한 타로 상담\n열 장의 카드로 고민을 여러 방향에서 살펴보는 켈틱 크로스 타로를 만나 보세요.\n78장의 카드 중 마음이 이끄는 카드를 직접 선택해요.\n원 카드·쓰리 카드·호스슈·켈틱 크로스까지 네 가지 배열로 고민의 깊이에 맞춰 상담할 수 있어요.\n\n■ 4. 내 고민을 직접 적어 묻는 운세\n정해진 질문만 고르지 않아도 돼요. 지금 마음속에 있는 고민을 직접 적어 보세요.\n카드 배열과 주제를 선택하고, 고민을 적은 뒤 카드를 직접 골라요.\n나만의 질문을 중심으로 상황과 마음을 살펴볼 수 있어요.\n\n■ 5. 함께하는 사람들을 위한 그룹 사주\n우리 가족은 어떤 기운을 가지고 있을까요? 친구나 직장 동료와는 어떤 조화를 이룰까요?\n가족·친구·직장·모임·게임 팀까지 3~6명의 기운과 궁합을 12장으로 살펴봐요.\n우리 팀 사주는 무료 맛보기로 먼저 만나 볼 수 있어요.\n\n■ 6. 사주와 타로로 만나는 연애 코칭\n좋아하는 사람에게 어떻게 마음을 전할지 고민이라면 3주 연애 작전을 만나 보세요.\n어울리는 차림과 색, 장소부터 대화를 시작할 때 참고할 문장까지 알려줘요.\n연애 타로 세 장과 사주 궁합으로 상대와의 관계를 함께 살펴보세요.\n\n■ 7. 결제 전에 충분히 즐기는 무료 운세 87가지\n다양한 주제의 무료 운세 87가지를 만나 보세요.\n첫 운세와 내 질문 타로 처음 한 번은 무료로 이용할 수 있어요.\n그룹 사주도 무료 맛보기로 확인하고 원하는 콘텐츠를 선택해 보세요.\n\n■ 8. 내 취향대로 꾸미는 나만의 운세 공간\n배경만 바뀌는 것이 아니라 아래 메뉴 아이콘과 타로 카드 뒷면까지 달라져요.\n15가지 유료 테마로 나만의 분위기를 만들어 보세요.\n앱을 5번 공유하면 유료 테마를 무료로 만날 수 있어요.\n\n오늘의 운세부터 내일의 계획까지, 하루에 잠깐 나를 돌아보는 시간을 가져 보세요.\n\n분석 화면에 광고가 나와요. 유료 운세는 앱 안 화폐 PP로 열어요.\n중요한 결정은 스스로 충분히 생각해서 내려요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaAsRD57f1f6bgVYZbYNVX8si_F4O2bWyZG7cy5c_y_hKUfCtSOlXgsnvzQGS24v_boYBT0LeMg6OJwsdJyfHMGXAZySYA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYzSfckRx1-w9Kv5EXrYGbzP2ipPLcreKxSGsFhMOQrIcTkcJInG3zM5ptgdqcOKmdJNJOWjYtIqt244Si3Sv7KQA5gnn8l",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbJ1Q58IuJPsRG82y2cJleAHNIoxtgIF0W0m1FYfr-BXDT7iwa_99a8hVXgO6Ew1792z5g0xSQVsytVCE8I8zOLQgrwsA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha4RKCVznyksNmSERqJfq6TmpiZV5zwPo6D67r_yeXzWLOfG4mVxjRErh6sJ0N5T8mkGPJPBbJYp305iyVuQL8uPJ2S-tg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbw8zKeZD2H28TkdPpcCTtfpNWFfvJxqlpjoGM50UFoKGiuxNk33VLq4mNceuRLKT7mPUFq956_GN_z-2QhqWPAEkvKbrU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaQGEc_IavSm-hfRMJ0FJm9-2THdXHloYCux_o6-wymw154UnP0yJzDcP2kfYCXCD5rVbf1Ib1kbeZu9X3ULR6L-zGEMA0"
+        "https://play-lh.googleusercontent.com/ifPWYtmLXFbcoaAtvjBvcTg4aJp__S6MrB4aWy8z4hjmQ3sNvuk4UZvgaq7R31RSO4t8TxMQDp9KIXsTeRs-HA",
+        "https://play-lh.googleusercontent.com/5J7Ozl7ayKG3IpfcDfEEQs7pTN0NV4V3OKv0ZgY-eQCGXCMQXdzbIjGXZt0kKVPgc1mpIkDSHKnZnu4ZWcM3fw",
+        "https://play-lh.googleusercontent.com/Tgnpi84pS3AdPCUpLWGz46frIQxVFuI8nI5hWgzzMw26MOfPA8WrHOipDrM4Ls4uoAPkaS_KGYAq58ggyR-cGQ",
+        "https://play-lh.googleusercontent.com/_bZkYfsxVwVutln9MdByNNYlplDuT7PCVWVTm72gaHrgQr2LHtyW-iE3NKQY1Kd2YX3d3KvwfNsKMJNvEnkKMko",
+        "https://play-lh.googleusercontent.com/jlWllIOgJ17F3cJ-TYhpBRKXhD8c6SlVesLbZKKmZv6ekjSccn0dAf4i8gTdChHFI0j7JGVaQPUKztVShVVpRA",
+        "https://play-lh.googleusercontent.com/RnZICzIUEfCx7r34i13b0zSa5iXFW35MU3aTTp5tc1YQxccucwtcgnDwTa46JUVN_S13AcfuEDdSM73muJVA"
       ],
       "details_version": 2
     },
@@ -90,23 +80,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbIKozixCxbr1XIunbBrqpJaSQHVR-6Szf6TY3u63Ry0cI4X3W0dnXam49OE-i50OW4eRvKRd3uUmLNrGe15yAfwlwpBg",
         "https://play-lh.googleusercontent.com/pcsb/AEecphbwHdZyQC2vDdOEQwfe1vKYSK6ROkObXvaYNhj7G37pe5Ii0U6rhQMoBiqC-P5ZPJiwGoAMLUfu9GSD707nQSlBhyf3ROE",
         "https://play-lh.googleusercontent.com/pcsb/AEecphaKWNay1ofP1XS9ubQ6RYoazvxRBJfAG0hFRlcVq0H2ndBE2xhFAmsRsV2pbP_TSPU0om0oxEZ8oVJ_MJHc7TdywawPi6ua"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.jellysnow.sandpaint",
-      "title": "쏙쏙 모래 바구니: 색깔 모래 받기 퍼즐",
-      "released": "2026-12-05T12:35:41Z",
-      "icon": "https://play-lh.googleusercontent.com/VVso1zJtLJiiaI7q_yH8m4pJzqtsUhQ_epxGD5EXL7qzaLSKsP8PW4Fhniy2_UKuEV_-0kLe1LPXCFdhboNK2A",
-      "developer": "PIZZA",
-      "description": "색 모래로 그린 그림 아래, 알록달록 바구니로 모래를 쏙쏙 받아 담는 퍼즐 게임이에요.\n화가 코끼리 코코의 모래 화실에서 바구니를 밀어 맨 윗줄에 붙여 보세요. 맨 아래 모래가 바구니와 같은 색이면 사르르 쏟아져 들어가요.\n\n■ 이렇게 해요\n바구니를 끌어서 빈칸으로 옮겨요. 맨 윗줄에 닿은 바구니에는 바로 위 그림의 맨 아래 모래가 같은 색일 때만 들어가요.\n맨 아래가 다른 색이면 막혀요. 그 색 바구니로 먼저 받아 내면 위 모래가 내려와요.\n바구니가 꽉 차면 뚜껑이 딱 닫히고 사라져서 자리가 비어요. 모래를 다 받으면 원래 그림이 짠 하고 칠해져요.\n\n■ 퍼즐 450판, 15관\n30판씩 15관. 관마다 처음 받기, 모양 바구니, 바위, 화살표, 얼음과 물음표 다섯 세계가 있어요.\n뒤 관으로 갈수록 판이 커지고(8줄까지) 바구니가 많아지고 길을 터야 하는 판이 늘어요.\n\n■ 여러 가지 바구니\nL자, T자 같은 모양 바구니, 움직이지 않는 바위, 한 방향으로만 가는 화살표 바구니, 바구니가 사라져야 녹는 얼음 바구니, 윗줄에 닿아야 색이 보이는 물음표 바구니.\n\n■ 별 3개 도전\n목표 이동 수 안에 다 받으면 별 3개! 되돌리기와 다시 하기가 있어서 마음껏 생각해 볼 수 있어요.\n막히면 힌트를 눌러 보세요. 손가락이 다음에 옮길 바구니를 알려 줘요.\n\n■ 코코의 갤러리\n완성한 그림은 갤러리 벽에 금테 액자로 걸려요. 같은 그림도 관마다 좌우가 뒤집히거나 판이 달라져서 새로 풀어요.\n\n■ 광고와 광고 제거\n아래 배너와 그림 사이 광고가 나와요. 힌트 충전과 별 3개 받기는 원할 때만 광고를 봐요.\n광고 제거 상품(한 번 구매)을 사면 배너와 그림 사이 광고가 사라지고, 힌트는 무제한, 별 3개는 광고 없이 바로 받아요.\n\n문의: overwatchkr@gmail.com\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/NQyXyWTefkdSQmOSCEh0kIh85BqXDwL5rT8cWET65kkSSxlFK3Wy1yu2QQqi-dhtBJ5o3ruJ225MLhpif0BMV4Y",
-        "https://play-lh.googleusercontent.com/kJJVq-ArieWDwQ_wO2jKv2G0I0mnPL7j1lRbPE1WTS-97OiEbyn-y93mBtg85yFH-1E0gET-VQE_vDaN3mcQiw",
-        "https://play-lh.googleusercontent.com/cRYVGdpS89gh4je94P4FLBEh3FVAxaFF-PWU6q5eVOb3W1GkalJfaJ072mP3KwbkYFy_cK7wQ9N1_1-A6dnHJQ",
-        "https://play-lh.googleusercontent.com/PkzrGPd_11wOLmXyapVMZgU77KqYvTcSWVQaFL2LbS4y4xUWpsUlun-TZ8R820D3ShSZ5Z8YI3fvGRd8wYOTjg",
-        "https://play-lh.googleusercontent.com/0J91geOwuayzkHn5hgkALfBbUwoGLyylv_a_GgidU_ZVR0fY1GTKIx1QZ2hBhNJUfk0F8tOHxA6HMluDuwit",
-        "https://play-lh.googleusercontent.com/F0pz-QSa8kNVsGh6qlk3nd9CJhSMBWanyLCME2MTTPCvUybOZlqZKuQsc5Zo5_0qcQJIv_MzKXOnrx0dh69q"
       ],
       "details_version": 2
     },
@@ -324,106 +297,6 @@
         "https://play-lh.googleusercontent.com/3lB7FomXAzhGlZ7fCcIZozLiTQL1NmTEkoRmUvdpVaV7-JTS2Flwl_9cn9pS8dc5uw7Tf9KiVlfFu6cqXZYt",
         "https://play-lh.googleusercontent.com/3lB7FomXAzhGlZ7fCcIZozLiTQL1NmTEkoRmUvdpVaV7-JTS2Flwl_9cn9pS8dc5uw7Tf9KiVlfFu6cqXZYt",
         "https://play-lh.googleusercontent.com/BKZbedvIGYxaqpxyK7BpANJQWr9Dx_GwwS6ue-i4NYG1a1p6AJUVi051CRXPELUj3UhEHRMUQCJ7gUiMfuJs"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.okplaying.sticklegion",
-      "title": "스틱 레기온: 라스트 디펜스",
-      "released": "2026-12-03T23:41:15Z",
-      "icon": "https://play-lh.googleusercontent.com/hVKiaRHlnscHWly-ksxEmTnhBObCaCdwRTKgRd9EtG4jokvr0RA-wFAIMWV6697EpXgPaBT3H_gSDjneZf2-",
-      "developer": "OKPLAYING",
-      "description": "⚔ 몰려오는 대군, 단 한 명의 영웅으로 막아라!\n화면을 가득 채운 몬스터 떼를 베고, 쏘고, 날려 버리는 시원한 액션 디펜스!\n레벨업할 때마다 고르는 스킬로 매 판 새로운 빌드를 만들고, 최종 보스를 쓰러뜨려 세상을 지켜 내세요.\n\n━━━━━━━━━━━━━━\n🔥 손맛 가득한 액션\n━━━━━━━━━━━━━━\n• 수백 마리 몬스터를 한 번에 쓸어버리는 통쾌한 타격감\n• 직업마다 다른 6연타 콤보 — 3타·6타 피니시 연출\n• 컷인과 함께 터지는 직업별 필살기\n• 넉백·기절·속성 효과로 전장을 지배하라\n\n━━━━━━━━━━━━━━\n🛡 10명의 영웅, 나만의 스킬 빌드\n━━━━━━━━━━━━━━\n• 스파르탄 · 용궁수 · 아크메이지 · 사무라이 · 그림자 닌자 · 타이탄 · 암살자 · 성광 기사 · 망령술사 · 기계 공학자\n• 영웅마다 4갈래 스킬 트리 — 한 판에 두 갈래를 골라 성장\n• 스킬 전문화 · 각성 · 한 판에 하나뿐인 비기\n• 영웅별 숙련도와 특전으로 플레이할수록 강해지는 내 영웅\n\n━━━━━━━━━━━━━━\n🗺 11개 챕터 · 110개 스테이지\n━━━━━━━━━━━━━━\n• 폐허 도시부터 저주받은 숲, 불타는 사막, 얼어붙은 설원, 심해의 해구, 공중 요새, 차원의 틈까지\n• 챕터마다 다른 몬스터와 거대한 보스\n• 보스의 약점 속성을 노려 공략하라\n• 쉬움 · 어려움 · 매우 어려움 3단계 난이도\n\n━━━━━━━━━━━━━━\n⚔ 다양한 콘텐츠\n━━━━━━━━━━━━━━\n• 아레나 — 레벨 30 풀빌드로 맞붙는 1:1 랭킹 대결\n• 레이드 — 모두 함께 흑룡을 토벌하고 누적 피해로 시즌 순위 경쟁\n• 좀비 탑 · 레기온 러너 — 매주 순위가 바뀌는 미니게임\n• 황금 스틱맨 — 스테이지에 나타나는 황금 스틱맨을 잡고 골드 획득!\n\n━━━━━━━━━━━━━━\n💎 끝없는 성장\n━━━━━━━━━━━━━━\n• C급부터 SSS급까지 다양한 무기 — 뽑기 · 강화 · 합성\n• 투구 · 갑옷 · 장갑 등 장비 수집과 강화\n• 화염 · 냉기 · 번개 · 맹독 속성 강화\n• 출석 체크 · 일일/주간 미션 · 시즌 패스 보상\n• 클라우드 저장으로 진행 상황을 안전하게\n\n지금 바로 영웅을 골라 마지막 방어선을 지켜 내세요!\n\n※ 이 게임은 무료로 플레이할 수 있으며, 일부 유료 아이템과 광고가 포함되어 있습니다.\n※ 유료 아이템 구매 시 별도의 요금이 부과되며, 구매한 아이템의 확률 정보는 게임 내 상점에서 확인할 수 있습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/BSo9rpEGueAxAlou3hhBY10T0lqMp8CvKMuWCerdPCPSMrHXOR9x-QgT2dmAdjEyo4AL0oqcA0Nfc3BfZt6T",
-        "https://play-lh.googleusercontent.com/qTo74btBJAC46gS2lWYlkysLWSQ_yACFz85JR4jXcZy7hWWU-qnzlv0k5RwJVqOj5TpRzEagsIlzzpaFOQDfbe4",
-        "https://play-lh.googleusercontent.com/4o0NADJ1ufo0B76lhUR5UUmR3WvPwEHXlCv2wOe3Pl-GDN3XQncspKRODNhxn3o_POcgl-YGUu14yMHT4C0aQ1w",
-        "https://play-lh.googleusercontent.com/dy2ulsK6FlimDEjpTZmlp8GDHLgVvdIRfZh6qhuGmGkuShUKkk2877ysdlmiHwdlbozL_Jv4f07KpXqrMQfpR1M",
-        "https://play-lh.googleusercontent.com/0IahPI0x5nyIffowN8eYnwEirX_ROlEYBD4jpVBF5L9Sj_FoUUQzw6o2kSUEoA5X2Nt6IirdADZ671U18kQK",
-        "https://play-lh.googleusercontent.com/GIrHrlP_LsKoKQHi7LBD9lyqg-XNDpqzcbR9DxXI2F0UEEBRsc2BdQ0gPh7vGwXPrLl5IaEe1xK5kMSO6_JFKw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.company.ggukggukmungmung.lite",
-      "title": "꾹꾹멍멍 - 강아지 고양이 건강수첩, 반려동물 기록",
-      "released": "2026-12-03T16:00:23Z",
-      "icon": "https://play-lh.googleusercontent.com/F2OWM4gZWfUHpNDSMwRXtzLrJQDYGWshKKweUV3EpbBuePd5NMm_UGByOUXrVf5fJFNu2w1vSBqyfgeIzcXtfQ",
-      "developer": "Soon_Dubu",
-      "description": "🐾 꾹꾹멍멍 — 회원가입 없이 1초 만에 기록하는 강아지·고양이 건강 수첩\n\n복잡한 로그인이나 번거로운 설정 없이 우리 아이의 하루를 가장 빠르고 안전하게 기록하세요.\n꾹꾹멍멍은 강아지(반려견)와 고양이(반려묘)의 일상 케어부터 예방접종, 투약 알림, 체중·증상 기록, 산책 거리 측정, 병원비 가계부까지 한곳에서 관리하는 오프라인 반려동물 건강 관리 앱입니다.\n\n✨ 이런 집사님·견주님께 추천해요\n• 강아지 산책 기록과 고양이 건강 관리를 한 앱에 깔끔하게 정리하고 싶은 분\n• 예방접종, 심장사상충 등 매달 챙겨야 할 투약 일정을 자꾸 깜빡하는 분\n• 동물병원 방문 시 최근 증상이나 체중 변화를 바로 보여주고 싶은 분\n• 회원가입이나 외부 서버 전송 없이 내 스마트폰에만 안전하게 기록을 보관하고 싶은 분\n\n📌 꾹꾹멍멍 주요 기능\n\n1. 오늘의 반려동물 케어 체크리스트\n급여, 물 갈아주기, 양치, 약 챙기기 등 매일 반복되는 우리 아이 일상 루틴을 체크리스트로 빠짐없이 관리하세요.\n\n2. 놓치지 않는 예방접종·투약·생일 로컬 알림\n종합백신, 광견병 등 예방접종 일정부터 심장사상충·구충제 투약일, 우리 아이 생일과 기념일까지 로컬 알림으로 제때 챙겨 드립니다. 인터넷 연결이 없는 오프라인 상태에서도 알림이 정확하게 울립니다.\n\n3. 한눈에 보는 체중·증상·위생/미용 기록\n반려견과 반려묘의 체중 변화, 평소와 다른 이상 증상, 목욕·발톱·미용 주기를 꼼꼼히 기록해 두세요. 동물병원 진료 시 수의사 선생님께 정확한 경과를 설명하는 반려동물 건강 일기로 활용할 수 있습니다.\n\n4. 동물병원·반려용품 비용 가계부 정리\n병원 진료비, 사료, 간식, 모래, 장난감 등 매달 나가는 반려동물 양육비를 항목별로 깔끔하게 정리해 지출 흐름을 한눈에 파악하세요.\n\n5. 간편한 강아지 산책 타이머 (선택 GPS 거리 측정)\n버튼 한 번으로 산책 시간을 측정하고, 필요할 때만 GPS를 켜서 산책 거리까지 기록할 수 있습니다. 위치 정보는 사용자가 직접 선택한 경우에만 기기 내에서 처리됩니다.\n\n6. 홈 화면 위젯으로 앱을 열지 않고 빠른 확인\n스마트폰 홈 화면에 꾹꾹멍멍 위젯을 배치하면 오늘 남은 케어 항목과 다가오는 일정을 앱을 켜지 않고도 1초 만에 확인할 수 있습니다.\n\n7. 회원가입 없음 · 100% 로컬 저장 개인정보 보호\n별도의 계정 생성이나 로그인 절차 없이 설치 즉시 사용할 수 있습니다. 모든 데이터는 외부 서버가 아닌 사용자 스마트폰 내부에만 저장되어 개인정보 유출 걱정이 없습니다.\n\n💚 Lite 버전 안내\n꾹꾹멍멍 Lite에서는 기본 반려동물 케어와 핵심 기록 기능을 부담 없이 사용해 보실 수 있으며, 등록 가능한 펫 수 및 일부 기능에 제한이 있습니다.\n다견·다묘 관리, 상세 건강 리포트, 가족 메모 등 더 넓은 확장 기능이 필요하시다면 '꾹꾹멍멍 Pro' 버전을 이용해 주세요.\n\n⚠️ 참고 사항\n본 앱은 반려동물의 건강 기록과 일상 관리를 돕는 보조 도구이며, 수의사의 전문적인 진료나 진단을 대체하지 않습니다. 기록된 정보는 참고용으로 활용해 주세요.\n\n📩 개발자 문의 및 피드백\n사용 중 불편한 점이나 추가되었으면 하는 기능이 있다면 언제든 편하게 연락해 주세요.\n이메일: soondubulab.official@gmail.com\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/thehZWtsfomxYTpWxAQtsuFeLAG2O8shBhl119K3FhmGIRNrYbRWSLUWrusAYkxQVMFRTw9kODyA4lIStkfNoQ",
-        "https://play-lh.googleusercontent.com/p34ma6m9_kWbkT8laHN3pGIDuc_tRiUph3uc3ilPAZppV2OpphYFAk-m65NQDbG1r_Qf4LoOa8xF8bVqXTY-AA",
-        "https://play-lh.googleusercontent.com/Qu-FWXyMg1Rxpv9VneyhhVYJ-FLzgNqF60rQ91R2HOib26i78NzL9vJfax-K1QDNyRT6LbQnieVFRQ888JLE8YY",
-        "https://play-lh.googleusercontent.com/Ezrk0QjgsoOJxOT2J5MKjHcBhJ4OjMtYZmSVu8lSYH28auhhqdWOpUr1CTUcpSv_hC0WVPgiwyN7-eVZzlLdj5o",
-        "https://play-lh.googleusercontent.com/gF_KVKb90EydkMKtFf6BxzLk6UTaUds9PdtLf0guVQVBDT8Lb99wvq4viKnFa9d8tbknRZ0lHXHrZmIXYrpFlA",
-        "https://play-lh.googleusercontent.com/gL5AgzAMirLtcXyxi-kQoSte26QRl4zomOczRYwo0PHTJTg8lMLmcokJco-Gm5Kz5cdMacPROirGlz-JShflDA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.circleposusa.businessguide",
-      "title": "미주 창업 가이드",
-      "released": "2026-12-03T13:26:04Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYGYwHAa3s94gn5aizOGhHOEBItbcygBCbRnIzD1OqwYZX9jWStQTgzPSXxehmKuUvFD9E5TdM2pxb_eKvCSaYyJcwrOQ",
-      "developer": "Circle POS",
-      "description": "미주 창업 가이드는 미국에서 가게나 사업을 시작하려는 한인을 위해 창업 정보를 정리한 앱입니다.\n\n■ 창업 아이템\n- 식당, 네일·미용, 세탁소, 카페, 델리, 모텔, 카워시 등 창업 아이템 21종을 소개합니다\n- 아이템마다 시작 비용, 필요한 기술 수준, 체력 부담, 50~60대 시작 적합도와 현실적인 주의점을 함께 안내합니다\n- 창업 적성 테스트로 본인에게 맞는 시작 방식을 알아볼 수 있습니다\n\n■ 가게 인수 가이드\n- 운영 중인 가게를 인수할 때 확인할 점과 진행 순서를 안내합니다\n- 적정가 계산기로 업종별 기준에 따른 적정 가격 범위를 계산해 볼 수 있습니다\n- 공사비 계산기는 업종·면적·공사 수준과 주별 단가 차이를 반영해 공사 대금 범위를 보여줍니다\n\n■ 인허가·면허 안내\n- 네일, 미용, 부동산, 이발, 마사지, 계약자, CDL, 주류 판매 등 면허·허가 19종을 안내합니다\n- 한인 밀집 11개 주 기준으로 발급 기관, 자격 요건·교육 시간, 시험, 비용, 갱신 주기와 공식 신청 링크를 정리했습니다\n- 공식 출처로 확인되지 않은 항목은 비워 두었습니다\n\n■ AI 창업\n- AI로 시작할 수 있는 사업 13종을 도구, 수입 구조, 시작 단계와 함께 소개합니다\n- AI 도구 추천: 하고 싶은 창업을 고르거나 입력하면 맞는 AI 도구 조합과 공식 가입 안내를 보여줍니다\n- AI 도구별 비교와 첫 90일 실행 로드맵, 한국어 유튜브 영상(눌러야 재생)도 함께 볼 수 있습니다\n\n■ 그 밖의 안내\n- 주별 창업 안내와 50대 창업 로드맵\n- 가게 자리와 인테리어를 볼 때 참고할 풍수 안내와 개업 꿈 해몽\n- 업종 전망과 시작 전 확인할 위험 요소\n\n■ 앱 이용 안내\n- 회원가입이나 로그인 없이 모든 정보를 볼 수 있습니다\n- 계산기와 테스트에 입력한 내용은 사용자의 기기 안에서만 처리되며 서버로 전송되지 않습니다\n\n본 앱의 정보는 각 기관의 공식 발표와 공개 자료를 바탕으로 정리한 것으로, 실제 내용과 다를 수 있습니다. 창업·인수 등 중요한 결정을 하시기 전에는 반드시 해당 기관과 전문가에게 직접 확인하시기 바랍니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbJitvg49COQCPwca7j5mAtDyASh9Eope3YIxrp5CSfIX1TE4F1yTw_Px7f9tCW8VPeRRRhHsGxb1IOu9hDYWU5dmlZ1g",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYU95gdsCnDDu3TfbvjoXTEMwAccXrLDQgL1vs4Ytvamc4-YcQia-zifI_0UbaSN0YFXfW65gHSGpUO-J3g2b4mSDdLnUw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaZq6wRjqa7hmNZ_glU2h9tpzEiW4pJxMrlvirGfiwvp14K4R32ytMr0qXQqGAtjOK3-HYdkG0mRQ2SfsZO4rBEELpHBA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbiShEXyGzCD1EO8sQAJCmz7fcq4abbJJO7DvG1rjfVJL3BY7_uWn2YD0SjWlwZK9XNz95yyg6zm7zGVssLFBWwnbfUJw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbv1FW3AFahU_5ZnO9Wtlzo6mBRO9qZEE0_fYsIk0wiqvfpIpHhtHtj_jn-cqyBVJL_nz1ZjTwFEmH9T69aAvZlHQJp2B8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYW6VsffL4odXH_Puzo8fR653NEN42soaRNc5VIUIxBvlj5pnfICOCnNNZO8Zxlu9sd9yohTAA5rBoOx-8mbTcDHJNyyA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.richplus0987.frenchstudybook",
-      "title": "프랑스어 배우기 - 기초 회화 단어장",
-      "released": "2026-12-03T12:31:56Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZQflhNJjRLvNfRzPHRPcOjOAXJUzKPjSgOB4PmAmZZWubqLZt-IHYF3eqA7kqzLmr9opDAhlE6MWqAg7GeS7krWdB850QU",
-      "developer": "Rich Plus",
-      "description": "프랑스어 배우기 - 기초 회화 단어장\n\n프랑스어 공부, 어디서부터 시작해야 할지 고민되시나요?\n\n프랑스어 배우기 - 기초 회화 단어장은 프랑스어를 처음 배우는 분부터 기초 실력을 다지고 싶은 분까지 단계적으로 학습할 수 있도록 구성된 프랑스어 학습 앱입니다.\n\n프랑스어 알파벳과 발음부터 기초 단어, 일상 회화, 여행 프랑스어, 문법, 동사 활용, DELF A1·A2 유형 연습까지 다양한 학습 콘텐츠를 한곳에서 공부할 수 있습니다.\n\n매일 조금씩 프랑스어를 듣고, 읽고, 복습하면서 자신에게 맞는 속도로 학습해 보세요.\n\n주요 학습 기능\n1. 프랑스어 알파벳과 발음 배우기\n\n프랑스어 공부의 시작은 정확한 발음 규칙을 이해하는 것입니다.\n\n프랑스어 알파벳 A~Z 학습\n\n알파벳별 발음 듣기\n\n프랑스어 모음과 자음 학습\n\n비모음과 연음(Liaison) 이해하기\n\n묵음과 철자별 발음 규칙\n\n발음 구분 및 듣기 퀴즈\n\n프랑스어의 철자와 실제 발음이 어떻게 다른지 예시 단어와 문장을 통해 익힐 수 있습니다.\n\n2. 기초 프랑스어 단어장\n\n일상생활과 여행에서 자주 사용하는 프랑스어 단어를 주제별로 학습해 보세요.\n\n프랑스어 단어와 한국어 뜻 확인\n\n명사의 남성형·여성형 및 관사 학습\n\n단어별 발음 듣기\n\n예문과 함께 단어 익히기\n\n음식, 가족, 숫자, 시간, 교통 등 주제별 학습\n\n자주 보는 단어 즐겨찾기\n\n나만의 단어 폴더 관리\n\n암기한 단어는 플래시카드와 반복 복습 기능을 활용해 다시 공부할 수 있습니다.\n\n3. 일상 회화와 여행 프랑스어\n\n프랑스 여행이나 일상생활에서 활용할 수 있는 다양한 회화 표현을 학습합니다.\n\n인사와 자기소개\n\n공항과 호텔 이용\n\n카페와 음식점 주문\n\n쇼핑과 가격 묻기\n\n길 찾기와 대중교통 이용\n\n친구와 약속 잡기\n\n일상생활에서 자주 사용하는 표현\n\n프랑스어 문장과 한국어 번역을 함께 확인하고, 음성을 들으며 회화 표현을 익힐 수 있습니다.\n\n상황별 대화문을 통해 실제 대화 흐름도 연습해 보세요.\n\n4. 프랑스어 기초 문법\n\n프랑스어 문장 구조와 기초 문법을 예문 중심으로 학습할 수 있습니다.\n\n프랑스어 기본 어순\n\n명사의 성과 수\n\n정관사와 부정관사\n\n인칭대명사\n\n긍정문과 부정문\n\n의문문 만들기\n\n형용사 활용\n\n시제와 문장 표현\n\n문법 퀴즈 및 문장 배열 연습\n\n문법 설명을 읽은 뒤 예문과 문제를 통해 학습 내용을 확인할 수 있습니다.\n\n5. 프랑스어 동사 활용 학습\n\n프랑스어에서 중요한 동사 변화를 체계적으로 공부해 보세요.\n\n자주 사용하는 기초 동사\n\nêtre, avoir, aller 등 주요 동사\n\n규칙동사와 불규칙동사\n\n인칭별 동사 활용\n\n현재시제와 기초 과거·미래 표현\n\n동사 활용 예문\n\n동사 변화 퀴즈\n\n동사 원형과 활용형을 함께 살펴보며 프랑스어 문장 만들기에 익숙해질 수 있습니다.\n\n6. 프랑스어 듣기와 말하기 연습\n\n프랑스어 단어와 문장을 들으며 발음과 듣기 능력을 연습할 수 있습니다.\n\n프랑스어 단어 발음 듣기\n\n회화 문장 듣기\n\n느리게 듣기\n\n반복 듣기\n\n듣기 이해 퀴즈\n\n프랑스어 문장 따라 말하기\n\n일부 말하기 및 음성 기능은 기기 환경과 지원 여부에 따라 이용 방식이 달라질 수 있습니다.\n\n7. DELF A1·A2 유형 연습\n\n프랑스어 초급 학습자를 위한 DELF 시험 유형 연습 콘텐츠를 제공합니다.\n\nA1·A2 수준별 학습\n\n프랑스어 듣기 이해\n\n프랑스어 읽기 이해\n\n기초 작문 연습\n\n말하기 표현 연습\n\n문제별 정답과 해설\n\n틀린 문제 다시 풀기\n\nDELF 시험 유형을 참고한 학습 문제를 통해 자신의 프랑스어 이해도를 점검할 수 있습니다.\n\n8. 퀴즈와 오답노트\n\n학습한 내용을 다양한 퀴즈로 확인해 보세요.\n\n프랑스어 단어 뜻 맞히기\n\n발음 듣고 단어 선택하기\n\n올바른 관사 고르기\n\n문법 빈칸 채우기\n\n동사 활용 문제\n\n프랑스어 문장 배열\n\n회화 상황별 답변 선택\n\n틀린 문제 반복 복습\n\n오답노트와 복습 기능으로 어려웠던 학습 내용을 다시 확인할 수 있습니다.\n\n9. 나만의 학습 관리\n\n프랑스어 공부를 꾸준히 이어갈 수 있도록 개인 학습 기록을 관리합니다.\n\n하루 학습 목표 설정\n\n학습 진도 확인\n\n완료한 레슨 기록\n\n저장한 단어 관리\n\n플래시카드 복습\n\n주간 및 월간 학습 통계\n\n복습할 학습 내용 확인\n이런 분들께 추천합니다\n\n프랑스어를 처음 배우는 분\n\n프랑스어 알파벳과 발음부터 공부하고 싶은 분\n\n프랑스어 단어를 꾸준히 암기하고 싶은 분\n\n프랑스 여행을 준비하는 분\n\n기초 프랑스어 회화를 배우고 싶은 분\n\n프랑스어 문법과 동사 활용이 어려운 분\n\nDELF A1·A2 유형 문제를 연습하고 싶은 분\n\n혼자서 프랑스어 독학을 시작하려는 분\n매일 조금씩 시작하는 프랑스어 공부\n\n오늘은 프랑스어 발음을 배우고, 내일은 새로운 단어와 짧은 회화 문장을 익혀보세요.\n\n단어장, 듣기, 문법, 퀴즈, 플래시카드와 복습 기능을 활용해 자신에게 맞는 학습 속도로 프랑스어 공부를 이어갈 수 있습니다.\n\n프랑스어 배우기 - 기초 회화 단어장과 함께 프랑스어 학습을 시작해 보세요!\n\n학습 콘텐츠 및 면책 안내\n\n본 앱은 프랑스어 입문자와 초급자의 학습을 돕기 위한 독립적인 교육 서비스입니다.\n\n앱에서 제공하는 발음, 단어, 문법, 회화 및 퀴즈 자료는 일반적인 언어 학습을 위한 참고용 콘텐츠입니다. 프랑스어 표현과 발음은 지역, 문맥 및 사용 상황에 따라 차이가 있을 수 있습니다.\n\n음성 듣기 기능은 기기의 TTS(음성 합성) 기술을 활용할 수 있으며, 기기 및 음성 엔진에 따라 발음과 음질에 차이가 발생할 수 있습니다.\n\nDELF 관련 콘텐츠는 학습을 위한 비공식 연습 자료입니다. 본 앱은 DELF 시험 주관기관의 공식 앱이 아니며, 해당 기관과의 제휴나 인증을 의미하지 않습니다. 앱에서의 학습 결과가 공식 시험 성적이나 합격을 보장하지 않습니다.\n\n학습 자료 및 출처\n\n본 앱은 자체 구성한 프랑스어 학습 콘텐츠를 중심으로 제공합니다.\n\n외부 학습 자료 또는 공개 데이터를 활용하는 경우 해당 자료의 저작권과 이용조건을 준수하며, 출처 표시가 필요한 자료는 앱 내에서 안내합니다.\n\n공식 웹사이트: https://frenchstudybook.com",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYM_V40gk34kwahCECYnfO_1znnwJpP6dpZrXqSdsO0z9kBjHIiij6ErQ5SSvyqDeNkC6K_6r5zPX9A3ydnqfEV4f6QUA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZAPLRxnft5-B005csfWtKp0wRnwjRQpB3x4XVlG3d1rd895ocMxaZdybl-teycDfm5qAOb5TCAYABNBSCfx8GFFWqV2JKG",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYUiHnwKwwXBGpKbLuUOmSZQhBhEggkWqbfoJD2zInnAg7CCzsekAAls3umgXifAmzMAVwED7JgntyJhvqq9Co7WFW5Sg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYK7-ipWwaGrdY8kMywwy1QE-2tkV-Gb31izs5tNTlnIp8yXT2VJyuCt0RgAPwdyc9XpI074DkGTm7cgqWAEMlPkgD6Bbs"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.bof.monsterhomecoming",
-      "title": "몬스터 홈커밍: 역 타워디펜스",
-      "released": "2026-12-03T04:01:55Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYJLSJzXvJFLh5k9-gq-eZ5q05oqZslvGRcuVDRVtNcpyG1izAh5u7jx89uU-P-Zt2qbDsB-QjZbVopNTkjN36z_HBntyg",
-      "developer": "beofeel",
-      "description": "신들에게 갇힌 몬스터들의 귀향 원정이 시작됩니다!\n\n먼 옛날, 신들은 몬스터들을 봉인의 땅에 가둬 버렸습니다. 졸다가 문을 놓친 문지기 꼬뿔과 함께 신들의 수호 탑을 부수고, 고향으로 돌아가세요.\n\n■ 거꾸로 하는 타워디펜스\n탑을 짓는 쪽이 아니라 부수는 쪽! 몬스터를 소환하면 알아서 출격해 길을 따라 전진하며 신들의 탑과 기지를 무너뜨립니다.\n\n■ 소환하고, 합치고, 탈출하기\n마력으로 몬스터를 소환하고, 같은 몬스터를 합쳐 더 강하게 키우세요. 돌파형, 탱커형, 공격형, 힐러, 버프형, 디버프형… 역할을 섞을수록 군단이 강해집니다. 기지를 무너뜨렸을 때 살아남은 몬스터가 많을수록 별을 더 받습니다.\n\n■ 세계 신화 6지역, 60개 스테이지 × 3 난이도\n이집트, 메소포타미아, 그리스·로마, 북유럽, 켈트, 중국. 지역마다 신화 속 신과 영웅이 길목을 막습니다. 노멀·하드·지옥 난이도와 매일 바뀌는 일일 던전까지.\n\n■ 영웅 지휘관 18명\n지역마다 노멀·하드·지옥 보스를 깨면 합류하는 영웅 지휘관. 영웅의 스킬과 고대 존재의 궁극기로 판을 뒤집으세요.\n\n■ 거북 마을\n거대한 거북의 등 위에 세운 마을에서 쉬어 가세요. 접속하지 않는 동안에도 보상이 쌓입니다.\n\n■ 세로 화면, 한 판 3분 안팎\n한 손으로, 2배속으로 가볍게 즐길 수 있습니다.\n\n※ 이 게임은 무료이며 광고를 포함합니다. 광고는 보상형만 있고, 보상(무료 봉인 해제 1회, 방치 보상 2배)을 받고 싶을 때만 직접 눌러서 봅니다. 하루 횟수가 정해져 있습니다.\n※ 게임 안 '봉인 해제'(뽑기)는 게임 안에서 얻는 봉인석으로만 합니다. 확률은 '확률 보기'에서 확인할 수 있습니다.\n※ 문의: beofeel7@gmail.com",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbssluN8k0Cjpn8hKORewCWmvC5fN9qSO3LYGS-M19302oWru9Oo7fm42NUYY2rAG-cPfCXpx0gG5KU0J9nv1MeAjDWgp5l",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZzsfJ4eHx0a9tEwQtySvkVdbKWHYtOs7lnOj2ynNIMCtetDFTZtvh35Eo5qHhMhEl8YflGIMVWl5Zke_wILRu4rOd37AlF",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphau35_J0M3NokMCQTNDVKu2kem4WB6b4csOVlsOo1wmB4jUQTHPJquIgR6BMM-chWcLdICC2t46xlWI8eW5fDD9HmsZSFs",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYPP60WvE6Arx_2f9w8TaXUZ-4yx07e_v53vo3aPIthfJSRpsI0d_k5S0zPTTgKovy-je6SgVFj7_Pn4739RGrziloIqQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYTozPKnogLxpWWr6RtemP8WG4LICQCaELThwmHDTKHJ4yZhqvnePosrErJ9vB6BQufXKB_gYVB-PfkIIsyi8DZnT_KK4w",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphax0Ki2BWcNecrZm-T-qgTeF2UEwSJON7ERIAPE-cMEX3dbGkAllHa1h32Ub-Tr1Ro5pvEzHi1VQpJHD4SugwrJoHEe-_o"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.harusari.app",
-      "title": "하루살이 - 루틴 기록과 픽셀 꾸미기",
-      "released": "2026-12-03T02:42:50Z",
-      "icon": "https://play-lh.googleusercontent.com/K-Ev7pHmNDlMSVv-pvhmoHdHlqQO0dNidu1QBGM_g0wz7ISVQ1QhqhIRUY-Lb4AuLmsFbJIqj_0dnsCiark9Ew",
-      "developer": "황민영",
-      "description": "평범한 하루를 살아낸 것도 성취예요.\n\n하루살이는 반복되는 일상을 보내는 사람을 위한 루틴 기록 앱입니다. 기상, 물 마시기, 출퇴근, 식사처럼 매일 하는 일을 체크하면 하루가 쌓이고, 쌓인 하루로 나를 닮은 미니미의 방을 꾸밀 수 있어요.\n\n■ 내 루틴을 직접 만들어요\n요일마다 다른 루틴을 설정하고, 오늘 할 일만 모아서 봅니다.\n\n■ 하루를 채우면 보상이 쌓여요\n루틴을 70% 이상 달성하면 경험치와 코인을 받아요. 레벨이 오르면 새 아이템이 열립니다.\n\n■ 코인으로 나만의 공간을 꾸며요\n가구, 의상, 액세서리를 모아 미니미와 방을 꾸며보세요.\n\n■ 나의 하루를 기록하고 돌아봐요\n지난 기록을 한눈에 확인할 수 있어요.\n\n하루살이는 생산성 앱이 아니에요. 루틴을 놓친 날에도 벌점이나 연속 기록 끊김이 없고, 언제든 다정하게 다시 시작할 수 있습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/2nUdP75dFM9HP1zGXcEca9MQqUJ2W1wGipBNJY4S9xyImjUzPem9zl3BiegMEK9_yyTjXurMG7IO-R4GIqAqux0",
-        "https://play-lh.googleusercontent.com/opqFaA_hLYa9KEknlq4ob06cJPrh4RnnDr0yE5GY2FA2D3rObv0BtAFX-PqcrkONJkzNoO0HU5CnJqU8g6kh8Q",
-        "https://play-lh.googleusercontent.com/U5fNQl95sqQWYyVyXn4jwstC2zBcO1OQyxqicUEWINzoUcwCVewX3bY6GOCp3OW9R731IRpqLk76g0FgZVfnkMo",
-        "https://play-lh.googleusercontent.com/_U4cwGdBK4uADh6tlgT973oz514XHn4Nxg93GcWPT8-xAj_C1IJMZiLvTwIRtJAgeMcE1OM2AxEcGNByEzT3BXU",
-        "https://play-lh.googleusercontent.com/1cv6xV7a-NdSaD_x6iw72iMdtJl6KM2HPX-ne4fBAPHYZ4zMXKrYgNrSZ8qJSZ2sHsB3aY-SJXY_gE2Jzz9HFg",
-        "https://play-lh.googleusercontent.com/ABFj_yGRuX4Xtp8XNMxZsst26xvoWYSubc_N4obW8InfSiDAr7x7OQ1LljuC4dxNf_ID7KFQGm1i0rahtDuTgbw"
       ],
       "details_version": 2
     }
