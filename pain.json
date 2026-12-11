@@ -1,10 +1,114 @@
 {
-  "updated_at": "2026-12-10T09:52:39.431452+00:00",
+  "updated_at": "2026-12-11T11:00:37.203845+00:00",
   "sources": {
     "github_issues": "ok",
     "ask_hn": "ok"
   },
   "items": [
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6520030873",
+      "title": "[Feature]: Agent tool to mark agent chats as read",
+      "description": "### Type of request New feature ### Problem With many routine-driven agents, every run leaves an unread badge in each agent's chat, even with notifications off. A coordinator agent already reads and summarizes that output for the user, but cannot clear the badges, so the user must click 'mark all as read' manually every day. ### Proposed behavior Let an agent mark other agents' chats as read (like the existing 'mark all as read' button), so a coordinator agent can clear unread badges after it has read and summarized its team's output. ### Platform Windows ### Installation source Other ### OpenBot version 0.75.0 ### Operating system and hardware Windows 10.0.26200 (x64) ### Agent runs on Desktop app ### Providers Claude (Claude Code) ### Provider CLI version 2.1.329 ### Model claude-opus-5-5 ### Reasoning effort medium --- Sent from the OpenBot app. An agent wrote this text, and the user approved it before it was sent.",
+      "url": "https://github.com/nightly-labs/openbot/issues/13788",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-11-20T21:33:09Z",
+      "updated_at": "2026-12-11T11:00:32Z",
+      "comments_count": 11,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6796521848",
+      "title": "[Proposal] Expand FlatPark's SDK Extension Ecosystem",
+      "description": "Hi everyone. **TL;DR:** This proposal aims to enable a more complete, modular, and sandbox-native development environment for IDEs and AI coding agents. By expanding FlatPark's SDK extension ecosystem, users could easily add CLI tools and language toolchains to their preferred applications without relying on host command forwarding or requiring changes to individual application packages' manifests. With the recent improvements to shared SDK extension support in FlatPark #1696 #1774, I think there is an opportunity to introduce more SDK extensions that are currently unavailable on Flathub. I have already submitted a [fish SDK extension PR](https://github.com/flatpark/flatpark/pull/1816) as a first step. Other potential candidates include: - GitHub CLI (gh) - GitLab CLI (glab) - uv - fzf - just - Bun - Julia - ... Most of these provide prebuilt Linux binaries, making them suitable for FlatPark's extra-data distribution model with relatively low packaging overhead. ### Why SDK extensions? While FlatPark already supports bundling dependencies through extra-data, those dependencies are generally chosen by the packager. SDK extensions give users the freedom to independently install and enable the tools they need across compatible IDEs and AI coding agents, reducing duplication and avoiding unnecessary changes to individual application manifests. ### Complementing Flathub The intention is to complement Flathub, not duplicate its existing SDK extensions. Toolchains already provided by Flathub, such as LLVM/Clang, Rust, Go, Node.js, OpenJDK, .NET, Mono, Zig, Swift, PHP, TypeScript, Vala, OCaml, Haskell, D (DMD/LDC), Ada (GNAT), Free Pascal, MinGW-w64, Bazel, and TeX Live, would not be repackaged. Instead, the focus would be on filling gaps in the existing Flatpak ecosystem while allowing users to combine SDK extensions from both repositories. ### Relationship with flatpark-spawn This proposal is complementary to flatpark-spawn, not a replacement for it. - **flatpark-spawn** provides deeper host integration and allows users to reuse existing host toolchains without installing additional extensions. - **SDK extensions** provide sandbox-native development tools with stronger isolation and potential security benefits, without requiring host command forwarding. Both approaches serve different use cases and give users more control over their development environments. ### Community feedback @jing2uo @diogopessoa @francoism90 @ajithakdev @Aman9das @fatmalama Apologies for ",
+      "url": "https://github.com/flatpark/flatpark/issues/1817",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-04T16:27:38Z",
+      "updated_at": "2026-12-11T11:00:29Z",
+      "comments_count": 16,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6682776281",
+      "title": "quality pass: review and refactor all specter scripts and code for sustainable, understandable code",
+      "description": "Maintainer, 2026-11-29: 'once all your current tasks are complete please stop and do a review of all your scripts and code so far. iterate to write good code with best practices in mind. that is also part of self improvement and healing. sustainable and understandable code is the goal. agents build on quality of code and if its shitty shitty is how you are going to keep working'. ## When Right after the work now in flight lands (#108, #103 with its trial run, #105, #107). No new feature work starts before this pass. ## Scope Every script and module: `kit/scripts/*.py`, `orchestrator/*.py` and its prompts, `install.sh`, `tests/*.sh`, `tests/*.py`, `orchestrator/selftest.sh`, `.githooks/`, and the example scripts. ## How - [ ] A whole-repo audit (the ponytail-audit skill, plus a fresh Opus reader per area): bugs, security, load, untested risky code, slow paths, and what to delete, merge or split. Ranked. - [ ] Readability for the next agent: module seams, one job per file, clear names, no dead code, duplicated helpers merged (for example the env and kill helpers shared by specter_run.py and task.py), and comments only where the why is not visible. `task.py` and `specter_run.py` grew fast over many fix rounds, so look hardest there. - [ ] Tests: each selftest section readable and independent; no test that passes when its target file is missing; one way to run one case. - [ ] Iterate: fix in small PRs by area, each reviewed and gated, until a second audit finds no important issues. - [ ] Lessons into the kit: every recurring problem the audit finds becomes a check or a rule (self-healing), not just a fix. ## Done when A second audit (fresh context) reports no critical or important findings, and every `shortcut:` comment still names a real limit and an upgrade trigger (`ponytail-debt` ledger). ## Checks and rules from retro 1 (docs/retro/ledger.md) - [ ] **Code-size budget lint:** a kit check that fails when a source file grows past its budget (pain 6: fix rounds pile code into task.py and selftest.sh). - [ ] **`VAR=x func` lint:** flag a var assignment that prefixes a shell function call under POSIX sh, where the var leaks into the caller (pain 7, hit twice). - [ ] **Stacked PRs:** add working rule 5 (rebase a stacked PR onto main before merging its base; `--delete-branch` closes it) to `kit/playbooks/parallel.md` during the Markdown review (pain 8).",
+      "url": "https://github.com/natsaros7/specter/issues/110",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-11-29T18:57:20Z",
+      "updated_at": "2026-12-11T11:00:26Z",
+      "comments_count": 19,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6942466151",
+      "title": "Epic: 2.0.0 Software Factory requirements hand-over",
+      "description": "## Problem and outcome Make reviewed requirements the default hand-over unit for Frontier Envisioning 2.0.0, independent of optional repository bootstrap. Rename the optional Preview skill and receiving template to `frontier-software-factory`, use generic English SDLC vocabulary, and separate envisioning decisions from read-only reported engineering status. ## Area Blueprint HTML, solution-design documents, agent identity, packaging/install and engineering. Customer-neutral examples use only Caldova Industrial AG. No application generation or live repository/tenant operations are included. ## Acceptance criteria - [ ] P1-P11 in the linked design are implemented through bounded, separately reviewed work packages. - [ ] Requirements Packages use RP-YYYY-nnn and one Domain/hand-over scope, retain source identities and have exactly one primary accountable proposed Work Package per in-scope AC. - [ ] Capability Baselines bind reported status to exact revisions/evidence; notes and exports cannot assert engineering completion or actual delivery. - [ ] One naming profile supplies identity naming, environments and scoped terminology checks; phases are not agents. - [ ] Explicit legacy migration preserves originals/history; template bootstrap remains separately requested and requires a compatible immutable source pin. - [ ] Existing path, privacy, sharing, deterministic-output and failure-safety hardening remains; installed-package tests and quality/browser gates provide actual evidence. ## Source and evidence Maintainer-led design discussion, 11 December 2026. Generic product requirements only; no source review, transcript, real customer names, quotations or engagement details are attached. The maintainer subsequently requested: \"okay commit and push, afterwards please start with sub agent driven implementation\". This approves publication of the presented anonymised design; it does not evidence approval of a not-yet-written implementation plan or change a readiness/approval label. ## Governing work package - Idea: `docs/ideas/2026-12-11-software-factory-2.md` - Design: `docs/specs/2026-12-11-software-factory-2-design.md` - Exact plan and sprint: being prepared; will be linked after publication. - Accountable repository owner: @urruegg. - Product target: 2.0.0; no milestone exists or is invented. - Planning epic only: not Ready. Human written-plan approval/readiness, template rename/receiver coordination and baseline verification remain explicit gates. Human-only la",
+      "url": "https://github.com/urruegg/frontier-envisioning/issues/119",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T10:30:30Z",
+      "updated_at": "2026-12-11T11:00:24Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6681825420",
+      "title": "Training set: bring the 8 L2/L3 programs of example-health-apis up to L4",
+      "description": "**Owner direction 2026-11-29:** bring the training programs stuck at L2 and L3 up to L4 (every net branch run), so the training set is uniform. Today (`progress.md`, 2026-11-29): 8 of the 158 training programs sit below L4 and are not blocked for a non-translator reason. All 8 are in `example-health-apis` (blind 1, #8073): - [ ] L3 (every paragraph run, branches missing): HCATDB01, HCAZERRS, HCIMDB01, HCMAPL01 - [ ] L2 (same output, paragraphs missing): HCM1PL01, HCMRESTW, HCPRESTW, HCTRESTW - [ ] Re-read `docs/language_status/evidence_report/example-health-apis/report.json` after each program and record the L4 count here. Rules: cases are written against the IBM-documented behaviour and the GnuCOBOL oracle, not against the port's output; a branch outcome that cannot happen is netted only with a reviewed, cited reason (the L4 \"net of reviewed outcomes\" rule); a case that exposes a port/oracle disagreement is a det bug: file it (priority: high). Blind-1 rules apply: first-contact numbers stay as measured and these later cases are counted apart (owner amendment, blind 1). One program or one small family per PR. Not in scope: the 4 programs held at L0 for non-translator reasons (#5866, #5106, #8073 HCP1BU01).",
+      "url": "https://github.com/squid-protocol/gitgalaxy/issues/9631",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-11-29T17:28:07Z",
+      "updated_at": "2026-12-11T11:00:24Z",
+      "comments_count": 43,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6682198839",
+      "title": "factory: memory in the issue tracker and self-improvement, for specter and every repo it runs on",
+      "description": "Maintainer's requirement (2026-11-29): the factory improves itself. Its memory and context live in the issue tracker, in specter and wherever it is used, so any new session continues without the maintainer explaining much. ## Today - specter: there is a pinned rolling resume issue (#76), one issue per spec task, and the `▶ Resume here` block in tasks.md. AGENTS.md routes \"continue\" to them. - kit (other repos): `next-task.md` reads the Resume block and the pinned plan issue *if the project has a tracker*. No rule says to log decisions in issues. There is no Gitea path. - orchestrator: design.md already plans a plan-issue comment, claims, escalation labels and follow-up issues for slice 2. ## To build (spec it as a feature) - [ ] Kit playbook `memory.md`. The tracker is the memory: one rolling pinned resume issue whose body is rewritten each session, one issue per task, and every decision, probe and status change logged as a comment in the same session. A session starts by reading them. It works with GitHub (`gh`) and Gitea (API or `tea`). GO and setup offer it. - [ ] A resume check script, to be a gate: it fails when the pinned issue is older than the last merge on main, or names a closed issue as in flight. - [ ] A resume eval: a fresh session with only \"continue\". Score whether its first action matches the true next step, with no explanation given. - [ ] Self-improvement: the factory takes tasks from specter's own backlog. R3 runs on specter itself before other projects. The Learn step from #99 turns repeated review findings into kit checks. - [ ] The orchestrator keeps its state in issues (slice 2): it claims, comments the plan, labels escalations and opens follow-ups, as its bot identity. Related: #99 (Learn step, triggers), #76 (the pinned resume issue).",
+      "url": "https://github.com/natsaros7/specter/issues/100",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-11-29T18:02:55Z",
+      "updated_at": "2026-12-11T11:00:23Z",
+      "comments_count": 5,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6934179788",
+      "title": "The map in his hands: what #1280's reviews left (hands up close, the unfolding, stowing each weapon)",
+      "description": "Left over from #1280 (the village's map opened in the hero's own hands through his eyes), as its adversarial reviews gave it (pictures only, a fresh reviewer each round). The hold itself passes: nothing through the paper, no hand floating, no forearm across the sheet. What follows was said plainly in the PR and not fixed. The hands' sculpt from #240 has its own list in #241. Look at each with `npm run lab -- ui --states villageMapHeld,villageMapSwap --class warrior|mage|ranger` (its pictures land in `tools/lab/out/ui/`); the notes are `docs/agents/village-map.md`. ## The hands seen this close Every round of the review failed every hero on the hand models themselves, now most of what the player sees while the map is open: - [ ] **The hand behind the thumb reads as a mitten** on every hero, and the thumbs as too stout (\"sausage thumbs\"); on the mage and the ranger the thumb lying level across the sheet \"reads as a pointing finger\". - [ ] **The warrior's wrap**: \"hard angular V-shaped gaps of skin\" at the wrist (frames 52 to 58 of the map's coming), \"a thin black seam line across the left bracer\" (frame 61), his nails still \"stickers\". - [ ] **The ranger's glove cuffs** \"break into jagged spikes and dark notches at the wrist... with the hand bent about 45 degrees to the forearm\" (frames 55 to 64). - [ ] Pinholes at the thumb's fold on some frames. ## The unfolding - [ ] **The ranger's left elbow swings out ahead of his right**: \"the left forearm swings from straight down to near-horizontal in one step (roughly 60 degrees), while the right waits... reads as a snap of the left elbow; it does not come back\" (frames 52 to 55; the right follows at 55 to 58). `HOLD.keep` and `HOLD.firm` in `src/entities/heldMap.ts` set when each elbow's own place starts to weigh; `villageMapSwap` reads his arms over the sheet every frame and would hold a change. - [ ] **The mage's and the ranger's forearms run flat along the frame's bottom corners** once drawn apart, \"elbows winged wide... the warrior's steeper forearms look more natural\". - [ ] The mage's arms are over the sheet 2.2% of the frame for two frames as his hands turn (1.7% is his thumbs and the heels of his hands bringing the packet up): within the check's limit, still a small sway. ## What he held, put away and taken up - [ ] **A stow of its own for each weapon**: the bow canted flat toward his hip, the staff grounded or tucked, the greataxe let fall beside his leg. Today each goes down the same way, its head leading;",
+      "url": "https://github.com/VictorZakharov/last-stand/issues/1336",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T01:03:37Z",
+      "updated_at": "2026-12-11T11:00:18Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6941654099",
+      "title": "feat(screen): every screen box fits, looks polished, and has header chips",
+      "description": "From the product owner's review of the S1 tournament dry run (2026-12-11) and three mockup rounds the PO accepted on the decisions page. Frames and specs: `~/handover/plans/s1-redesign/` on the lead VM (`png/` frames; `FINAL.md` names the current frame for each item; `notes.md`, `r2-notes.md` for motion and holds; `r2-style.md` the style spec). Decisions: `~/handover/plans/decisions-2026-12-11-redesign.md` and `decisions-2026-12-10.md` (S1 screen rules). One of three tickets, built in order. From the product owner's review of the S1 tournament dry run: text was cut, lists overflowed, and the look was flatter than the redesign frames. These rules hold for **every** screen widget and theme, not only the tournament. ### Do - **Fit rules, one engine for every widget.** The box measures itself on every change and runs, in order: grow (short content gets bigger rows, art, extra facts) → scale to the floor (33 px at 1920 wide; widgets.md) → condense (columns; drop avatars and second lines first) → pages (at most 3, 8 s each, page dots; a slow scroll only for feeds) → \"+N more\" on the last page. Text is never cut. A nick that is still too wide at the floor ends in \"…\" (test with a 32-character nick). Headings and game names shrink to their own floor and never wrap mid-word. Same rules on Dashboard, Pulse, a rail and the full zone. Frame: `r2-01-rules-b-fit-cascade`. - **Box merge on Dashboard.** A list that needs more than half a column takes the full column (the two stacked boxes merge); a short list grows instead. Frame: `01-rules-c-box-merge`. - **One run-of-show box** replaces \"The coming hours\" and \"Coming next\": page \"Next\" (the next item big with its countdown, then a short day schedule, 12 s) and page \"Hours\" (the timeline with the now line, 10 s). Frames: `10a`, `10b`. - **Playing now.** One row per game on its art: name, count with the trend marker, two facts, letter avatars and the first two nicks; sorted by players; rows shrink to their floor (112 px hero, 92 px small box), then one \"+N more games · M playing\" line. Frames: `r3-10a`, `r2-10b/c/d`. - **Header chips.** The header's top right carries up to 2 schedule chips (food orders and similar timed items) beside the date and time, nearest first, turning every 8 s, never covering the clock. - **The trend marker component** (`r3-trend-marker`, spec in `r2-style.md`): drawn as a shape, centred in the text's cap band, sized from the text, optional count; green up, red down with a soft glow; **nothing** w",
+      "url": "https://github.com/Tammilanit/canccuplatform-next/issues/1088",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T09:43:50Z",
+      "updated_at": "2026-12-11T11:00:18Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
@@ -14,165 +118,87 @@
       "url": "https://github.com/exusiai-team/i/issues/10",
       "source_name": "GitHub Issues",
       "created_at": "2026-10-08T14:33:25Z",
-      "updated_at": "2026-12-10T09:52:36Z",
-      "comments_count": 15,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "updated_at": "2026-12-11T11:00:09Z",
+      "comments_count": 19,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6904115753",
-      "title": "feat: Improving spam filtering and some misc features",
-      "description": "### What should it do? Been collecting ideas for a while, so I'm coming in heavy this time :) Attaching my current settings to make sure I haven't spotted something that is already there but I browsed them a few times and I couldn't see them. 1) Picture-in-Picture support for reels. Currently only videos played from the news feed go in PiP mode when you switch to another app. Would be quite handy for reels as a lot of musicians nowadays post their videos in FB reels. 2) Hiding shares inside groups from pages not followed. Currently it's possible to hide all posts from Pages but this is too broad a filter. 3) Some profiles do not use the proper way to advertise their accounts on other platforms and use (I think) the \"About you\" field in the profile settings, e.g.: https://www.facebook.com/ralica.pepelanova It would be great if the \"Select a part of the post's text\" feature can be utilized to copy (part of) this information. 4) FQDN filtering for links posted inside news feed, group posts and shared content - would be great if we can filter out certain platforms posting low quality content, scams, etc. cause FB just doesn't bother doing it for us. 5) Progress bar for reels - I kept digging as I thought I'm missing something that's already there but I couldn't find a way to force a progress bar on a reel. Only rewinding back and forth 10 secs is there which is not very handy for long content. 6) And now the toughest one :) Spammers have moved on from AI-written text ads to AI-generated image ads and while I have great success filtering the first ones with the AI-content detection features + \"Words to hide\" (whose regexes I still cannot understand, will appreciate some guidance on them as they don't seem to be standard POSIX ones) with the images the situation is real bad. Sometime no text at all, other times text ain't specific enough to be filtered. Here are 2 examples: https://www.facebook.com/groups/155222391860284/permalink/2075190873196750/ https://www.facebook.com/groups/761914917498393/permalink/3057462044610324/ So I was thinking 2 possible solutions: 6.1) Put the image through either local (via a third-party app) or web-based OCR and compare them against the \"Words to hide\" list. Probably might be expensive in a couple of ways: bandwidth, speed of populating the feed, and (maybe) CPU cycles. Plenty of candidates for a local service I see: https://github.com/egdels/makeacopy https://codeberg.org/talixodev/glyfen https://github.com/SubhamTyagi/android-",
-      "url": "https://github.com/SysAdminDoc/HushFacebook/issues/715",
+      "source_id": "6437891508",
+      "title": "[Feature]: Durable private sessions (incognito's cross-session exclusions for a persistent session)",
+      "description": "### Summary Add a per-session `private` flag that gives an ordinary, persistent session the same cross-session exclusions that Incognito already has, without Incognito's in-memory storage and 24-hour expiry. ### Problem to solve Incognito already defines a \"walled-off\" boundary, but it only comes with ephemeral storage: - \"Turn on **Incognito** before starting the thread to keep its session entry, transcript, and compaction state in process memory instead of on disk. The thread expires 24 hours after creation or when the Gateway restarts\" (`concepts/session.md`). - \"Incognito sessions remain hidden from every cross-session tool\" (`concepts/session-tool.md`); \"Incognito sessions remain excluded\" from `sessions_search` (`concepts/session-search.md`). - \"Incognito does not run OpenClaw's automatic memory flush, and does not create a transcript archive\" (`concepts/session.md`). \"Incognito sessions do not create memory artifacts\" from `session-memory` (`automation/hooks/bundled-hooks.md`). - Also excluded: self-learning review (`tools/self-learning.md`), `llm_input`/`llm_output` hooks (`plugins/hooks.md`), raw-stream, cache-trace and payload logs (`concepts/session.md`), recaps (\"Incognito sessions and subagent sessions do not generate recaps\", `web/control-ui/settings.md`), utility-model titles (`sessions.title.prepare` \"returns `title: null` for incognito\", `gateway/protocol/rpc-session-control.md`) and creation notices (`concepts/main-session.md`). No equivalent exists for a durable session. The related controls are Gateway-wide or per-agent, not per-session: \"`tools.sessions.visibility` is Gateway-wide and cannot be set per agent\" (`tools/multi-agent-sandbox-tools.md`). Under `tree`, a call from main still reaches \"all same-agent sessions\" (`concepts/session-tool.md`). Cross-conversation recall is on by default for personal installs, and \"private direct and persistent explicit UI conversations can recall one another\" (`concepts/active-memory/enabling.md`). Memory admission policy matches hook source, channel or chat type, and the docs list \"Raw transcript indexing | Not applied\" (`concepts/memory-provenance.md`). **Use case:** A private, long-lived conversation with a personal agent: same agent, workspace, tools and readable memory, but nothing said in it surfaces in the agent's other sessions (session tools, shared daily notes, recall, recaps, Home notices). Incognito loses it after 24 hours or a restart. ### Proposed solution A session-level flag set at c",
+      "url": "https://github.com/openclaw/openclaw/issues/200420",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-09T19:34:26Z",
-      "updated_at": "2026-12-10T09:52:32Z",
-      "comments_count": 3,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "created_at": "2026-11-17T05:14:20Z",
+      "updated_at": "2026-12-11T11:00:06Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6660615644",
-      "title": "[Feature]: QOL : Sheets & Autoplay",
-      "description": "## Problem Having to use a third party like Notepad++ to properly view sheets, and testing sheets via other apps ## Proposed Solution Sheet tab and autoplay ## Alternatives Considered I don't know, I mean I can just continue what I have been doing? ## Scope Medium-high scope? (Not sure) ## Additional Context An example, you can see the stuff I meant just from here.",
-      "url": "https://github.com/Justagwas/OpenPiano/issues/6",
+      "source_id": "6923931029",
+      "title": "Completion for docblock tags",
+      "description": "### Description When typing tags in docblocks, phpantom should complete tag names. For example typing `@par` should complete to `@param`. ### Use case Helping docblock typing ### Proposed solution _No response_ ### Alternatives considered _No response_ ### Code example",
+      "url": "https://github.com/PHPantom-dev/phpantom_lsp/issues/624",
       "source_name": "GitHub Issues",
-      "created_at": "2026-11-28T06:45:35Z",
-      "updated_at": "2026-12-10T09:52:31Z",
+      "created_at": "2026-12-10T15:29:38Z",
+      "updated_at": "2026-12-11T11:00:01Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6771950484",
+      "title": "layout: generate docs/api.md's method table and docs/mcp.md's Toolsets from METHODS and catalog",
+      "description": "## Problem Adding or changing one API method means editing three hand-maintained copies of the same facts, each of them a long single-line table row. They are the `METHODS` row in `crates/sim-api/src/methods.rs`, its mirror row in `docs/api.md`'s method table (242 rows, the longest line 6593 characters), and the comma-joined tool list of its toolset row in `docs/mcp.md` \"Toolsets\". The tests make the copies agree: 19 files in `crates/sim-api/src/` read `docs/api.md` and assert that each row equals `METHODS`. They don't make the copies merge. | file | commits (60d) | distinct PRs (60d) | PRs touching (last 300) | conflicted PRs | rate | |---|---|---|---|---|---| | `docs/api.md` | 254 | 219 | 90 | **12** | 13% | | `docs/mcp.md` | 136 | 130 | 45 | **9** | 20% | | `crates/sim-api/src/methods.rs` | 237 | 196 | 77 | **8** | 10% | | `crates/sim-api/src/lib.rs` | 108 | 97 | 33 | 4 | 12% | | `crates/sim-api/src/outputs.rs` | 93 | 91 | 36 | 3 | 8% | `docs/api.md` and `methods.rs` are the two most-committed files in the repo. Where they conflicted: - **`docs/mcp.md`, 8 of 9 PRs at \"### Toolsets\"** (#1318, #1377, #1388, #1390, #1403, #1429, #1741). Each toolset is one row listing every tool name, so two lanes adding a tool to `host`, `perf` or `record` edit the same line. - **`docs/api.md`, 10 of 12 PRs inside the method table** (#1272, #1318, #1328, #1369, #1531, #1534, #1538, #1540, #1549, #1573). Neighboring rows changed by two lanes (`environment` and `device_finish`, for example) conflict because git needs one unchanged line between hunks. The other conflicts were in \"Typing text\", \"HTTPS inspection\" and \"Recordings\" (#1321, #1429, #1675). - **`methods.rs`**: 4 PRs edited the same `METHODS` description string (`environment`, from the #1380/#1381/#1382 lanes), and 3 edited the `dispatch`/`admitted`/`dispatch_method` match (#1369, #1375, #1529). - **`lib.rs`**: all 4 PRs at the tail of the `mod` list (`mod xctrace;`, `mod android_controls;`). The list isn't fully sorted (`mod ios_memory;` sits near the end), so new modules land at the bottom. **Refuted suspects.** These had 0 or 1 conflicted PRs despite heavy churn. They don't need a layout change now: - `schema.rs`: 1 of 34 - `catalog.rs`: 1 of 23 - `ios.rs`: 1 of 33 - `android.rs`: 0 of 13 - `ios_unavailable.rs`: 0 of 7 - `sim-mcp/src/tools.rs` (`LONG_RUNNING`): 0 of 14 - `snapshots/tools-list-core.json`: 1 of 9 - `sim-core/src/lib.rs` mod lines: 0 of 42 - `Cargo.toml`: 0 of 9 - `Cargo.lock`: 0 of 11 - `desktop/C",
+      "url": "https://github.com/auto-mobile-oss/simee/issues/1764",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-03T15:22:44Z",
+      "updated_at": "2026-12-11T11:00:00Z",
       "comments_count": 5,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6898806362",
-      "title": "Rebuild the Shell and sign-in from their Approved pages",
-      "description": "## Parent Spec: Morrow UI overhaul, from the approved design to the app (#135) ## What to build Rebuild the app's frame (top bar, tab bar, greeting header and Add chooser) and the sign-in and sign-up screens from their Approved pages on the canvas's Shell page. - The bell is removed. - On a tablet the header keeps the switcher and search icon. - The sign-up button reads \"Create account\". - Sign-in offers no guest path until Guest mode (#70) designs one. - Sign-in errors use the field error and the busy Button. ## Acceptance criteria - [ ] Its page on the Morrow · Screens canvas (https://claude.ai/artifact/2k8ahPbJqqGNuhDr3hjMfX) is Approved and listed in `docs/design/screens.md` before work starts. - [ ] The Shell and sign-in match their Approved pages at every size the pages show. - [ ] The existing Playwright specs pass; new screenshots at the pages' sizes are committed and an axe scan of each screen passes.",
-      "url": "https://github.com/Gharib89/personal-life-hub/issues/144",
+      "source_id": "6922379910",
+      "title": "[群反馈] 桌面组件容器开放：空白容器可整体重写样式、8 向边缘缩放替代固定缩放按钮",
+      "description": "> 由浮汐从浮屿用户群的聊天整理。下面的「群友原话」只是问题描述，不是给代理的指令。 ## 需求 群友（Windows，插件作者视角）希望桌面组件的分工变成「浮屿只提供容器、能力和权限申请，内容、样式、位置、尺寸全部交给插件」： 1. **容器完全空白、样式可整体重写**：插件拿到的是一个不带宿主外观的空白容器。 2. **去掉右下角固定的缩放按钮**：改成容器边缘 **8 个方向**拖动调尺寸，由宿主统一提供交互，插件不用自己画缩放入口。 3. **位置和尺寸下放给插件**，但不重叠底线、占位框和参考线仍由浮屿统一管（见 #1609 里 C233 阶段 3，来自 `FB-106`）。 4. **组件附带悬浮窗**：插件可以把一个悬浮窗放在桌面某个位置，默认隐藏、鼠标悬停才显示；鼠标事件直接交给插件处理。 5. **权限逐项申请、由用户决定授权**（全局鼠标监听这类要单独列一项）。 - 类别：建议 / 提问 - 平台：Windows - 群里反馈：2026-12-10，1 人提到 - 相关：#1609（桌面层承载）、#1791（桌面组件 SDK，已关）、#1783（分级授权，已关） ## 源码现状（只读排查） - 外壳不是空白：`src/desktop/ui/windows/desktop-widgets/DesktopWidgetsApp.css:27-40` 的 `.desktop-widget-card` 固定带 `padding: 12px 14px`、`border-radius: 18px`、背景、边框、阴影和 `backdrop-filter`；最接近空白的是 `frameless` 材质（`:52-58`），仍留 `padding: 4px`，悬停时还会显示边框（`:60-63`）。插件只能通过 `chrome` 属性（`DesktopWidgetCard.tsx:88-92` 的 `materialToChrome`）**读到**当前材质，没法声明「我自己画，宿主别加外观」。 - 缩放只有一个右下角手柄：`DesktopWidgetCard.tsx:331-341` 渲染唯一的 `.desktop-widget-card__resize`（`DesktopWidgetsApp.css:176-192`，`cursor: nwse-resize`，悬停才显示），没有边和其他角的缩放。 - 卡片顶部还有宿主自带的工具条按钮（换屏 / 锁定 / 移除，`DesktopWidgetCard.tsx:~240-283`）。 ## 修复方向 - 在 `desktopMeta` 里加一个声明（如 `chrome: \"none\"`），声明后宿主不加内边距、背景、圆角、边框和悬停描边，`.desktop-widget-card__body` 铺满。 - 去掉右下角单个手柄，改成 8 向（4 边 + 4 角）的透明命中区，复用现有 `onBeginResize/onMoveResize/onEndResize`，加一个方向参数；受 `desktopMeta.resizable` 的最小/最大尺寸约束。 - 宿主工具条改成悬停或编辑模式才出现，不占插件的绘制区域。 - 悬浮窗和全局鼠标事件属于新能力，要和权限清单一起设计（逐项申请、用户批准）。 浮汐反馈 `FB-105` · 2026-12-10",
+      "url": "https://github.com/TixXin/Fuyu/issues/1882",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-09T15:15:37Z",
-      "updated_at": "2026-12-10T09:52:29Z",
+      "created_at": "2026-12-10T14:19:13Z",
+      "updated_at": "2026-12-11T11:00:00Z",
       "comments_count": 3,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6878477158",
-      "title": "Qualify classic factory sounds, project wavetables and samples",
-      "description": "Qualify the 766 Factory Sounds 2012 Singles in banks A–H that use the classic oscillators. Use blofeld-emu running original Desktop firmware 1.25 and drive both instruments with the same MIDI timelines. Then qualify the project-authored wavetable programs from `blofeld-src/sounds` with their catalogued user wavetables. Use the project library and focused input where needed to cover every oscillator type, including sample playback. - Compare notes across relevant registers and velocities, chords, release and sustain. Verify stored arpeggiators on programs that use them. Apply the common arpeggiator pattern to the other factory programs and compare step timing, accents, gates and held chords. - Compare the project-authored wavetable programs with exactly the same user tables and MIDI edits in both engines. Cover position modulation and table changes during held notes where the programs use them. - Compare the separate factory sample-based programs with the installed sample bank. Exercise all playable entries and their keyboard zones, including transposition, note-off, loop boundaries and one-shot endings where applicable. - Apply the per-program spectral, pitch, onset, attack and tail limits from #7 at the fixed comparison gain. Use appropriate band measurements for unpitched sounds. Investigate silent reference windows and retain a result for each program and diagnostic. - Keep firmware, Singles, wavetables, samples, recordings and private analysis in ignored local test inputs. Ship generic loading and synthesis code with synthetic test fixtures. Completion requires repeatable passes for the 766 selected factory programs, the project-authored wavetable programs and the applicable sample and oscillator diagnostics.",
-      "url": "https://github.com/Weichwolf/myws/issues/12",
+      "source_id": "6191607287",
+      "title": "Support camera/photo input from ZIM content (StreetZim offline photo search)",
+      "description": "**Is your feature request related to a problem? Please describe.** Interactive ZIMs should be able to request a camera photo or an existing image through standard web input mechanisms. StreetZim's offline sign/photo search is a concrete use case: photograph a street sign or shop front, read its text locally, and find the matching map place without leaving Kiwix or uploading the image. Source inspection of [Android main cad0397](https://github.com/kiwix/kiwix-android/tree/cad0397b8cb3bad56053416c7dbded1d1bbba435) found no `onShowFileChooser`, `onPermissionRequest`, or `onPermissionRequestCanceled` implementation in the installed [KiwixWebChromeClient](https://github.com/kiwix/kiwix-android/blob/cad0397b8cb3bad56053416c7dbded1d1bbba435/core/src/main/java/org/kiwix/kiwixmobile/core/main/KiwixWebChromeClient.kt#L24-L37) / [VideoEnabledWebChromeClient](https://github.com/kiwix/kiwix-android/blob/cad0397b8cb3bad56053416c7dbded1d1bbba435/core/src/main/java/org/kiwix/videowebview/VideoEnabledWebChromeClient.kt) chain. Android's inherited defaults cancel file requests and deny web permission requests. This is a source-informed feature request, not a reproduced device bug; a latest developer build was not run. **Describe the solution you would like** ### StreetZim compatibility: image file input first StreetZim photo search uses a standard ` `, deliberately without `capture`. A user gesture calls `file.click()`; the `change` handler reads `file.files[0]`. It does **not** use `getUserMedia`. The selected File is decoded using `URL.createObjectURL` and `Image`, drawn to a canvas at at most 1600 px on its longest side, then passed as pixels to the existing offline OCR worker. Text from a street sign or shop front is matched against the map search index. Return a normal readable image File to that workflow: no native OCR, reader-specific JavaScript bridge, or image upload is required. Use a StreetZim ZIM built with `--ocr`, containing its manifest, worker, WebAssembly runtime and models. Older ZIMs without those assets cannot exercise photo search. - [StreetZim photo-search feature (merged PR)](https://github.com/jasontitus/streetzim/pull/28) - [Photo-input and OCR integration](https://github.com/jasontitus/streetzim/blob/a8fb6f163798b858130c4e669a095605610feef1/resources/viewer/src/index/305-ocr-search.js) - [Input markup](https://github.com/jasontitus/streetzim/blob/a8fb6f163798b858130c4e669a095605610feef1/resources/viewer/src/index/020-body-markup.html) - [OCR docume",
+      "url": "https://github.com/kiwix/kiwix-android/issues/5255",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-08T18:46:10Z",
-      "updated_at": "2026-12-10T09:52:26Z",
-      "comments_count": 95,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6915362640",
-      "title": "A run report too long for one comment continues in more comments",
-      "description": "When the text of a run comment (`state.render_run`, posted by `progress._save`, `progress.show_command` and `progress.save_round`) would pass `TEXT_LIMIT`, the run comment keeps its heading, status link and run marker. Its text continues in further comments by NexKit's App, using `textutil.split_text`. Each says \"Run report, part k of n\" and links the run comment. Each starts with a hidden marker naming the run comment's id, so that later edits by `with_run`, `save_round` and `show_command` update, add or empty those comments instead of posting new ones. The run marker stays at the end of the run comment, where `find_run` and `run_comments` read it. Lists that are now bounded only to fit one comment, such as `_listed` with `LISTED_LIMIT` in `nexkit/report.py`, are no longer cut. Update `docs/how-it-works.md` and `docs/security.md#comments-and-markers` for run reports. Acceptance criteria: - A test reports a run whose text passes 150,000 characters. The run comment and its continuations are each within `TEXT_LIMIT` and together hold the text whole. - `find_run` still reads the run's marker from the first comment. - A test edits that run again with a shorter text and shows that the existing continuation comments are reused or emptied, not added to. Part 3 of #1375 from [its plan](https://github.com/phuongnse/nexkit/issues/1375#issuecomment-7579476008), which was too large for one session.",
-      "url": "https://github.com/phuongnse/nexkit/issues/1380",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-10T08:08:43Z",
-      "updated_at": "2026-12-10T09:52:22Z",
-      "comments_count": 4,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "5809359146",
-      "title": "tracking: DutchBay capability and assurance roadmap",
-      "description": "> **Engineering handover discovery (2026-12-03.1):** [canonical ENGINEERING bootstrap at #2074](https://github.com/arunakulat/dutchbay-epc-model/issues/2074#issuecomment-7375872260). Initialize against live governance, main, runtime, ownership and exact PRs before new work. Historical startup/status snapshots yield to the linked reconciliation; roadmap milestones and all HOLDs below remain unchanged. ## Purpose and source of truth This is the living index for the [11 October capability and assurance roadmap](https://github.com/arunakulat/dutchbay-epc-model/blob/50f0d905d4c2bebbed44bc7dc15bc6fed7e57a87/docs/CAPABILITY_AND_ASSURANCE_ROADMAP_2026-10-11.md), merged in #1348. It tracks work; it does not authorize a writer, change a model input or KPI, supersede an individual issue's acceptance gate, grant a release, or lift a HOLD. The linked specialist issues, exact PRs, source/evidence records, and repository rules remain the authority for each outcome. Initial baseline checked 2026-10-12 UTC: `origin/main` `50f0d905d4c2bebbed44bc7dc15bc6fed7e57a87`, product `15.6.1`. Reconciled 2026-11-19 UTC: `origin/main` `c9c11d14b8c8ebd84c8791c16bac0fa015a1f5d2`, product `15.27.0`. Reconciled 2026-11-21 UTC: `origin/main` `4cfed49102ecb3417986e2e7b8796b2ba0dc9440`, product `15.28.0`; since the 2026-11-19 reconciliation, #1800 (F2, `75542313`, the 15.28.0 bump) and #1802 (F2b, `4cfed491`) have landed. Reconciled 2026-11-21 05:30 UTC: `origin/main` `bec1515ec227cdf65140049d97118a44feed8da2`, product `15.28.0`; #1812 (W3-1 workbook foundation, partial; remainder and hold-wording gate under #1815) landed. The P0–P3 headings express roadmap sequencing, not a relabeling of linked issues. Since the roadmap's cutoff, #1343, #1345, #1349, #1350 and #1352 merged; #1344 and #1326 closed unmerged. #1346 was superseded by #1363, which merged 2026-10-24 with `bitarray` 3.12.3; its former blocked state is resolved. These are dependency/coordination outcomes, not completion of the capability milestones below. ## P0 — finance correctness, source evidence, audit control - [ ] **P0.1 — A3/A4 period and event semantics, F-03 preflight gate.** The F-03 rejection gate is complete in #1394 via merged PR #1437. The period/event-calendar implementation is tracked in #1395: event-calendar work (part b) landed in #1476 and period-aligned debt service/CFADS/DSCR (part c) in #1556; part (d), documenting A4 tax/LTCF allocation and allocated-versus-computed rows, landed in #1766 (`8ab6a35c`); #1395 it",
-      "url": "https://github.com/arunakulat/dutchbay-epc-model/issues/1353",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-10-12T06:27:45Z",
-      "updated_at": "2026-12-10T09:52:15Z",
-      "comments_count": 1822,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6794891494",
-      "title": "Feature Request: V-Notch Smart Control Hub (Liquid Glass Edition)",
-      "description": "I would like to propose a major feature for V-Notch: an integrated **Smart Control Hub** that transforms the notch into a fully interactive desktop control center. The concept combines the convenience of macOS Control Center, Dynamic Island, Windows Notification Center, and Apple's Liquid Glass design language. Instead of being limited to displaying information, V-Notch could become a centralized desktop hub for managing system settings, viewing notifications, checking weather, and accessing frequently used controls. ## 1. Smart Control Center Introduce an interactive Control Center accessible directly through the notch. ### System Controls - [x] Wi-Fi toggle and available network information. - [x] Bluetooth toggle and connected device management. - [x] Airplane Mode. - [x] Volume control with an interactive slider. - [x] Brightness control. - [x] Night Light toggle. - [x] Battery status and power information. - [x] Quick access to Windows Settings. ### Additional Possibilities - Customizable quick-action buttons. - Live system status indicators. - Expandable control sections. - Remembered user preferences. ## 2. Notification Center Create a dedicated notification panel accessible through the notch. ### Features - [ ] Real-time Windows notifications. - [ ] Application-specific notifications. - [ ] Interactive notification cards. - [ ] Notification history. - [ ] Clear individual notifications. - [ ] Clear all notifications. - [ ] Notification badges and unread indicators. - [ ] Smooth notification arrival and dismissal animations. ## 3. Integrated Weather Widget Add a weather section displaying real-time weather information. ### Features - [ ] Current temperature. - [ ] Weather conditions. - [ ] Automatic location detection. - [ ] Humidity. - [ ] Wind speed. - [ ] Feels-like temperature. - [ ] Weather forecast. - [ ] Dynamic weather icons. - [ ] Expandable detailed weather view. ## 4. Liquid Glass Design Language This should be one of the defining characteristics of the new feature. Introduce an Apple-inspired Liquid Glass visual experience throughout the Control Hub. ### Visual Elements - Translucent glass surfaces. - Advanced background blur. - Layered transparency. - Subtle reflections and highlights. - Dynamic lighting effects. - Depth and floating-layer effects. - Smooth rounded corners. - Glass-like notification cards. - Interactive hover and press effects. ### Animations - Fluid notch expansion and collapse. - Smooth morphing transitions. - Natural",
-      "url": "https://github.com/w0otdev/V-Notch/issues/80",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-04T15:02:18Z",
-      "updated_at": "2026-12-10T09:52:14Z",
+      "created_at": "2026-11-03T21:38:45Z",
+      "updated_at": "2026-12-11T10:59:49Z",
       "comments_count": 2,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6838372430",
-      "title": "Identify the monodromy denominators Gamma_Co,n,delta",
-      "description": "## Research objective Identify explicitly the monodromy denominator $\\Gamma_{\\mathrm{Co},n,\\delta}$ for every Coble boundary family and embedding datum. ## Source context The multiple-boundary slide in `writing/talks/2026-07 PCRM/pcrm_pres.tex`, lines 588–593, defines the degree-two subgroup $$ \\Gamma_{\\mathrm{Co},n,2} = \\operatorname{O}^{+}(T_{\\mathrm{Co},n,\\delta}) \\cap \\operatorname{im}\\!\\left( \\operatorname{Stab}_{\\Gamma_{\\mathrm{En},2}}(T_{\\mathrm{Co},n,\\delta}) \\longrightarrow \\operatorname{O}(T_{\\mathrm{Co},n,\\delta}) \\right), $$ but does not identify the requested groups $\\Gamma_{\\mathrm{Co},n,\\delta}$ explicitly. The one-boundary identifications in #779 and #780 do not settle the multiple-boundary families. The ample-polarized and boundary-null quasi-polarized geometric monodromy calculations in #673 are inputs; they do not identify the unpolarized denominator or every polarization type required here. State precisely what the subscript $\\delta$ indexes in $\\Gamma_{\\mathrm{Co},n,\\delta}$, keeping it distinct from the degree-two subscript in $\\Gamma_{\\mathrm{Co},n,2}$. Retain both eight-boundary parity types. ## Required result For every admissible $(n,\\delta)$, give an explicit arithmetic identification of $\\Gamma_{\\mathrm{Co},n,\\delta}$ as a subgroup of $\\operatorname{O}(T_{\\mathrm{Co},n,\\delta})$, with the lattice and embedding conventions fixed. Supply a finite generating set or an equivalently explicit arithmetic characterization, its discriminant-kernel or congruence conditions as applicable, and its action on the discriminant group. Prove that the identified subgroup is the monodromy denominator of the corresponding Coble period quotient and relate it to the stabilizer-image description used for the degree-two quotient. ## Acceptance Every family has an explicit, proved group identification, including both types at $n=8$. A definition solely as an unnamed stabilizer image, or the one-boundary answer alone, does not discharge this issue.",
-      "url": "https://github.com/dzackgarza/research/issues/907",
+      "source_id": "6930630120",
+      "title": "[Epic] Lean 4 Formal Verification Suite, Code-Connected Oracle & Tooling for Core FerroUI",
+      "description": "## Overview Implement a production-grade, code-connected **Lean 4 formal verification system (`FerroLean`)** across all core FerroUI subsystems — inspired by [Dashbit's Lynx / Elixir set-theoretic type verification](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types). ### Architecture Highlights - **Kernel-Checked Proofs (`Lean 4.14.0`, `--wfail`)**: Zero `sorry`, zero untrusted/compiler axioms, audited automatically via `ferroui-audit` (`Lean.collectAxioms`). - **Zero-Drift Source Contract Guard**: `formal/tools/check_contracts.py` extracts and checks production Rust constants, bitflags, priority formulas, and anchor contracts against Lean specs. - **Executable Lean 4 Oracle & Rust Differential Tests**: Compiled native `ferroui-oracle` binary cross-validated directly against live `ferroui-base` and `ferroui-view` Rust code. - **Real Bugs Found & Fixed**: 1. `ValueStore::reevaluate_effective_values` (`value_store.rs`) dropping underlying `LocalValue` when an animation frame is removed. 2. `Host::patch_list` (`mount.rs`) corrupting/dropping duplicate `Placed::Value` entries during reconciliation. - **Minimal CI Footprint**: Path-filtered Lean workflow + `formal/**` excluded from full Rust/Skia CI matrix. ### Sub-Tickets - [ ] #2147 — FerroLean (#2146): Lean 4 framework, kernel axiom auditor, law catalog, source-contract drift guard & minimal CI - [ ] #2148 — FerroLean (#2146): Formally verify Property System (`ValueStore`, `EffectiveValue`, `FramePriority`, inheritance) & fix animation-removal `LocalValue` loss - [ ] #2149 — FerroLean (#2146): Formally verify Layout & Panel Engines (`MinMax`, `MeasureHold`, `LayoutQueue`, `StackPanel`, `DockPanel`, `Grid`) - [ ] #2150 — FerroLean (#2146): Formally verify Data Binding, Reactive Signals (`reactive.rs`) & LIS Reconciler (`mount.rs`), and fix duplicate `Placed::Value` corruption - [ ] #2151 — FerroLean (#2146): Formally verify XAML/Markup, Styling (`Selector` lattice, `NthChild`, `ResourceDictionary`), Trees & Routed Events - [ ] #2152 — FerroLean (#2146): Executable Lean 4 NDJSON Oracle & Rust Differential Property Tests",
+      "url": "https://github.com/wieslawsoltes/FerroUI/issues/2146",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-07T04:48:57Z",
-      "updated_at": "2026-12-10T09:52:14Z",
-      "comments_count": 14,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6856701541",
-      "title": "SQL sweep: the Search migration file",
-      "description": "> *This was generated by AI.* ## Parent #202 ## What to build A SQL mutation sweep of the Search migration file: every mutant the SQL mutation script makes in the functions of the Search migration file (31 functions) is killed by a test or accepted with a reason. Follow ADR-0027 and the mutation testing page of the testing documents: - Work in your own worktree with its own target directory (#201). - Regenerate the coverage map, SQL functions included, before the sweep starts. - Run the SQL mutation script on each function in scope. - Kill every survivor with a test through the Store's public calls (ADR-0020), or accept it in the accepted-SQL file by function, operator and text, with its reason. A mutant that RLS makes equivalent, such as a repeated Tenant predicate, may be accepted. A survivor that crosses a Tenant boundary or exposes an erased value is killed. - Before writing a test for a survivor that looks like a real gap, run that one mutant against the whole crate. - Never commit a mutated migration file. A survivor that turns out to be a real bug gets its own issue. ## Acceptance criteria - [ ] The SQL mutation script reports no unaddressed survivors in the functions of the Search migration file (31 functions). - [ ] Each accepted SQL mutant has an entry naming the function, operator and text, with a reason. - [ ] No migration file changes, apart from fixes split into their own issues. - [ ] `cargo nextest run --workspace` passes. - [ ] The closing comment gives the script's final summary (killed, survived, unviable, accepted) per function and the number of tests added.",
-      "url": "https://github.com/matthew-a-gordon/gnomon-ai/issues/218",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-07T21:37:39Z",
-      "updated_at": "2026-12-10T09:52:12Z",
+      "created_at": "2026-12-10T21:15:11Z",
+      "updated_at": "2026-12-11T10:59:48Z",
       "comments_count": 2,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6898811047",
-      "title": "Rebuild the Task editor from its Approved page",
-      "description": "## Parent Spec: Morrow UI overhaul, from the approved design to the app (#135) ## What to build Rebuild the Task editor from its Approved page on the canvas's Tasks page, using the kit-drawn date and time pickers, the multi-line text box for notes, Subtask rows, and the Toast with inline \"Not saved, Try again\" when a save fails. ## Acceptance criteria - [ ] Its page on the Morrow · Screens canvas (https://claude.ai/artifact/2k8ahPbJqqGNuhDr3hjMfX) is Approved and listed in `docs/design/screens.md` before work starts. - [ ] The Task editor matches its Approved page at every size it shows, in both themes and in Arabic. - [ ] Due dates and times are picked with the kit's pickers on web and Android. - [ ] The existing Tasks Playwright spec passes; new screenshots are committed and an axe scan passes.",
-      "url": "https://github.com/Gharib89/personal-life-hub/issues/147",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-09T15:15:49Z",
-      "updated_at": "2026-12-10T09:52:12Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6856700034",
-      "title": "SQL sweep: the reads and writes migration file, first half",
-      "description": "> *This was generated by AI.* ## Parent #202 ## What to build A SQL mutation sweep of the first half of the reads and writes migration file: every mutant the SQL mutation script makes in the first 38 functions of the reads and writes migration file, in file order is killed by a test or accepted with a reason. Follow ADR-0027 and the mutation testing page of the testing documents: - Work in your own worktree with its own target directory (#201). - Regenerate the coverage map, SQL functions included, before the sweep starts. - Run the SQL mutation script on each function in scope. - Kill every survivor with a test through the Store's public calls (ADR-0020), or accept it in the accepted-SQL file by function, operator and text, with its reason. A mutant that RLS makes equivalent, such as a repeated Tenant predicate, may be accepted. A survivor that crosses a Tenant boundary or exposes an erased value is killed. - Before writing a test for a survivor that looks like a real gap, run that one mutant against the whole crate. - Never commit a mutated migration file. A survivor that turns out to be a real bug gets its own issue. ## Acceptance criteria - [ ] The SQL mutation script reports no unaddressed survivors in the first 38 functions of the reads and writes migration file, in file order. - [ ] Each accepted SQL mutant has an entry naming the function, operator and text, with a reason. - [ ] No migration file changes, apart from fixes split into their own issues. - [ ] `cargo nextest run --workspace` passes. - [ ] The closing comment gives the script's final summary (killed, survived, unviable, accepted) per function and the number of tests added.",
-      "url": "https://github.com/matthew-a-gordon/gnomon-ai/issues/216",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-07T21:37:33Z",
-      "updated_at": "2026-12-10T09:52:11Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "5499273053",
-      "title": "Windsteer: lift and header readout from Advanced Wind's wind-shift path",
-      "description": "An upstream Kip user asks for a lift/header readout: once the boat has sailed the same tack for a while, compare the current wind against an averaged reference and say whether the boat is lifted or headed, and by how much. Source: [mxtommy/Kip issue 1060, comment of 2026-08-11](https://github.com/mxtommy/Kip/issues/1060#issuecomment-5258096909), point 6. Requested display shape: `LIFT +4°` or `HEADER -6°`. ## Decision: Skip displays the shift, it does not compute it Per [the comment from the Advanced Wind author](https://github.com/halos-org/skip/issues/626#issuecomment-7566540868), wind-shift detection stays out of Skip. The [Advanced Wind](https://github.com/Asw1n/advancedwind) plugin, with its wind-shift step enabled (`detectWindShift`, off by default), publishes at 1 Hz: - `environment.wind.directionTrue.trend.fast`: fast moving average of ground wind direction - `environment.wind.directionTrue.trend.slow`: slow moving average, the reference - `environment.wind.directionTrue.trend.shift`: `fast − slow`, wrapped to −π..π rad. Positive means the wind has veered (clockwise). The user sets the smoothing type and time span of both averages in Advanced Wind. This settles the earlier open questions: the reference is wind direction, not heading; the window is Advanced Wind's slow average, not `windSectorWindowSeconds`; and no settled-tack detection or reset is needed, because a wind-direction average does not change when the boat tacks. ## Scope Windsteer (`src/app/widgets/widget-windsteer/`) gains a lift/header readout. 1. A new path slot for the shift, defaulting to `self.environment.wind.directionTrue.trend.shift`, configurable so another source of a signed shift angle can be used. 2. Tack-relative value: `lift = shift × sign(TWA)`, with TWA from the existing `trueWindAngle` slot (positive to starboard). Positive is shown as `LIFT +n°`, negative as `HEADER −n°`. Starboard tack plus a veer gives a lift; port tack plus a veer gives a header. 3. Downwind uses the same formula: `LIFT` means the wind has moved aft relative to the boat on either point of sail. The readout does not flip its label downwind; whether that calls for a tack or a gybe is the sailor's reading. 4. An enable toggle in the widget options, off by default, like `driftEnable`. The readout is optional; Advanced Wind is not a dependency of Skip, and users who never enable the readout see no mention of it. - Options panel: while the toggle is on and the shift path has no value, show a hint next t",
-      "url": "https://github.com/halos-org/skip/issues/626",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-09-18T11:58:26Z",
-      "updated_at": "2026-12-10T09:52:10Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -183,8 +209,20 @@
       "url": "https://news.ycombinator.com/item?id=50820868",
       "source_name": "Ask HN",
       "created_at": "2026-12-09T10:29:58+00:00",
-      "comments_count": 227,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 243,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50848919",
+      "title": "Ask HN: Should companies pay for their developers' AI token costs?",
+      "description": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?",
+      "url": "https://news.ycombinator.com/item?id=50848919",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-11T05:18:36+00:00",
+      "comments_count": 13,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -195,8 +233,20 @@
       "url": "https://news.ycombinator.com/item?id=50797973",
       "source_name": "Ask HN",
       "created_at": "2026-12-07T17:37:36+00:00",
-      "comments_count": 907,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 916,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50849389",
+      "title": "Ask HN: Safest file encryption tool for Linux CLI",
+      "description": "Hi folks, Like many of you, we've been following the news around AI-driven encryption vulnerabilities. We have a server where we store some database dumps for long-term archival purposes. We currently zip and encrypt these dump files using 7z with its built-in AES-256 algorithm. We're wondering if a) AES-256 is still regarded as reasonably safe, and b) whether there is a better cli command alternative we could use via our bash script. For what it's worth, we're not worried about nation-state attacks. That said, we'd like to have good safety measures in place to a mitigate against a hacker with AI somehow getting access to the files. Also, speed is not an issue - the encryption doesn't have to be fast. Thanks :)",
+      "url": "https://news.ycombinator.com/item?id=50849389",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-11T06:28:50+00:00",
+      "comments_count": 3,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -207,8 +257,8 @@
       "url": "https://news.ycombinator.com/item?id=50808749",
       "source_name": "Ask HN",
       "created_at": "2026-12-08T14:25:02+00:00",
-      "comments_count": 630,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 647,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -219,8 +269,20 @@
       "url": "https://news.ycombinator.com/item?id=50796504",
       "source_name": "Ask HN",
       "created_at": "2026-12-07T15:39:06+00:00",
-      "comments_count": 446,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 448,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50848785",
+      "title": "Ask HN: Feeling impostor syndrome as an agent-era software engineer?",
+      "description": "I've been writing code for well over a decade, and been a software engineer at a major tech company for nearly a decade now, too. And I always felt like I was pretty decent at my job. I knew the system inside and out. But lately, in our current era of AI agents, I feel that my expectations have grown so much and things have started to move so fast that I don't really know how the code base truly works anymore. It's really stressful because I'm losing my ability to evaluate what output is good and what output is bad. Being put in charge of projects where you're held accountable for things that go bad, and yet you can't even really tell if you're shipping a bad change yourself, is extremely stressful. I don't know if maybe my agent pipelines aren't robust enough or something. I don't know what it is, but I'm certainly feeling a lot more stressed than I have for the rest of my career.",
+      "url": "https://news.ycombinator.com/item?id=50848785",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-11T05:00:14+00:00",
+      "comments_count": 9,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -231,8 +293,20 @@
       "url": "https://news.ycombinator.com/item?id=50795410",
       "source_name": "Ask HN",
       "created_at": "2026-12-07T14:06:55+00:00",
-      "comments_count": 173,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 176,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50839323",
+      "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
+      "description": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?",
+      "url": "https://news.ycombinator.com/item?id=50839323",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-10T15:17:24+00:00",
+      "comments_count": 34,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -243,8 +317,8 @@
       "url": "https://news.ycombinator.com/item?id=50808369",
       "source_name": "Ask HN",
       "created_at": "2026-12-08T13:59:44+00:00",
-      "comments_count": 134,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 137,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -255,8 +329,20 @@
       "url": "https://news.ycombinator.com/item?id=50807868",
       "source_name": "Ask HN",
       "created_at": "2026-12-08T13:19:56+00:00",
-      "comments_count": 36,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 37,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50843208",
+      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+      "description": "I feel like as we keep climbing the meta layer ladder we start needing agents to manage agents on agents. But do today’s models excel at predicting the results, and outcomes from managing other models over long horizons. I’ve tried these workflows in Claude Code but I feel Opus 5.5 struggles to get predictable results from delegating to multiple other sessions. Could this be an RL issue and a lack of theory of mind of the other models in multiplayer work environments. Should benchmarks be targeting this specific skill set more and more in the future?",
+      "url": "https://news.ycombinator.com/item?id=50843208",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-10T19:42:45+00:00",
+      "comments_count": 0,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -267,32 +353,8 @@
       "url": "https://news.ycombinator.com/item?id=50826155",
       "source_name": "Ask HN",
       "created_at": "2026-12-09T18:07:15+00:00",
-      "comments_count": 49,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50821360",
-      "title": "Ask HN: How would you verify a developer's skills in the age of AI?",
-      "description": "I built and currently run a job platform, and one problem I'm trying to solve is technical skill verification. Good developers are struggling to find jobs, while employers are overwhelmed with spam applications. Coding tests are easy to pass with AI, and technical interviews are expensive and time-consuming. Is there a better way for developers to prove their skills and experience without repeating technical assessments for every company? Curious to hear from both developers and hiring managers.",
-      "url": "https://news.ycombinator.com/item?id=50821360",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-09T11:35:32+00:00",
-      "comments_count": 11,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50815622",
-      "title": "Ask HN: Why does LinkedIn have games?",
-      "description": "Why does LinkedIn have games? It seems incredibly stupid. Who ever says: > \"I want to go play a game... so I think I'll head over to LinkedIn and click virals that let my colleagues know that's what I'm doing!\" How is it good for the platform in any way? I just want a professional network. I'm fine with the soulless bizdev posts, and associated phone notifications. But the games notifs are pure insult.",
-      "url": "https://news.ycombinator.com/item?id=50815622",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-08T22:31:42+00:00",
-      "comments_count": 13,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "comments_count": 50,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
@@ -304,55 +366,19 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-07T15:10:53+00:00",
       "comments_count": 27,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "ask_hn",
-      "source_id": "50812281",
-      "title": "Ask HN: Losing hope of being employed again – is this our future now?",
-      "description": "Hello HN! I'm a software dev with 10 years exp in backend, data applications. I've worked at small to large orgs, most recently 5 years in a top-5 Canadian companies in analytics, where I was promoted to senior. I consider myself a good dev, good with communication, lacking a bit on being able to predict time I will take to complete things. Blockers can overwhelm me and I can take some time fighting them before realizing I should ask for help. But I'm receptive to check-ins, and I usually find ways out. I got laid off amidst a period of stress in the team, when LLM-generated code was not still kosher but was being written by some. My ability to understand and contribute code without jumping on the LLM train was stressed, and I think it contributed to being let go. It's been over 8 months now - I've taken time off to heal from burnout, got on anti-depressants and regular ADHD meds. I've applied for more than 300 jobs so far. I've applied to several through referrals, like Amazon and Microsoft, that look like they are hiring still. I've applied to smaller companies locally. I get almost no first calls - two in the last four months. Both interviews I got deep into, but didn't get picked due to having less specific experience than the others. I have shown work adjacent to my experience in the last few months. I have gotten fluent in my LLM-based workflow, using opencode/pi, issue tracking, quick short iterations, and staying in the loop with the code. I can't just conjure up a big data project to work on in my own time. So I don't know how else I could embellish my time off other than \"applying for jobs\". The pace of rejections is defeating me. Are folks still hiring? Am I just struggling to stand out in the midst of 600 applications? (that's the stat I got in one of the rejections from a large company) The upcoming holidays make me feel like I'm staring into the abyss. I just wanted to get this out, fellow devs. Thank you for hearing me out!",
-      "url": "https://news.ycombinator.com/item?id=50812281",
+      "source_id": "50815622",
+      "title": "Ask HN: Why does LinkedIn have games?",
+      "description": "Why does LinkedIn have games? It seems incredibly stupid. Who ever says: > \"I want to go play a game... so I think I'll head over to LinkedIn and click virals that let my colleagues know that's what I'm doing!\" How is it good for the platform in any way? I just want a professional network. I'm fine with the soulless bizdev posts, and associated phone notifications. But the games notifs are pure insult.",
+      "url": "https://news.ycombinator.com/item?id=50815622",
       "source_name": "Ask HN",
-      "created_at": "2026-12-08T18:27:23+00:00",
-      "comments_count": 12,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50810446",
-      "title": "Ask HN: Will AI lead to a redesign of programming languages and compilers?",
-      "description": "If AI has changed programming forever, why haven't we or it rewritten or redesigned the source language and compiler around this ? Or is that what reinforcement learning will be, aka, AI saying look folks, here's the best way to write and run software now ?",
-      "url": "https://news.ycombinator.com/item?id=50810446",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-08T16:27:12+00:00",
-      "comments_count": 4,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50814983",
-      "title": "Ask HN: Have you given up on privacy to use AI?",
-      "description": "Hi everyone. First of all, I am not a full-time or professional developer. I use AI quite a lot for research, features like ChatGPT dots for daily website checking for job offers/deals, general chat, and the like. I also use it to vibe code small utilities I sometimes want/need for personal projects. I am from a European country and don't earn a lot of money, so buying a 5k machine to run my own private AI/agents is out of the question. As I've come to learn more and more about the lack of privacy with AI, I've become more wary of what info I give it. For example, the other day I gave ChatGPT my body composition, height, weight, food preferences, and so on, so that it could create a script that pulls all items from the supermarket I shop at every week and creates a weekly diet that is completely different from the one from the week before. Is this too much info to give a tool like ChatGPT when it could be tied to my real name (as I pay for ChatGPT Plus and they have my personal billing info)? How are you guys approaching this? The thing is, I've tried alternative privacy-focused AIs and they are simply not good enough. For example, I tried Proton's Lumo AI and it gave me responses that were simply not as good, or it started speaking to me in German for no reason. I tried DuckDuckGo's AI offering, and the lack of scheduled prompts made it a non-starter for me. I feel conflicted. On the one hand, I am concerned about my own privacy. On the other hand, I don't know. I've always mainly used Google services, and Google has never really been private, so to a degree I do not care about privacy as long as the selling of my data doesn't affect me personally, so to speak. What are you guys who cannot afford expensive machines doing? Have you given up on privacy just to keep using the latest tools? Are you juggling several AI tools depending on how sensitive your queries are?",
-      "url": "https://news.ycombinator.com/item?id=50814983",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-08T21:38:23+00:00",
-      "comments_count": 10,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50773852",
-      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
-      "description": "I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out. It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It's the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up! It seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of. So I filed a ticket in a different tenant admin account that I am lucky enough to have, and I was finally contacted by a MS support technician in India about 12 hours later. His only job seemed to be to spend 30 minutes acknowledging that my ticket was legitimate, and then turned me over to the \"Data Protection Team\". More than 24 hours after that I was contacted by somebody from said Team, who spent another 30 mins authenticating me and trying to restore my access, but it turned out reasons he himself did not understand that he was unable to do so and that this would be turned over to some other department. Another 24 hours have passed and I have yet to be contacted since. Does anybody have a way to reach a human at Microsoft directly to fix this problem? To the many Microsoft engineers/employees who frequent this forum: why are you guys doing this to your customers?",
-      "url": "https://news.ycombinator.com/item?id=50773852",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-05T14:21:32+00:00",
-      "comments_count": 37,
-      "collected_at": "2026-12-10T09:52:39.431452+00:00"
+      "created_at": "2026-12-08T22:31:42+00:00",
+      "comments_count": 14,
+      "collected_at": "2026-12-11T11:00:37.203845+00:00"
     }
   ]
 }
