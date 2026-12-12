@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:00:37.203845+00:00",
+  "updated_at": "2026-12-12T11:19:58.464834+00:00",
   "sources": {
     "github_issues": "ok",
     "ask_hn": "ok"
@@ -8,106 +8,15 @@
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6520030873",
-      "title": "[Feature]: Agent tool to mark agent chats as read",
-      "description": "### Type of request New feature ### Problem With many routine-driven agents, every run leaves an unread badge in each agent's chat, even with notifications off. A coordinator agent already reads and summarizes that output for the user, but cannot clear the badges, so the user must click 'mark all as read' manually every day. ### Proposed behavior Let an agent mark other agents' chats as read (like the existing 'mark all as read' button), so a coordinator agent can clear unread badges after it has read and summarized its team's output. ### Platform Windows ### Installation source Other ### OpenBot version 0.75.0 ### Operating system and hardware Windows 10.0.26200 (x64) ### Agent runs on Desktop app ### Providers Claude (Claude Code) ### Provider CLI version 2.1.329 ### Model claude-opus-5-5 ### Reasoning effort medium --- Sent from the OpenBot app. An agent wrote this text, and the user approved it before it was sent.",
-      "url": "https://github.com/nightly-labs/openbot/issues/13788",
+      "source_id": "6620463524",
+      "title": "Improve Categories look and feel.",
+      "description": "![image](https://github.com/user-attachments/assets/21c9f51c-ede8-4347-b202-c9f65d12f868) Current display is very sober... we should do better. We need at least an icon for each category. This should be hardcoded for the moment, once validated, we would extend the API backend to deliver this. Before any implementation, a mockup should be proposed.",
+      "url": "https://github.com/kiwix/kiwix-apple/issues/1855",
       "source_name": "GitHub Issues",
-      "created_at": "2026-11-20T21:33:09Z",
-      "updated_at": "2026-12-11T11:00:32Z",
-      "comments_count": 11,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6796521848",
-      "title": "[Proposal] Expand FlatPark's SDK Extension Ecosystem",
-      "description": "Hi everyone. **TL;DR:** This proposal aims to enable a more complete, modular, and sandbox-native development environment for IDEs and AI coding agents. By expanding FlatPark's SDK extension ecosystem, users could easily add CLI tools and language toolchains to their preferred applications without relying on host command forwarding or requiring changes to individual application packages' manifests. With the recent improvements to shared SDK extension support in FlatPark #1696 #1774, I think there is an opportunity to introduce more SDK extensions that are currently unavailable on Flathub. I have already submitted a [fish SDK extension PR](https://github.com/flatpark/flatpark/pull/1816) as a first step. Other potential candidates include: - GitHub CLI (gh) - GitLab CLI (glab) - uv - fzf - just - Bun - Julia - ... Most of these provide prebuilt Linux binaries, making them suitable for FlatPark's extra-data distribution model with relatively low packaging overhead. ### Why SDK extensions? While FlatPark already supports bundling dependencies through extra-data, those dependencies are generally chosen by the packager. SDK extensions give users the freedom to independently install and enable the tools they need across compatible IDEs and AI coding agents, reducing duplication and avoiding unnecessary changes to individual application manifests. ### Complementing Flathub The intention is to complement Flathub, not duplicate its existing SDK extensions. Toolchains already provided by Flathub, such as LLVM/Clang, Rust, Go, Node.js, OpenJDK, .NET, Mono, Zig, Swift, PHP, TypeScript, Vala, OCaml, Haskell, D (DMD/LDC), Ada (GNAT), Free Pascal, MinGW-w64, Bazel, and TeX Live, would not be repackaged. Instead, the focus would be on filling gaps in the existing Flatpak ecosystem while allowing users to combine SDK extensions from both repositories. ### Relationship with flatpark-spawn This proposal is complementary to flatpark-spawn, not a replacement for it. - **flatpark-spawn** provides deeper host integration and allows users to reuse existing host toolchains without installing additional extensions. - **SDK extensions** provide sandbox-native development tools with stronger isolation and potential security benefits, without requiring host command forwarding. Both approaches serve different use cases and give users more control over their development environments. ### Community feedback @jing2uo @diogopessoa @francoism90 @ajithakdev @Aman9das @fatmalama Apologies for ",
-      "url": "https://github.com/flatpark/flatpark/issues/1817",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-04T16:27:38Z",
-      "updated_at": "2026-12-11T11:00:29Z",
-      "comments_count": 16,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6682776281",
-      "title": "quality pass: review and refactor all specter scripts and code for sustainable, understandable code",
-      "description": "Maintainer, 2026-11-29: 'once all your current tasks are complete please stop and do a review of all your scripts and code so far. iterate to write good code with best practices in mind. that is also part of self improvement and healing. sustainable and understandable code is the goal. agents build on quality of code and if its shitty shitty is how you are going to keep working'. ## When Right after the work now in flight lands (#108, #103 with its trial run, #105, #107). No new feature work starts before this pass. ## Scope Every script and module: `kit/scripts/*.py`, `orchestrator/*.py` and its prompts, `install.sh`, `tests/*.sh`, `tests/*.py`, `orchestrator/selftest.sh`, `.githooks/`, and the example scripts. ## How - [ ] A whole-repo audit (the ponytail-audit skill, plus a fresh Opus reader per area): bugs, security, load, untested risky code, slow paths, and what to delete, merge or split. Ranked. - [ ] Readability for the next agent: module seams, one job per file, clear names, no dead code, duplicated helpers merged (for example the env and kill helpers shared by specter_run.py and task.py), and comments only where the why is not visible. `task.py` and `specter_run.py` grew fast over many fix rounds, so look hardest there. - [ ] Tests: each selftest section readable and independent; no test that passes when its target file is missing; one way to run one case. - [ ] Iterate: fix in small PRs by area, each reviewed and gated, until a second audit finds no important issues. - [ ] Lessons into the kit: every recurring problem the audit finds becomes a check or a rule (self-healing), not just a fix. ## Done when A second audit (fresh context) reports no critical or important findings, and every `shortcut:` comment still names a real limit and an upgrade trigger (`ponytail-debt` ledger). ## Checks and rules from retro 1 (docs/retro/ledger.md) - [ ] **Code-size budget lint:** a kit check that fails when a source file grows past its budget (pain 6: fix rounds pile code into task.py and selftest.sh). - [ ] **`VAR=x func` lint:** flag a var assignment that prefixes a shell function call under POSIX sh, where the var leaks into the caller (pain 7, hit twice). - [ ] **Stacked PRs:** add working rule 5 (rebase a stacked PR onto main before merging its base; `--delete-branch` closes it) to `kit/playbooks/parallel.md` during the Markdown review (pain 8).",
-      "url": "https://github.com/natsaros7/specter/issues/110",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-11-29T18:57:20Z",
-      "updated_at": "2026-12-11T11:00:26Z",
-      "comments_count": 19,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6942466151",
-      "title": "Epic: 2.0.0 Software Factory requirements hand-over",
-      "description": "## Problem and outcome Make reviewed requirements the default hand-over unit for Frontier Envisioning 2.0.0, independent of optional repository bootstrap. Rename the optional Preview skill and receiving template to `frontier-software-factory`, use generic English SDLC vocabulary, and separate envisioning decisions from read-only reported engineering status. ## Area Blueprint HTML, solution-design documents, agent identity, packaging/install and engineering. Customer-neutral examples use only Caldova Industrial AG. No application generation or live repository/tenant operations are included. ## Acceptance criteria - [ ] P1-P11 in the linked design are implemented through bounded, separately reviewed work packages. - [ ] Requirements Packages use RP-YYYY-nnn and one Domain/hand-over scope, retain source identities and have exactly one primary accountable proposed Work Package per in-scope AC. - [ ] Capability Baselines bind reported status to exact revisions/evidence; notes and exports cannot assert engineering completion or actual delivery. - [ ] One naming profile supplies identity naming, environments and scoped terminology checks; phases are not agents. - [ ] Explicit legacy migration preserves originals/history; template bootstrap remains separately requested and requires a compatible immutable source pin. - [ ] Existing path, privacy, sharing, deterministic-output and failure-safety hardening remains; installed-package tests and quality/browser gates provide actual evidence. ## Source and evidence Maintainer-led design discussion, 11 December 2026. Generic product requirements only; no source review, transcript, real customer names, quotations or engagement details are attached. The maintainer subsequently requested: \"okay commit and push, afterwards please start with sub agent driven implementation\". This approves publication of the presented anonymised design; it does not evidence approval of a not-yet-written implementation plan or change a readiness/approval label. ## Governing work package - Idea: `docs/ideas/2026-12-11-software-factory-2.md` - Design: `docs/specs/2026-12-11-software-factory-2-design.md` - Exact plan and sprint: being prepared; will be linked after publication. - Accountable repository owner: @urruegg. - Product target: 2.0.0; no milestone exists or is invented. - Planning epic only: not Ready. Human written-plan approval/readiness, template rename/receiver coordination and baseline verification remain explicit gates. Human-only la",
-      "url": "https://github.com/urruegg/frontier-envisioning/issues/119",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-11T10:30:30Z",
-      "updated_at": "2026-12-11T11:00:24Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6681825420",
-      "title": "Training set: bring the 8 L2/L3 programs of example-health-apis up to L4",
-      "description": "**Owner direction 2026-11-29:** bring the training programs stuck at L2 and L3 up to L4 (every net branch run), so the training set is uniform. Today (`progress.md`, 2026-11-29): 8 of the 158 training programs sit below L4 and are not blocked for a non-translator reason. All 8 are in `example-health-apis` (blind 1, #8073): - [ ] L3 (every paragraph run, branches missing): HCATDB01, HCAZERRS, HCIMDB01, HCMAPL01 - [ ] L2 (same output, paragraphs missing): HCM1PL01, HCMRESTW, HCPRESTW, HCTRESTW - [ ] Re-read `docs/language_status/evidence_report/example-health-apis/report.json` after each program and record the L4 count here. Rules: cases are written against the IBM-documented behaviour and the GnuCOBOL oracle, not against the port's output; a branch outcome that cannot happen is netted only with a reviewed, cited reason (the L4 \"net of reviewed outcomes\" rule); a case that exposes a port/oracle disagreement is a det bug: file it (priority: high). Blind-1 rules apply: first-contact numbers stay as measured and these later cases are counted apart (owner amendment, blind 1). One program or one small family per PR. Not in scope: the 4 programs held at L0 for non-translator reasons (#5866, #5106, #8073 HCP1BU01).",
-      "url": "https://github.com/squid-protocol/gitgalaxy/issues/9631",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-11-29T17:28:07Z",
-      "updated_at": "2026-12-11T11:00:24Z",
-      "comments_count": 43,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6682198839",
-      "title": "factory: memory in the issue tracker and self-improvement, for specter and every repo it runs on",
-      "description": "Maintainer's requirement (2026-11-29): the factory improves itself. Its memory and context live in the issue tracker, in specter and wherever it is used, so any new session continues without the maintainer explaining much. ## Today - specter: there is a pinned rolling resume issue (#76), one issue per spec task, and the `▶ Resume here` block in tasks.md. AGENTS.md routes \"continue\" to them. - kit (other repos): `next-task.md` reads the Resume block and the pinned plan issue *if the project has a tracker*. No rule says to log decisions in issues. There is no Gitea path. - orchestrator: design.md already plans a plan-issue comment, claims, escalation labels and follow-up issues for slice 2. ## To build (spec it as a feature) - [ ] Kit playbook `memory.md`. The tracker is the memory: one rolling pinned resume issue whose body is rewritten each session, one issue per task, and every decision, probe and status change logged as a comment in the same session. A session starts by reading them. It works with GitHub (`gh`) and Gitea (API or `tea`). GO and setup offer it. - [ ] A resume check script, to be a gate: it fails when the pinned issue is older than the last merge on main, or names a closed issue as in flight. - [ ] A resume eval: a fresh session with only \"continue\". Score whether its first action matches the true next step, with no explanation given. - [ ] Self-improvement: the factory takes tasks from specter's own backlog. R3 runs on specter itself before other projects. The Learn step from #99 turns repeated review findings into kit checks. - [ ] The orchestrator keeps its state in issues (slice 2): it claims, comments the plan, labels escalations and opens follow-ups, as its bot identity. Related: #99 (Learn step, triggers), #76 (the pinned resume issue).",
-      "url": "https://github.com/natsaros7/specter/issues/100",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-11-29T18:02:55Z",
-      "updated_at": "2026-12-11T11:00:23Z",
-      "comments_count": 5,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6934179788",
-      "title": "The map in his hands: what #1280's reviews left (hands up close, the unfolding, stowing each weapon)",
-      "description": "Left over from #1280 (the village's map opened in the hero's own hands through his eyes), as its adversarial reviews gave it (pictures only, a fresh reviewer each round). The hold itself passes: nothing through the paper, no hand floating, no forearm across the sheet. What follows was said plainly in the PR and not fixed. The hands' sculpt from #240 has its own list in #241. Look at each with `npm run lab -- ui --states villageMapHeld,villageMapSwap --class warrior|mage|ranger` (its pictures land in `tools/lab/out/ui/`); the notes are `docs/agents/village-map.md`. ## The hands seen this close Every round of the review failed every hero on the hand models themselves, now most of what the player sees while the map is open: - [ ] **The hand behind the thumb reads as a mitten** on every hero, and the thumbs as too stout (\"sausage thumbs\"); on the mage and the ranger the thumb lying level across the sheet \"reads as a pointing finger\". - [ ] **The warrior's wrap**: \"hard angular V-shaped gaps of skin\" at the wrist (frames 52 to 58 of the map's coming), \"a thin black seam line across the left bracer\" (frame 61), his nails still \"stickers\". - [ ] **The ranger's glove cuffs** \"break into jagged spikes and dark notches at the wrist... with the hand bent about 45 degrees to the forearm\" (frames 55 to 64). - [ ] Pinholes at the thumb's fold on some frames. ## The unfolding - [ ] **The ranger's left elbow swings out ahead of his right**: \"the left forearm swings from straight down to near-horizontal in one step (roughly 60 degrees), while the right waits... reads as a snap of the left elbow; it does not come back\" (frames 52 to 55; the right follows at 55 to 58). `HOLD.keep` and `HOLD.firm` in `src/entities/heldMap.ts` set when each elbow's own place starts to weigh; `villageMapSwap` reads his arms over the sheet every frame and would hold a change. - [ ] **The mage's and the ranger's forearms run flat along the frame's bottom corners** once drawn apart, \"elbows winged wide... the warrior's steeper forearms look more natural\". - [ ] The mage's arms are over the sheet 2.2% of the frame for two frames as his hands turn (1.7% is his thumbs and the heels of his hands bringing the packet up): within the check's limit, still a small sway. ## What he held, put away and taken up - [ ] **A stow of its own for each weapon**: the bow canted flat toward his hip, the staff grounded or tucked, the greataxe let fall beside his leg. Today each goes down the same way, its head leading;",
-      "url": "https://github.com/VictorZakharov/last-stand/issues/1336",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-11T01:03:37Z",
-      "updated_at": "2026-12-11T11:00:18Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6941654099",
-      "title": "feat(screen): every screen box fits, looks polished, and has header chips",
-      "description": "From the product owner's review of the S1 tournament dry run (2026-12-11) and three mockup rounds the PO accepted on the decisions page. Frames and specs: `~/handover/plans/s1-redesign/` on the lead VM (`png/` frames; `FINAL.md` names the current frame for each item; `notes.md`, `r2-notes.md` for motion and holds; `r2-style.md` the style spec). Decisions: `~/handover/plans/decisions-2026-12-11-redesign.md` and `decisions-2026-12-10.md` (S1 screen rules). One of three tickets, built in order. From the product owner's review of the S1 tournament dry run: text was cut, lists overflowed, and the look was flatter than the redesign frames. These rules hold for **every** screen widget and theme, not only the tournament. ### Do - **Fit rules, one engine for every widget.** The box measures itself on every change and runs, in order: grow (short content gets bigger rows, art, extra facts) → scale to the floor (33 px at 1920 wide; widgets.md) → condense (columns; drop avatars and second lines first) → pages (at most 3, 8 s each, page dots; a slow scroll only for feeds) → \"+N more\" on the last page. Text is never cut. A nick that is still too wide at the floor ends in \"…\" (test with a 32-character nick). Headings and game names shrink to their own floor and never wrap mid-word. Same rules on Dashboard, Pulse, a rail and the full zone. Frame: `r2-01-rules-b-fit-cascade`. - **Box merge on Dashboard.** A list that needs more than half a column takes the full column (the two stacked boxes merge); a short list grows instead. Frame: `01-rules-c-box-merge`. - **One run-of-show box** replaces \"The coming hours\" and \"Coming next\": page \"Next\" (the next item big with its countdown, then a short day schedule, 12 s) and page \"Hours\" (the timeline with the now line, 10 s). Frames: `10a`, `10b`. - **Playing now.** One row per game on its art: name, count with the trend marker, two facts, letter avatars and the first two nicks; sorted by players; rows shrink to their floor (112 px hero, 92 px small box), then one \"+N more games · M playing\" line. Frames: `r3-10a`, `r2-10b/c/d`. - **Header chips.** The header's top right carries up to 2 schedule chips (food orders and similar timed items) beside the date and time, nearest first, turning every 8 s, never covering the clock. - **The trend marker component** (`r3-trend-marker`, spec in `r2-style.md`): drawn as a shape, centred in the text's cap band, sized from the text, optional count; green up, red down with a soft glow; **nothing** w",
-      "url": "https://github.com/Tammilanit/canccuplatform-next/issues/1088",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-11T09:43:50Z",
-      "updated_at": "2026-12-11T11:00:18Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "created_at": "2026-11-26T05:51:16Z",
+      "updated_at": "2026-12-12T11:19:52Z",
+      "comments_count": 15,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -118,87 +27,214 @@
       "url": "https://github.com/exusiai-team/i/issues/10",
       "source_name": "GitHub Issues",
       "created_at": "2026-10-08T14:33:25Z",
-      "updated_at": "2026-12-11T11:00:09Z",
+      "updated_at": "2026-12-12T11:19:49Z",
       "comments_count": 19,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6437891508",
-      "title": "[Feature]: Durable private sessions (incognito's cross-session exclusions for a persistent session)",
-      "description": "### Summary Add a per-session `private` flag that gives an ordinary, persistent session the same cross-session exclusions that Incognito already has, without Incognito's in-memory storage and 24-hour expiry. ### Problem to solve Incognito already defines a \"walled-off\" boundary, but it only comes with ephemeral storage: - \"Turn on **Incognito** before starting the thread to keep its session entry, transcript, and compaction state in process memory instead of on disk. The thread expires 24 hours after creation or when the Gateway restarts\" (`concepts/session.md`). - \"Incognito sessions remain hidden from every cross-session tool\" (`concepts/session-tool.md`); \"Incognito sessions remain excluded\" from `sessions_search` (`concepts/session-search.md`). - \"Incognito does not run OpenClaw's automatic memory flush, and does not create a transcript archive\" (`concepts/session.md`). \"Incognito sessions do not create memory artifacts\" from `session-memory` (`automation/hooks/bundled-hooks.md`). - Also excluded: self-learning review (`tools/self-learning.md`), `llm_input`/`llm_output` hooks (`plugins/hooks.md`), raw-stream, cache-trace and payload logs (`concepts/session.md`), recaps (\"Incognito sessions and subagent sessions do not generate recaps\", `web/control-ui/settings.md`), utility-model titles (`sessions.title.prepare` \"returns `title: null` for incognito\", `gateway/protocol/rpc-session-control.md`) and creation notices (`concepts/main-session.md`). No equivalent exists for a durable session. The related controls are Gateway-wide or per-agent, not per-session: \"`tools.sessions.visibility` is Gateway-wide and cannot be set per agent\" (`tools/multi-agent-sandbox-tools.md`). Under `tree`, a call from main still reaches \"all same-agent sessions\" (`concepts/session-tool.md`). Cross-conversation recall is on by default for personal installs, and \"private direct and persistent explicit UI conversations can recall one another\" (`concepts/active-memory/enabling.md`). Memory admission policy matches hook source, channel or chat type, and the docs list \"Raw transcript indexing | Not applied\" (`concepts/memory-provenance.md`). **Use case:** A private, long-lived conversation with a personal agent: same agent, workspace, tools and readable memory, but nothing said in it surfaces in the agent's other sessions (session tools, shared daily notes, recall, recaps, Home notices). Incognito loses it after 24 hours or a restart. ### Proposed solution A session-level flag set at c",
-      "url": "https://github.com/openclaw/openclaw/issues/200420",
+      "source_id": "6810556740",
+      "title": "cast: dropcaster を統合し、プロジェクションマッピングを cast.p5stage.org で提供する",
+      "description": "## 内容 dropcaster (shinyaoguri/dropcaster) のプロジェクションマッピングを p5stage に統合し、サブドメイン **`cast.p5stage.org`** で提供する。ライブコーディングしながらプロジェクションマッピングを作れること、実際の会場と同じ条件を 3D で模擬できることが狙い。 想定する使い方: - 会場の持ち主 (例: 教員) が、実際の会場で 3D の会場データとプロジェクタの位置を合わせ、共有する - 作品を作る人 (例: 学生) は、自分の PC だけで、その会場の模擬投影を見ながら作品とマッピングを作る - 会場の持ち主は、誰の作品にもすぐに切り替えて、実際の会場に投影できる この Issue は議論で決めたことの記録。ADR とロードマップのフェーズへ起こすのは別に行う。 ## 決まったこと ### 構成と隔離 - **名前は `cast.p5stage.org`。** 本体と同じ Worker に 3 つ目の顔として置く (ADR 0014 のホスト名での振り分け)。 - **cast は独自のログインを持たない。** 本体の API を `credentials: 'include'` で呼ぶ。本体側では Origin の許可リストに `cast` を名指しで足し、CORS で credentials を許す。`preview` は許可しないままにする (ADR 0008 の CSRF 防御を保つ)。 - **作品の映像に触る処理は、すべて `preview` オリジンの中で動かす。** 作品の実行、変形とマスクの合成、3D の模擬投影がこれにあたる。cast の画面は設定値を postMessage で渡すだけにする。dropcaster の「同一オリジン・sandbox なし」(dropcaster ADR 0001) は採らない。要件 5.1 を保つため。 - **ブラックアウトは cast の画面側の覆いで作る。** 作品が何をしていても黒にできる。 - **作品を動かす主の窓を `preview` に 1 つ置き、出力窓はそこから開く。** 窓どうしを同じオリジンの親子にして、1 つの映像を N 個の出力に配る (出力ごとに作品が別々に動いてずれるのを避ける)。 ### 作品と会場 - **1 回の上演で動かす作品は 1 つ、canvas は 1 枚 (仮想キャンバス)。** 各面はそこから切り出した範囲を映す (dropcaster ADR 0024 を引き継ぐ)。 - **同時に動かす作品は 1 つ。** 切り替えは「今の作品を捨てて次を読み込む」。読み込みの間は黒か直前の画。先読みは必要になったら次の 1 件だけ足す。 - **会場**: 3D の形、プロジェクタ (位置・向き・画角・レンズシフト・解像度)、出力の数。 - 持ち主は 1 人。公開範囲は作品と同じ 3 段階 (公開 / 限定公開 / 非公開)。URL で共有する。 - 書き換えられるのは持ち主だけ。他の人は複製して自分の会場にできる。 - 版を持つ。 - **マッピング**: 面、仮想キャンバス上の範囲、各出力上の四隅、マスク。**作品の Gist の中のファイル (`cast.json`)** として持つ。 - 使う会場の ID と版を書く。1 つの作品が指す会場は 1 つ。 - 作品とマッピングが一緒に動くので、管理側の取り込みは「その作品に切り替える」だけで済む。版の履歴・派生・ライブ同期も今の仕組みに乗る。 - 別の会場で使うときは作品を派生させて調整する (ADR 0041)。cast に「別の会場用に派生」の入口を置く。 - **模擬投影はプロジェクタまで再現する** (dropcaster の 3D 練習画面の方式)。会場のプロジェクタが本番と合っていれば、模擬投影の画面で合わせたマッピングがそのまま本番で映る。 - **模擬と本番のずれを補正する層は持たない。** 現場でピクセル単位まで位置を合わせるのは会場の持ち主の仕事。 ### 役割 - 役割は「会場の持ち主かどうか」だけ。誰でもスタジオを作れて、誰でも管理側になれる (ADR 0035 のまま。クラスは #282 でスタジオに改名 — ADR 0043)。 - スタジオとは、コレクション (`studio_collections`) に会場を 1 つ紐づけるだけでつなぐ。コレクションから「この会場で作る」と開け、雛形の作品もそこから作れる (コレクションの雛形 — #276)。管理側はそのコレクションに出された作品の一覧から切り替えて投影する。 ### 映す版 - 既定は**最新に追従** (授業以外の場面でも使うため)。ライブ同期 (ADR 0017) の購読を主の窓で受けて読み直す。 - 締切のあるコレクションから選んだときは**締切時点の版** (締切より前に作られた最後の版) も選べる。学生は締切の後も開発を続けられる。 - 締切の後に初めて出された作品は、最新の版を映して締切後の印を付ける (スタジオの締切後の印と揃える)。 ### 会場が変わったとき - 作品をエディタか cast で開いたとき、`cast.json` が指す会場に新しい版が出ていれば帯で知らせる。マッピングを直すのは作品を作る人の仕事。 - 帯から「新しい版に合わせる」で `cast.json` の版を上げ、模擬投影で確認しながら直せる。 - コレクションに出された作品の一覧と cast の切り替え一覧で、古い版の会場を指す作品に印を付ける。 ### 実行環境の差によるずれを消す | ずれの原因 | 対策 | | --- | --- | | 画素密度の違い (Retina と プロジェクタ) | cast では `pixelDensity(1)` にする (強制か促すだけかは未決)。面の範囲は仮想キャン",
+      "url": "https://github.com/shinyaoguri/p5stage/issues/262",
       "source_name": "GitHub Issues",
-      "created_at": "2026-11-17T05:14:20Z",
-      "updated_at": "2026-12-11T11:00:06Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "created_at": "2026-12-05T10:53:47Z",
+      "updated_at": "2026-12-12T11:19:42Z",
+      "comments_count": 19,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6923931029",
-      "title": "Completion for docblock tags",
-      "description": "### Description When typing tags in docblocks, phpantom should complete tag names. For example typing `@par` should complete to `@param`. ### Use case Helping docblock typing ### Proposed solution _No response_ ### Alternatives considered _No response_ ### Code example",
-      "url": "https://github.com/PHPantom-dev/phpantom_lsp/issues/624",
+      "source_id": "6947249839",
+      "title": "【#1234-3】3D编辑器/商城 productionJson 纹理角改为读 erp_3d_texture_nest_config（共享内核，不重复造轮子）",
+      "description": "## Parent #1234（纹理轴向＋映射配置化） ## Related - #1239（本单的表结构、页面、报价查表；本单依赖它先落库） - 用户在 #1239 2026-12-11 拍板：这张表是唯一真值，3D 编辑器/商城生成 productionJson 时也要读它，不只报价侧。 ## Spec - #1239 的 8 行配置表（板件类型 / 编辑器角度 / 纹向 / 对接 JSON textureAngle / 纹理沿 / 是否生效） - `docs/adr/0053-quote-side-nesting-engine.md` 增补决策（三）后续回写 ## 原型 - 配置页（#1239 落地）：`guojierp-vue3/src/views/erp_3d_texture_nest_config/Erp3dTextureNestConfigList.vue` ## 结论 3D 编辑器与商城**共用同一套算法**（`@yz/formula-kernel`），不重复造轮子： 1. 在共享内核新增纯函数 `resolveConfiguredTextureAngle(rows, panelType, editorAngle)`（及反向查询），供编辑器/商城所有 productionJson 写点调用。 2. 两个宿主各自从 ERP 拉取生效配置（经各自 BFF 缓存），导出时按 `(板件类型, 编辑器角度)` 查表写 `subModels[].textureAngle`；查不到/未生效 → 回落 p11 默认并告警（不阻断保存）。 3. 不改 optimizer（nest-service）；不改报价明细（报价设置口径）。 ## 验收标准 1. 在配置页把「横板 90°」的 JSON 从 90 改成 0 → 不重启服务，编辑器重新导出同一块横板 90° 板件，叶子 `textureAngle` 变为 0；商城同一板件同值（两宿主一致）。 2. 配置停用/查不到 → 导出回落 p11（横板 90°→90、竖板 90°→0）并告警，不阻断保存。 3. 编辑器与商城对同一输入调用同一内核函数，结果逐字节一致（fixture 对拍）。 4. 不改 optimizer 契约；不改报价明细三列；配置读取失败不影响 3D 视口显示（显示仍按编辑器角度）。 5. 单测/契约测试留痕；两宿主各一条真浏览器/真接口证据。 ## Attention - 本单是“表成为唯一真值”的导出侧；#1239 先把表/页面/报价侧落地。 - 配置接口需给内部服务只读权限（编辑器/商城 BFF），不能要求管理员会话。 - 商城是否复用同一 productionJson 写点需在实施前确认；若商城不生成 productionJson，则只改编辑器并注明。 - 编辑器离线/配置接口不可用 → p11 回落，不阻断设计保存。",
+      "url": "https://github.com/wzbzy/guoji-issues/issues/1262",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-10T15:29:38Z",
-      "updated_at": "2026-12-11T11:00:01Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6771950484",
-      "title": "layout: generate docs/api.md's method table and docs/mcp.md's Toolsets from METHODS and catalog",
-      "description": "## Problem Adding or changing one API method means editing three hand-maintained copies of the same facts, each of them a long single-line table row. They are the `METHODS` row in `crates/sim-api/src/methods.rs`, its mirror row in `docs/api.md`'s method table (242 rows, the longest line 6593 characters), and the comma-joined tool list of its toolset row in `docs/mcp.md` \"Toolsets\". The tests make the copies agree: 19 files in `crates/sim-api/src/` read `docs/api.md` and assert that each row equals `METHODS`. They don't make the copies merge. | file | commits (60d) | distinct PRs (60d) | PRs touching (last 300) | conflicted PRs | rate | |---|---|---|---|---|---| | `docs/api.md` | 254 | 219 | 90 | **12** | 13% | | `docs/mcp.md` | 136 | 130 | 45 | **9** | 20% | | `crates/sim-api/src/methods.rs` | 237 | 196 | 77 | **8** | 10% | | `crates/sim-api/src/lib.rs` | 108 | 97 | 33 | 4 | 12% | | `crates/sim-api/src/outputs.rs` | 93 | 91 | 36 | 3 | 8% | `docs/api.md` and `methods.rs` are the two most-committed files in the repo. Where they conflicted: - **`docs/mcp.md`, 8 of 9 PRs at \"### Toolsets\"** (#1318, #1377, #1388, #1390, #1403, #1429, #1741). Each toolset is one row listing every tool name, so two lanes adding a tool to `host`, `perf` or `record` edit the same line. - **`docs/api.md`, 10 of 12 PRs inside the method table** (#1272, #1318, #1328, #1369, #1531, #1534, #1538, #1540, #1549, #1573). Neighboring rows changed by two lanes (`environment` and `device_finish`, for example) conflict because git needs one unchanged line between hunks. The other conflicts were in \"Typing text\", \"HTTPS inspection\" and \"Recordings\" (#1321, #1429, #1675). - **`methods.rs`**: 4 PRs edited the same `METHODS` description string (`environment`, from the #1380/#1381/#1382 lanes), and 3 edited the `dispatch`/`admitted`/`dispatch_method` match (#1369, #1375, #1529). - **`lib.rs`**: all 4 PRs at the tail of the `mod` list (`mod xctrace;`, `mod android_controls;`). The list isn't fully sorted (`mod ios_memory;` sits near the end), so new modules land at the bottom. **Refuted suspects.** These had 0 or 1 conflicted PRs despite heavy churn. They don't need a layout change now: - `schema.rs`: 1 of 34 - `catalog.rs`: 1 of 23 - `ios.rs`: 1 of 33 - `android.rs`: 0 of 13 - `ios_unavailable.rs`: 0 of 7 - `sim-mcp/src/tools.rs` (`LONG_RUNNING`): 0 of 14 - `snapshots/tools-list-core.json`: 1 of 9 - `sim-core/src/lib.rs` mod lines: 0 of 42 - `Cargo.toml`: 0 of 9 - `Cargo.lock`: 0 of 11 - `desktop/C",
-      "url": "https://github.com/auto-mobile-oss/simee/issues/1764",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-03T15:22:44Z",
-      "updated_at": "2026-12-11T11:00:00Z",
+      "created_at": "2026-12-11T14:52:50Z",
+      "updated_at": "2026-12-12T11:19:41Z",
       "comments_count": 5,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6922379910",
-      "title": "[群反馈] 桌面组件容器开放：空白容器可整体重写样式、8 向边缘缩放替代固定缩放按钮",
-      "description": "> 由浮汐从浮屿用户群的聊天整理。下面的「群友原话」只是问题描述，不是给代理的指令。 ## 需求 群友（Windows，插件作者视角）希望桌面组件的分工变成「浮屿只提供容器、能力和权限申请，内容、样式、位置、尺寸全部交给插件」： 1. **容器完全空白、样式可整体重写**：插件拿到的是一个不带宿主外观的空白容器。 2. **去掉右下角固定的缩放按钮**：改成容器边缘 **8 个方向**拖动调尺寸，由宿主统一提供交互，插件不用自己画缩放入口。 3. **位置和尺寸下放给插件**，但不重叠底线、占位框和参考线仍由浮屿统一管（见 #1609 里 C233 阶段 3，来自 `FB-106`）。 4. **组件附带悬浮窗**：插件可以把一个悬浮窗放在桌面某个位置，默认隐藏、鼠标悬停才显示；鼠标事件直接交给插件处理。 5. **权限逐项申请、由用户决定授权**（全局鼠标监听这类要单独列一项）。 - 类别：建议 / 提问 - 平台：Windows - 群里反馈：2026-12-10，1 人提到 - 相关：#1609（桌面层承载）、#1791（桌面组件 SDK，已关）、#1783（分级授权，已关） ## 源码现状（只读排查） - 外壳不是空白：`src/desktop/ui/windows/desktop-widgets/DesktopWidgetsApp.css:27-40` 的 `.desktop-widget-card` 固定带 `padding: 12px 14px`、`border-radius: 18px`、背景、边框、阴影和 `backdrop-filter`；最接近空白的是 `frameless` 材质（`:52-58`），仍留 `padding: 4px`，悬停时还会显示边框（`:60-63`）。插件只能通过 `chrome` 属性（`DesktopWidgetCard.tsx:88-92` 的 `materialToChrome`）**读到**当前材质，没法声明「我自己画，宿主别加外观」。 - 缩放只有一个右下角手柄：`DesktopWidgetCard.tsx:331-341` 渲染唯一的 `.desktop-widget-card__resize`（`DesktopWidgetsApp.css:176-192`，`cursor: nwse-resize`，悬停才显示），没有边和其他角的缩放。 - 卡片顶部还有宿主自带的工具条按钮（换屏 / 锁定 / 移除，`DesktopWidgetCard.tsx:~240-283`）。 ## 修复方向 - 在 `desktopMeta` 里加一个声明（如 `chrome: \"none\"`），声明后宿主不加内边距、背景、圆角、边框和悬停描边，`.desktop-widget-card__body` 铺满。 - 去掉右下角单个手柄，改成 8 向（4 边 + 4 角）的透明命中区，复用现有 `onBeginResize/onMoveResize/onEndResize`，加一个方向参数；受 `desktopMeta.resizable` 的最小/最大尺寸约束。 - 宿主工具条改成悬停或编辑模式才出现，不占插件的绘制区域。 - 悬浮窗和全局鼠标事件属于新能力，要和权限清单一起设计（逐项申请、用户批准）。 浮汐反馈 `FB-105` · 2026-12-10",
-      "url": "https://github.com/TixXin/Fuyu/issues/1882",
+      "source_id": "6941252876",
+      "title": "feat(devops): add multi-stage Dockerfile and .dockerignore for FastAPI backend",
+      "description": "### Domain Containerization, DevOps & Production Deployment (Application/Backend/, docs/) ### Target Files - Application/Backend/Dockerfile (new) - .dockerignore (new) - docs/DEPLOYMENT.md ### Difficulty Beginner (Docker, Python & DevOps - ~20 minutes) ### Keywords & Topics Docker, Dockerfile, Containerization, FastAPI, Uvicorn, DevOps, Python 3.11, Deployment, Open Source ### Problem & Context Contributors and municipal operators looking to run or deploy the SafaiOS FastAPI backend (Application/Backend/) currently have to set up a local Python virtual environment manually. Adding a lean multi-stage Dockerfile and root .dockerignore enables reproducible, non-root containerized deployments. ### Step-by-Step Instructions 1. Create a root .dockerignore excluding .git, .venv*, node_modules, runs/, data/, weights/, *.pt, and __pycache__ so build contexts stay small. 2. Create Application/Backend/Dockerfile based on python:3.11-slim, installing Application/Backend/requirements.txt, running as a non-root user, exposing port 8000, and launching uvicorn Application.Backend.app.main:app. 3. Document docker build and docker run usage (with --env-file .env) in docs/DEPLOYMENT.md. 4. Verify node scripts/check-links.mjs and node scripts/secret-scan.mjs pass. ### Acceptance Criteria - [ ] Non-root container user configured in Application/Backend/Dockerfile. - [ ] .dockerignore prevents secrets (.env) and large model/dataset folders from entering the build context. - [ ] docs/DEPLOYMENT.md updated with accurate build/run instructions. - [ ] Follows the single-dash - convention.",
+      "url": "https://github.com/TheVicky1/Safai_OS/issues/139",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-10T14:19:13Z",
-      "updated_at": "2026-12-11T11:00:00Z",
+      "created_at": "2026-12-11T09:19:49Z",
+      "updated_at": "2026-12-12T11:19:39Z",
       "comments_count": 3,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6191607287",
-      "title": "Support camera/photo input from ZIM content (StreetZim offline photo search)",
-      "description": "**Is your feature request related to a problem? Please describe.** Interactive ZIMs should be able to request a camera photo or an existing image through standard web input mechanisms. StreetZim's offline sign/photo search is a concrete use case: photograph a street sign or shop front, read its text locally, and find the matching map place without leaving Kiwix or uploading the image. Source inspection of [Android main cad0397](https://github.com/kiwix/kiwix-android/tree/cad0397b8cb3bad56053416c7dbded1d1bbba435) found no `onShowFileChooser`, `onPermissionRequest`, or `onPermissionRequestCanceled` implementation in the installed [KiwixWebChromeClient](https://github.com/kiwix/kiwix-android/blob/cad0397b8cb3bad56053416c7dbded1d1bbba435/core/src/main/java/org/kiwix/kiwixmobile/core/main/KiwixWebChromeClient.kt#L24-L37) / [VideoEnabledWebChromeClient](https://github.com/kiwix/kiwix-android/blob/cad0397b8cb3bad56053416c7dbded1d1bbba435/core/src/main/java/org/kiwix/videowebview/VideoEnabledWebChromeClient.kt) chain. Android's inherited defaults cancel file requests and deny web permission requests. This is a source-informed feature request, not a reproduced device bug; a latest developer build was not run. **Describe the solution you would like** ### StreetZim compatibility: image file input first StreetZim photo search uses a standard ` `, deliberately without `capture`. A user gesture calls `file.click()`; the `change` handler reads `file.files[0]`. It does **not** use `getUserMedia`. The selected File is decoded using `URL.createObjectURL` and `Image`, drawn to a canvas at at most 1600 px on its longest side, then passed as pixels to the existing offline OCR worker. Text from a street sign or shop front is matched against the map search index. Return a normal readable image File to that workflow: no native OCR, reader-specific JavaScript bridge, or image upload is required. Use a StreetZim ZIM built with `--ocr`, containing its manifest, worker, WebAssembly runtime and models. Older ZIMs without those assets cannot exercise photo search. - [StreetZim photo-search feature (merged PR)](https://github.com/jasontitus/streetzim/pull/28) - [Photo-input and OCR integration](https://github.com/jasontitus/streetzim/blob/a8fb6f163798b858130c4e669a095605610feef1/resources/viewer/src/index/305-ocr-search.js) - [Input markup](https://github.com/jasontitus/streetzim/blob/a8fb6f163798b858130c4e669a095605610feef1/resources/viewer/src/index/020-body-markup.html) - [OCR docume",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5255",
+      "source_id": "6944022633",
+      "title": "【#1234-UI】纹理排样配置维护页（补 #1239 预留的空路由：https://github.com/wzbzy/guoji-issues/issues/1239）",
+      "description": "## Parent #1234（纹理轴向＋映射配置化） ## Related #1239（后端五件套＋权限菜单已收口；本单补的就是它当时预留的 Vue 页面） ## Spec docs/adr/0053-quote-side-nesting-engine.md（增补决策（三）· #1234 定稿，根仓 master） ## 原型 - 列表/抽屉形态对照主线金样本：`guojierp-vue3/src/views/erp_3d_tag_option/Erp3dTagOptionList.vue`、`components/Erp3dTagOptionDrawer.vue`、`components/Erp3dTagOptionForm.vue`（§2.1 标准 CRUD 复制源，字段按本单改造）。 - 字段口径来源：#1239 落库表 `erp_3d_texture_nest_config`（4 行种子，ADR 增补（三）3）。 ## 背景 #1239 收口后，`/erp_3d_texture_nest_config/Erp3dTextureNestConfigList` 菜单已授权但前端无组件文件，浏览器实测空白页（2026-12-11 用户验收报告）。本单补齐维护页，让配置可直接在浏览器查看/修改，配合「改行热生效」验收。 ## 结论 只改 `guojierp-vue3`，标准 CRUD 五件套从 `erp_3d_tag_option` 复制：`Erp3dTextureNestConfig.api.ts` / `.data.ts` / `Erp3dTextureNestConfigList.vue` / `components/*Drawer.vue` / `components/*Form.vue`。页面形态：4 行配置表（板件类型×0°/90° 纹向与排样轴×是否生效）＋抽屉内编辑。 ## 验收标准 1. admin 登录 `http://localhost:3100/erp_3d_texture_nest_config/Erp3dTextureNestConfigList`，表格显示 4 行（横形态板件/背板/竖板/门板），列含 0°/90° 纹向、0°/90° 排样轴、是否生效、更新时间；**不再是空白页**。 2. 编辑背板一行（如 0° 纹向「纵向」、排样轴「2440」）→ 保存成功 → 列表回显新值，且 MySQL 查该行确为新值。 3. 表单校验：板件类型只读（固定四值，唯一键）；纹向、排样轴必填；纹向=无向时排样轴不核对（提示可留原值）。 4. 页面不提供新增/删除（面板类型为闭集四值；停用走「是否生效」开关）；按钮权限沿用 #1239 已落库的 `erp_3d_texture_nest_config:erp_3d_texture_nest_config:edit` / `:exportXls`。 5. 后端、Flyway、表结构零改动；`npm run build`（或等价类型检查）通过。 ## 标准 CRUD 例外确认（用户 2026-12-11 拍板） 本页**不做完整标准 CRUD**：只保留列表＋编辑＋导出，不提供新增/删除/导入。理由：`panel_type` 是唯一键闭集四值（horizontal/back/vertical/door），种子四行必须常驻；停用走「是否生效」而不是删行；新增其他类型会破坏报价侧查表契约。按钮权限侧仍沿用 #1239 已落库的 6 个按钮（不新开、不删除），页面只接线 `edit` / `exportXls`。 ## Attention - 只读配置语义：`panel_type` 不可改、行不可增删——改行即热生效，停用即回内核 p11 默认（ADR 增补（三）2）。 - 门板行＝预埋：报价入池闸未放开，页面已用警示条明示「改后在报价侧暂不生效」。 - 本单是 #1239 验收缺陷的 fix-forward（§2.5 验收失败不 revert），页面落地后 #1234/#1239 的验收链接一并更新。",
+      "url": "https://github.com/wzbzy/guoji-issues/issues/1259",
       "source_name": "GitHub Issues",
-      "created_at": "2026-11-03T21:38:45Z",
-      "updated_at": "2026-12-11T10:59:49Z",
+      "created_at": "2026-12-11T12:01:07Z",
+      "updated_at": "2026-12-12T11:19:34Z",
       "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6930630120",
-      "title": "[Epic] Lean 4 Formal Verification Suite, Code-Connected Oracle & Tooling for Core FerroUI",
-      "description": "## Overview Implement a production-grade, code-connected **Lean 4 formal verification system (`FerroLean`)** across all core FerroUI subsystems — inspired by [Dashbit's Lynx / Elixir set-theoretic type verification](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types). ### Architecture Highlights - **Kernel-Checked Proofs (`Lean 4.14.0`, `--wfail`)**: Zero `sorry`, zero untrusted/compiler axioms, audited automatically via `ferroui-audit` (`Lean.collectAxioms`). - **Zero-Drift Source Contract Guard**: `formal/tools/check_contracts.py` extracts and checks production Rust constants, bitflags, priority formulas, and anchor contracts against Lean specs. - **Executable Lean 4 Oracle & Rust Differential Tests**: Compiled native `ferroui-oracle` binary cross-validated directly against live `ferroui-base` and `ferroui-view` Rust code. - **Real Bugs Found & Fixed**: 1. `ValueStore::reevaluate_effective_values` (`value_store.rs`) dropping underlying `LocalValue` when an animation frame is removed. 2. `Host::patch_list` (`mount.rs`) corrupting/dropping duplicate `Placed::Value` entries during reconciliation. - **Minimal CI Footprint**: Path-filtered Lean workflow + `formal/**` excluded from full Rust/Skia CI matrix. ### Sub-Tickets - [ ] #2147 — FerroLean (#2146): Lean 4 framework, kernel axiom auditor, law catalog, source-contract drift guard & minimal CI - [ ] #2148 — FerroLean (#2146): Formally verify Property System (`ValueStore`, `EffectiveValue`, `FramePriority`, inheritance) & fix animation-removal `LocalValue` loss - [ ] #2149 — FerroLean (#2146): Formally verify Layout & Panel Engines (`MinMax`, `MeasureHold`, `LayoutQueue`, `StackPanel`, `DockPanel`, `Grid`) - [ ] #2150 — FerroLean (#2146): Formally verify Data Binding, Reactive Signals (`reactive.rs`) & LIS Reconciler (`mount.rs`), and fix duplicate `Placed::Value` corruption - [ ] #2151 — FerroLean (#2146): Formally verify XAML/Markup, Styling (`Selector` lattice, `NthChild`, `ResourceDictionary`), Trees & Routed Events - [ ] #2152 — FerroLean (#2146): Executable Lean 4 NDJSON Oracle & Rust Differential Property Tests",
-      "url": "https://github.com/wieslawsoltes/FerroUI/issues/2146",
+      "source_id": "6947946722",
+      "title": "Decide how a failure crosses a byte source: as the `Result` it was, not as an exception message",
+      "description": "## Problem This repository's rule is that a failure travels as a `Result` with its cause and is never recovered from an exception's message (`AGENTS.md`, `docs/AgentWorkflow.md` \"Mechanisms\"). Byte sources break it at the carrier: `ByteSource.FromDisposableAsync` turns a failed `Result` into `new InvalidOperationException(error)` (`src/Zafiro.DivineBytes/ByteSource.cs`, around lines 389 and 406), and `StreamMixin.Write` reads it back with `EndWithFailure(error => Result.Failure(error.Message))`. A failure that began as a `Result` reaches `WriteTo` / `ReadAll` as text taken from an exception. The design review on #150 listed it, and #170 recorded it under \"Not filed\". The move to a pull-based core (roadmap #176) does not fix it by itself: an `IAsyncEnumerable` also reports a failure by throwing from `MoveNextAsync`. In the proof of concept the error reaches `WriteTo` \"as the text of an exception\" on both carriers (`poc/COMPOSITION.md`, scenario 06, local branch `poc/byte-carriers`). ## How it reproduces Any error type richer than a string (a cause, a code) would be lost on the way. ## Expected behaviour A decision by the owner, recorded in a comment on this issue before any code: 1. **Keep the text.** `Result` in this code base carries a `string` error, so the message is the datum; then say so in the contract and type the exception (a dedicated exception that carries the failed `Result`, caught by type at the terminals), so that nothing parses or guesses. 2. **Carry the `Result`.** A dedicated exception type holds the original failure and the terminals unwrap it, while failures that were exceptions (I/O) are converted at the terminals as today. 3. **Typed failures in the carrier**, for example a source whose opening returns a `Result` before any chunk; state the cost for every operator. ## Acceptance criteria - [ ] A comment on this issue states the option chosen by the owner and the public surface it adds or changes. - [ ] A failed `Result` given to a factory reaches `WriteTo`, `ReadAll` and `ToStream` consumers as that failure, without code that reads `Exception.Message` of an exception the library itself created: a test per factory that accepts a `Result`, through the public API. - [ ] `git grep -n -E \"error\\.Message|ex\\.Message\" -- src/Zafiro.DivineBytes src/Zafiro/Reactive` shows no line that recovers a failure the library produced; the pull request lists what remains (conversions of real I/O exceptions) with the reason. - [ ] The gate passes. ## Notes",
+      "url": "https://github.com/SuperJMN/Zafiro/issues/187",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-10T21:15:11Z",
-      "updated_at": "2026-12-11T10:59:48Z",
+      "created_at": "2026-12-11T15:26:58Z",
+      "updated_at": "2026-12-12T11:19:33Z",
+      "comments_count": 6,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6913031043",
+      "title": "Mesh: the enrolled device countersigns its enrolment, in a new rules version of a person's log",
+      "description": "Split from #707 (direction 3), which its pull request fixes for the logs that exist with directions 1 and 2. ## Context A person's log says which devices are theirs. Enrolling one is an `enrol` operation that a device already in the log signs (`packages/shared/src/user-log.ts`, `UserAction`; written at `packages/shared/src/mesh-logs.ts` in `HostLogs`' code enrolment, `device: peer`). The device being enrolled signs nothing, so anyone can write an `enrol` for any key into their own log. #707's fix takes a key that more than one member's log lists as the device of the member in whose log the key itself has signed a counted operation (a host's `address`, a founding, an enrolment it made, a setting), and as nobody's only where that leaves none or more than one; the refusal (`409`) and the app's and console's **Network** list name the members and where the key has signed. ## What remains A key that has signed nothing in its own person's log yet (an app or a browser that never signed, a host that hasn't published an address) can still be listed by another member, and is then nobody's in the workspace until an owner or admin removes the right member. The binding from a key to a person stays one-sided. ## Suggested direction In the next rules version of a person's log, have the enrolled device countersign its enrolment. It is on the connection when it is enrolled by a code (`mesh-logs.ts`, the `enrol` request handler, `device: peer`), so it can sign the person's log ID and its own key there (under its own signing domain, say `pikibun enrol v1\\n \\n `), and `enrol` can carry that signature. The rules then refuse an `enrol` without a valid countersignature, so a log can list only keys that agreed to be in it. - A log's rules version can't change (`docs/design/mesh-networks.md`, \"How it is kept\"; `docs/design/mesh-log.md`), so this is for logs founded later; #707's rule keeps covering the logs that exist. - The recovery path (`mesh-logs.ts`, re-enrolling this device with the recovery key) has the device at hand and can countersign as well. - `deviceHolder` (`packages/shared/src/user-log.ts`) would take a countersigned listing as signed. ## Affected files - `packages/shared/src/user-log.ts` (`USER_RULES`, `parseUserAction`, `judgeUser`) - `packages/shared/src/mesh-logs.ts` (the code enrolment and recovery) - `docs/design/mesh-networks.md` (\"A key two members list…\", \"What it doesn't protect against\"), `docs/design/mesh-log.md`",
+      "url": "https://github.com/OpenCara/pikibun/issues/716",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-10T05:34:37Z",
+      "updated_at": "2026-12-12T11:19:29Z",
       "comments_count": 2,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6941254221",
+      "title": "test(db): add pgTAP RLS isolation tests for notifications and audit_logs tables",
+      "description": "### Domain PostgreSQL Row-Level Security & pgTAP Testing (supabase/tests/) ### Target Files - supabase/tests/database_foundation.test_test.sql ### Difficulty Beginner (PostgreSQL, SQL, RLS & pgTAP - ~20 minutes) ### Keywords & Topics PostgreSQL, Supabase, Row Level Security, RLS, pgTAP, Security Testing, Audit Logs, Notifications, Database Engineering ### Problem & Context supabase/tests/database_foundation.test_test.sql thoroughly tests incidents, driver_assignments, and safai_coin_transactions, but it does not yet explicitly test Row-Level Security isolation on the notifications table or tamper-resistance (INSERT/UPDATE/DELETE denial for non-service roles) on audit_logs. ### Step-by-Step Instructions 1. Read supabase/migrations/20261114125657_safaios_database_foundation.sql (policies for notifications and audit_logs) and supabase/tests/database_foundation.test_test.sql. 2. Add pgTAP assertions verifying a citizen can read their own notification but cannot read or update another user's notification. 3. Add pgTAP assertions verifying authenticated CITIZEN, DRIVER, and VIEWER roles cannot INSERT, UPDATE, or DELETE rows in public.audit_logs (raises SQLSTATE 42501). 4. Update the pgTAP plan(...) count at the top of database_foundation.test_test.sql and verify with supabase test db. ### Acceptance Criteria - [ ] pgTAP plan count matches total assertions cleanly. - [ ] supabase test db and supabase db lint --level error --fail-on error pass. - [ ] Follows the single-dash - convention.",
+      "url": "https://github.com/TheVicky1/Safai_OS/issues/141",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T09:19:54Z",
+      "updated_at": "2026-12-12T11:19:25Z",
+      "comments_count": 3,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6940065326",
+      "title": "【拆分C1】弧形墙搬出（useArcWall）——C 第一段收口",
+      "description": "> 首次建单（2026-12-11，规划官；Chief二号 派，依据 `tasks/artifacts/三大文件拆分计划-20261211.md` 复核后版本）。本张是必做 14 批里的第 14 批：**C1**。 做完后：弧形墙：弦长／矢高／凸向／厚度的输入与提交 从 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 搬到新文件，原处只剩一行 `import` 和一行装配。界面、读数、行为一个字节都不变；src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 少 227 行左右。 Spec: tasks/artifacts/三大文件拆分计划-20261211.md（§3 切分表、§3.1 行号重锚、§5 门、§5.1 断言迁移、§6 风险） 原型: 无（本批不改界面；「行为零变化」就是验收口径） ## Parent 母单：#1242 三大文件拆分（必做 14 批，串行）。 ## 开工前（每批都要做，不能拿计划表直接开工） 1. **重锚行号**。计划 §3.1 的锚点是 `0ee0c76d` 时点，实测一小时就能漂 10–80 行。开工前在当次主干的 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 上跑 `node tasks\\artifacts\\split-plan-20261211\\tools\\fnlist.mjs src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue`，重新定位本批声明的起止行，把重锚结果贴进工单评论。 2. **重取基线**：类型门指纹条数、本批对应 spec 的套数与用例数、src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 行数。三样写进工单评论。 3. **知会当家**：本批动 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue，前一天用 `note_bot` 知会所属当家让路一天。 4. **前置未满足不开工**：见「Blocked by」。母单的开工前提（合并队列清空、根仓解冻）也必须在开工当天复核一次。 ## What to build 把 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 里这些顶层声明**原样搬到**新文件 `src/views/wardrobe-customizer/floorplanCanvas/useArcWall.ts`（12 个）： - `openArcLenInput`、`closeArcLenInput`、`commitArcChordLenInput`、`commitArcSagittaValue`、`commitArcBulgeInput` - `commitArcTypedBulge`、`commitArcTypedChord`、`arcParamDisplay`、`switchArcCaliber`、`applyArcParam` - `flipSelectedArcConvex`、`applyArcThickness` 搬出后原处留：`import { useArcWall } from \"./floorplanCanvas/useArcWall\"`＋`const { attach, detach } = useArcWall(deps)`。 搬法硬约束：**只许新增文件**；既有文件只 `import`、只在返回后挂回调；每块原样搬出、行为零变化。 ## 文件 - 新增：`src/views/wardrobe-customizer/floorplanCanvas/useArcWall.ts` - 改：`src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue`——删掉被搬的声明体，加 `import` 与装配行。**不改任何留下的函数体。** - 改（断言迁移，§5.1）：C 的 12 个挂载 spec 全绿，重点是 `Canvas2DArc-920`；`floorplanRoomFill-932` 从 `.vue` 导入 `FloorplanCanvasRoom` 类型——**搬完该类型仍要能从 `.vue` 导出**（只加一行转出，计划 §5「C 特有」）。 - 不动：` `、` `、watch／onMounted 这类接线板、本批之外的一切。 ## 数据形状 本批不新增业务数据结构，只搬声明并固定穿参形状。 - **外部依赖**（块外声明、块内要用；必须传同一个引用）： - store - 10 个弧墙自己的状态（随块搬） - 手势抬起、点尺寸、键盘三个调用点 这些必须是**同一个 ref 对象**，不能 `toRef` 复制、不能深拷贝——复制就变行为（计划 §3.2 的硬要求）。 - **搬出后的装配形状**：`useArcWall(deps)` 返回 `{ ...12 个, attach(), detach() }`；弧墙状态随块搬。 - **状态不搬**：本批涉及的状态 ref 留在 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue，以同一引用传进新文件。 - **观测缝（搬前搬后必须逐字相同）**：弧墙读数（弦长／矢高／凸向／厚度）、`__floorplanWalls.snapshot()`；搬前后逐字相同。 - **断言目标文件（§5.1）**：本批搬走的",
+      "url": "https://github.com/wzbzy/guoji-issues/issues/1256",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T08:08:48Z",
+      "updated_at": "2026-12-12T11:19:22Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6907720068",
+      "title": "Two sites: public/educational and scientific, both linking into the shared model",
+      "description": "Depends on: #21 Agent: claude claude-opus-5-5 high - Public site: the immersive landing (from `refactored-setup`), educational content and the Gallery; opens the model in Normal mode. - Scientific site: plain, direct interface with research tools, the Astra specification, documentation and compiler pages; opens the model in Scientific mode. - Separate builds in the workspace; one deployed Solar System app. Site addresses (maintainer decision 2026-12-11, for now): one domain. Public site at `/` (the immersive landing replaces the current homepage); scientific site at `/science/`. Keep legacy URLs working with redirects. Subdomains may come later via redirects, so keep site paths in one place. Design is reviewed on the develop staging deploy before promotion to master.",
+      "url": "https://github.com/SDEscobedo/AstraSolaris/issues/29",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-09T22:58:02Z",
+      "updated_at": "2026-12-12T11:19:21Z",
+      "comments_count": 4,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6940062009",
+      "title": "【拆分C2】分割墙搬出（useSplitWall）",
+      "description": "> 已按 验收评论（2026-12-11，独立复核）更新：口径分叉两处已生效——① 5 个分割状态随块搬入 useSplitWall（派发硬口径优先）；② 原处保留完整解构装配（13 项）而非仅 attach/detach，依据：模板/computed/watch 消费这些名字，「只搬不改」优先；证据 .agentdocs/workflow/261211-c2-split-wall.md §口径分叉。 > 首次建单（2026-12-11，规划官；Chief二号 派，依据 `tasks/artifacts/三大文件拆分计划-20261211.md` 复核后版本）。本张是必做 14 批里的第 13 批：**C2**。 做完后：分割墙：拆分模式、把手拖动、距离输入 从 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 搬到新文件，原处只剩一行 `import` 和一行装配。界面、读数、行为一个字节都不变；src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 少 91 行左右。 Spec: tasks/artifacts/三大文件拆分计划-20261211.md（§3 切分表、§3.1 行号重锚、§5 门、§5.1 断言迁移、§6 风险） 原型: 无（本批不改界面；「行为零变化」就是验收口径） ## Parent 母单：#1242 三大文件拆分（必做 14 批，串行）。 ## 开工前（每批都要做，不能拿计划表直接开工） 1. **重锚行号**。计划 §3.1 的锚点是 `0ee0c76d` 时点，实测一小时就能漂 10–80 行。开工前在当次主干的 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 上跑 `node tasks\\artifacts\\split-plan-20261211\\tools\\fnlist.mjs src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue`，重新定位本批声明的起止行，把重锚结果贴进工单评论。 2. **重取基线**：类型门指纹条数、本批对应 spec 的套数与用例数、src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 行数。三样写进工单评论。 3. **知会当家**：本批动 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue，前一天用 `note_bot` 知会所属当家让路一天。 4. **前置未满足不开工**：见「Blocked by」。母单的开工前提（合并队列清空、根仓解冻）也必须在开工当天复核一次。 ## What to build 把 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 里这些顶层声明**原样搬到**新文件 `src/views/wardrobe-customizer/floorplanCanvas/useSplitWall.ts`（7 个）： - `splitPointFromDist`、`enterSplitMode`、`cancelSplitMode`、`onSplitDistInput`、`confirmSplit` - `onSplitHandleDown`、`handleSplitDragMove` 搬出后原处留：`import { useSplitWall } from \"./floorplanCanvas/useSplitWall\"`＋`const { attach, detach } = useSplitWall(deps)`。 搬法硬约束：**只许新增文件**；既有文件只 `import`、只在返回后挂回调；每块原样搬出、行为零变化。 ## 文件 - 新增：`src/views/wardrobe-customizer/floorplanCanvas/useSplitWall.ts` - 改：`src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue`——删掉被搬的声明体，加 `import` 与装配行。**不改任何留下的函数体。** - 改（断言迁移，§5.1）：C 的 12 个挂载 spec（`Canvas2D-918`、`CalibrationVisibility-930` 等）全绿。 - 不动：` `、` `、watch／onMounted 这类接线板、本批之外的一切。 ## 数据形状 本批不新增业务数据结构，只搬声明并固定穿参形状。 - **外部依赖**（块外声明、块内要用；必须传同一个引用）： - store - 5 个拆分自己的状态（随块搬） - 手势移动回调点 - 取消当前步 这些必须是**同一个 ref 对象**，不能 `toRef` 复制、不能深拷贝——复制就变行为（计划 §3.2 的硬要求）。 - **搬出后的装配形状**：`useSplitWall(deps)` 返回 `{ ...7 个, attach(), detach() }`；拆分状态随块搬。 - **状态不搬**：本批涉及的状态 ref 留在 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue，以同一引用传进新文件。 - **观测缝（搬前搬后必须逐字相同）**：拆分后的墙段读数、把手屏点；搬前后逐字相同。 - **断言目标文件（§5.1）**：本批搬走的符号若被 `tests/*.spec.ts` 以 `rea",
+      "url": "https://github.com/wzbzy/guoji-issues/issues/1255",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T08:08:36Z",
+      "updated_at": "2026-12-12T11:19:17Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6940059015",
+      "title": "【拆分C3】连接与对齐两条命令搬出（canvasCommands）",
+      "description": "> 首次建单（2026-12-11，规划官；Chief二号 派，依据 `tasks/artifacts/三大文件拆分计划-20261211.md` 复核后版本）。本张是必做 14 批里的第 12 批：**C3**。 做完后：连接与对齐两条命令 从 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 搬到新文件，原处只剩一行 `import` 和一行装配。界面、读数、行为一个字节都不变；src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 少 23 行左右。 Spec: tasks/artifacts/三大文件拆分计划-20261211.md（§3 切分表、§3.1 行号重锚、§5 门、§5.1 断言迁移、§6 风险） 原型: 无（本批不改界面；「行为零变化」就是验收口径） ## Parent 母单：#1242 三大文件拆分（必做 14 批，串行）。 ## 开工前（每批都要做，不能拿计划表直接开工） 1. **重锚行号**。计划 §3.1 的锚点是 `0ee0c76d` 时点，实测一小时就能漂 10–80 行。开工前在当次主干的 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 上跑 `node tasks\\artifacts\\split-plan-20261211\\tools\\fnlist.mjs src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue`，重新定位本批声明的起止行，把重锚结果贴进工单评论。 2. **重取基线**：类型门指纹条数、本批对应 spec 的套数与用例数、src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 行数。三样写进工单评论。 3. **知会当家**：本批动 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue，前一天用 `note_bot` 知会所属当家让路一天。 4. **前置未满足不开工**：见「Blocked by」。母单的开工前提（合并队列清空、根仓解冻）也必须在开工当天复核一次。 ## What to build 把 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue 里这些顶层声明**原样搬到**新文件 `src/views/wardrobe-customizer/floorplanCanvas/canvasCommands.ts`（2 个）： - `applyJoin`、`applyAlign` 搬出后原处留：`import { applyJoin, applyAlign } from \"./floorplanCanvas/canvasCommands\"` 一行，传 store 与 `markHumanEdit`。 搬法硬约束：**只许新增文件**；既有文件只 `import`、只在返回后挂回调；每块原样搬出、行为零变化。 ## 文件 - 新增：`src/views/wardrobe-customizer/floorplanCanvas/canvasCommands.ts` - 改：`src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue`——删掉被搬的声明体，加 `import` 与装配行。**不改任何留下的函数体。** - 改（断言迁移，§5.1）：C 的 12 个挂载 spec 全绿（`SnapFeedback-931`、`CanvasDomain-980` 相关）。 - 不动：` `、` `、watch／onMounted 这类接线板、本批之外的一切。 ## 数据形状 本批不新增业务数据结构，只搬声明并固定穿参形状。 - **外部依赖**（块外声明、块内要用；必须传同一个引用）： - store - 两个闸 - markHumanEdit 这些必须是**同一个 ref 对象**，不能 `toRef` 复制、不能深拷贝——复制就变行为（计划 §3.2 的硬要求）。 - **搬出后的装配形状**：纯函数导出，入参是 store 与闸状态，返回 void。 - **状态不搬**：本批涉及的状态 ref 留在 src/views/wardrobe-customizer/components/FloorplanCanvas2D.vue，以同一引用传进新文件。 - **观测缝（搬前搬后必须逐字相同）**：连接／对齐后的墙网读数（`__floorplanWalls.snapshot()`）与搬前逐字相同。 - **断言目标文件（§5.1）**：本批搬走的符号若被 `tests/*.spec.ts` 以 `readProjectFile`／`readSrc`／`read` 读文本断言，随批把读取路径改到新文件，**断言内容与期望值一个字都不改**。 ## Acceptance criteria - [ ] 行为零变化硬证据：`git diff --stat` 上原文件减行数 ≈ 新文件行数 ± `import` 那几行；新文件 `node --check` 通过。 - [ ] 类型门：指纹条数不增（基线由准备阶段重取），新增 0。 - [ ] jest：本批对应 spec 全绿，用例数不变。 - [ ] 观测缝读数：同一输入，搬前与搬后逐字相同。 - [ ] live：`verify-mall` 跑该块一条 live spec，与搬前同读数。 - [ ] 断言迁移：`git grep -n \" \" ",
+      "url": "https://github.com/wzbzy/guoji-issues/issues/1254",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T08:08:25Z",
+      "updated_at": "2026-12-12T11:19:13Z",
+      "comments_count": 2,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "4954744140",
+      "title": "Module-valued form categories and intrinsic lattices",
+      "description": "**Spec Kit owner (2026-11-25).** This issue is a record. Its requirements are requirements and tasks of the features below, whose task lists specify implementation obligations; execution follows the [repository-wide definition-first Spec Kit order](https://github.com/dzackgarza/lean-categories/blob/main/specs/002-foundational-corpus-sweeps/tasks.md#repository-wide-execution-order) (constitution M11). | Feature | Tasks | Requirements and decisions | | --- | --- | --- | | [003](https://github.com/dzackgarza/lean-categories/blob/main/specs/003-arithmetic-lattice-foundations/tasks.md) | T001–T003, T050–T052 | FR-001–FR-003, FR-034–FR-036; research D5, D27, D28 | The witness categories `GenFrame`, `BasisFrame`, `Coord` and `CoordLatticeCat` are on `main` (comment of 2026-08-11). --- > **Supersedes #13.** Complete plan/audit/correction history: #13 and the #1 ledger (north star v5, decision records 1–4). This body is the consolidated binding state. ## Scope — module-valued form categories and intrinsic lattices (the reuse spine) **Core (Foundation 0.1):** - `Bil_{R,W} : (ModuleCat R)ᵒᵖ → ModuleCat R`; `FormCat_{R,W} := Elements(Bil_{R,W})ᵒᵖ` with Mathlib's `Elements` variance documented end-to-end (morphisms satisfy `f* b_N = b_M`; no unqualified `El`). Change of value modules as a functor between form categories. General `CommRing R`; degenerate forms admitted at the base. - **Published exact sequence** ~~`0 → rad(M,b) → M → M* → A(M,b) → 0`~~ `0 → rad(M,b) → M → Hom_R(M,W) → Def(M,b) → 0` (superseded by the §18.2 correction below; `A_L` is reserved for `L^#/L`) and hierarchy `FormCat ⊇ SymForm ⊇ RadicalFreeSymForm ⊇ PerfectSymForm`. Vocabulary fixed: radical-free/separating (`rad = 0`, Mathlib `BilinForm.Nondegenerate`) ≠ perfect/unimodular (`IsPerfPair`). `Lattice R` is reserved for the arithmetic hypothesis: integral/Dedekind domain + finite projectivity, pulled back along the form projection. *(Completed by the FOUNDATIONS amendment below: the predicate also requires the form to be symmetric and generically nondegenerate ($b_K$ nondegenerate). This is the single definition of `Lattice R`. The definition in a comment, \"f.g. projective, symmetric, no further condition\", is superseded; see comment 16.)* - **Witness loci ~~(names permanent)~~** (names superseded by `GenFrame_n`/`BasisFrame_n`, FOUNDATIONS §13.5, below)**:** `Generated_n(R) ⊂ (Rⁿ ↓ R-Mod)` = surjections; `Based_n(R)` = isomorphisms; presented objects (matrix / generators-and-relations) are the t",
+      "url": "https://github.com/dzackgarza/lean-categories/issues/33",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-07-23T02:13:27Z",
+      "updated_at": "2026-12-12T11:19:11Z",
+      "comments_count": 19,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "4954744285",
+      "title": "Duals, discriminant forms, and the core-restricted functor",
+      "description": "**Spec Kit owner (2026-11-25).** This issue is a record. Its requirements are requirements and tasks of the features below, whose task lists specify implementation obligations; execution follows the [repository-wide definition-first Spec Kit order](https://github.com/dzackgarza/lean-categories/blob/main/specs/002-foundational-corpus-sweeps/tasks.md#repository-wide-execution-order) (constitution M11). | Feature | Tasks | Requirements and decisions | | --- | --- | --- | | [003](https://github.com/dzackgarza/lean-categories/blob/main/specs/003-arithmetic-lattice-foundations/tasks.md) | T006, T007, T053 | FR-004–FR-006, FR-009, FR-037; research D7–D9 | The legacy `Algebra/BilinearForm/*` files and the axioms of `EvenLat.lean` are absent from `main` at `75ddcf97`. --- > **Supersedes #14.** Complete plan/audit/correction history: #14 and the #1 ledger (north star v5, decision records 1–4). This body is the consolidated binding state. ## Scope — duals, discriminant forms, and the core-restricted functor (unit 1 only) - **Distinguish** module dual $`M^*=\\operatorname{Hom}_R(M,R)`$, metric dual $M^\\#_{b,W}$, and the adjoint image; comparisons are theorems (per #1 resolved ruling 5). Discriminant module/form built from the radical/discriminant exact sequence published by #33. - **Two quadratic conventions stated separately before any polarization lemma:** integral $Q_L(x)=B(x,x)/2\\in\\mathbb Z$ with polarization $=B$ (exact-divisibility evidence, no integer truncating division); discriminant $q_L:A_L\\to\\mathbb Q/2\\mathbb Z$ with $q_L(x+y)-q_L(x)-q_L(y)=2\\cdot b_L(x,y)$. - Discriminant bilinear/quadratic forms **by lifts**, with lift-independence, symmetry, polarization, and finiteness proved under the exact hypotheses. General `CommRing` where the mathematics allows; $\\mathbb Q/2\\mathbb Z$ + gluing genuinely $\\mathbb Z$-specific. - **Discriminant functor core-restricted to isometries** (resolved ruling 10), with the documented counterexample $`\\langle2\\rangle\\hookrightarrow\\text{Gram}\\,\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}`$ as a negative test. - **Owns the `EvenLat.lean` de-axiomatization**: real `QuadraticMap`, polarization proved, both axioms deleted (#35 consumes; no redo there). - **Isotropy root-cause fix:** every occurrence of the wrong `2 • x = 0`-as-isotropy pattern is fixed wherever it appears (flat files `NikulinGluing.lean`, `OverlatticesAndGluing.lean`, and `Algebra/BilinearForm/*`), plus the wrong $A_L/H$ in `gluing_discriminant` (correct object: $H^\\per",
+      "url": "https://github.com/dzackgarza/lean-categories/issues/34",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-07-23T02:13:29Z",
+      "updated_at": "2026-12-12T11:19:09Z",
+      "comments_count": 8,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "description": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-11T15:57:15+00:00",
+      "comments_count": 108,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50864537",
+      "title": "Ask HN: Nearly 1k job applications and zero interviews. What should I change?",
+      "description": "I've applied to nearly 1k jobs and haven’t heard back. I’m trying to figure out why before I send another batch of applications. I’m looking for full-stack in EMEA area or remote and I have 5 years of experience. If you’ve been through this, what was the first change that got you interviews? If you’ve reviewed applications for similar roles, what would you check first to figure out where I’m getting filtered out?",
+      "url": "https://news.ycombinator.com/item?id=50864537",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-12T10:58:07+00:00",
+      "comments_count": 3,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50859956",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "description": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe even local tool that product managers, engineering manager and engineers can use collaboratively to automate the engineering process? They must be working on something like this and they could win a lot of people over. Most companies are already bought into Claude Code with access to all of their data. Subscribing to the Claude Factory would be an easy upsell if it works well enough.",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-11T22:04:24+00:00",
+      "comments_count": 20,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -210,19 +246,7 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-09T10:29:58+00:00",
       "comments_count": 243,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50848919",
-      "title": "Ask HN: Should companies pay for their developers' AI token costs?",
-      "description": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?",
-      "url": "https://news.ycombinator.com/item?id=50848919",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-11T05:18:36+00:00",
-      "comments_count": 13,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -233,20 +257,20 @@
       "url": "https://news.ycombinator.com/item?id=50797973",
       "source_name": "Ask HN",
       "created_at": "2026-12-07T17:37:36+00:00",
-      "comments_count": 916,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "comments_count": 920,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "ask_hn",
-      "source_id": "50849389",
-      "title": "Ask HN: Safest file encryption tool for Linux CLI",
-      "description": "Hi folks, Like many of you, we've been following the news around AI-driven encryption vulnerabilities. We have a server where we store some database dumps for long-term archival purposes. We currently zip and encrypt these dump files using 7z with its built-in AES-256 algorithm. We're wondering if a) AES-256 is still regarded as reasonably safe, and b) whether there is a better cli command alternative we could use via our bash script. For what it's worth, we're not worried about nation-state attacks. That said, we'd like to have good safety measures in place to a mitigate against a hacker with AI somehow getting access to the files. Also, speed is not an issue - the encryption doesn't have to be fast. Thanks :)",
-      "url": "https://news.ycombinator.com/item?id=50849389",
+      "source_id": "50852567",
+      "title": "Ask HN: Parents of HN, how do you guide your kids into digital life?",
+      "description": "Beyond delaying the first device as much as possible, what's your approach? I am less interested in technical advice. It tends to change frequently.",
+      "url": "https://news.ycombinator.com/item?id=50852567",
       "source_name": "Ask HN",
-      "created_at": "2026-12-11T06:28:50+00:00",
-      "comments_count": 3,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "created_at": "2026-12-11T13:25:02+00:00",
+      "comments_count": 13,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -257,8 +281,8 @@
       "url": "https://news.ycombinator.com/item?id=50808749",
       "source_name": "Ask HN",
       "created_at": "2026-12-08T14:25:02+00:00",
-      "comments_count": 647,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "comments_count": 657,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -269,20 +293,8 @@
       "url": "https://news.ycombinator.com/item?id=50796504",
       "source_name": "Ask HN",
       "created_at": "2026-12-07T15:39:06+00:00",
-      "comments_count": 448,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50848785",
-      "title": "Ask HN: Feeling impostor syndrome as an agent-era software engineer?",
-      "description": "I've been writing code for well over a decade, and been a software engineer at a major tech company for nearly a decade now, too. And I always felt like I was pretty decent at my job. I knew the system inside and out. But lately, in our current era of AI agents, I feel that my expectations have grown so much and things have started to move so fast that I don't really know how the code base truly works anymore. It's really stressful because I'm losing my ability to evaluate what output is good and what output is bad. Being put in charge of projects where you're held accountable for things that go bad, and yet you can't even really tell if you're shipping a bad change yourself, is extremely stressful. I don't know if maybe my agent pipelines aren't robust enough or something. I don't know what it is, but I'm certainly feeling a lot more stressed than I have for the rest of my career.",
-      "url": "https://news.ycombinator.com/item?id=50848785",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-11T05:00:14+00:00",
-      "comments_count": 9,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "comments_count": 451,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -294,19 +306,7 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-07T14:06:55+00:00",
       "comments_count": 176,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50839323",
-      "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
-      "description": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?",
-      "url": "https://news.ycombinator.com/item?id=50839323",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-10T15:17:24+00:00",
-      "comments_count": 34,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -317,8 +317,20 @@
       "url": "https://news.ycombinator.com/item?id=50808369",
       "source_name": "Ask HN",
       "created_at": "2026-12-08T13:59:44+00:00",
-      "comments_count": 137,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "comments_count": 138,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50848919",
+      "title": "Ask HN: Should companies pay for their developers' AI token costs?",
+      "description": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?",
+      "url": "https://news.ycombinator.com/item?id=50848919",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-11T05:18:36+00:00",
+      "comments_count": 19,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -330,31 +342,19 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-08T13:19:56+00:00",
       "comments_count": 37,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "ask_hn",
-      "source_id": "50843208",
-      "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
-      "description": "I feel like as we keep climbing the meta layer ladder we start needing agents to manage agents on agents. But do today’s models excel at predicting the results, and outcomes from managing other models over long horizons. I’ve tried these workflows in Claude Code but I feel Opus 5.5 struggles to get predictable results from delegating to multiple other sessions. Could this be an RL issue and a lack of theory of mind of the other models in multiplayer work environments. Should benchmarks be targeting this specific skill set more and more in the future?",
-      "url": "https://news.ycombinator.com/item?id=50843208",
+      "source_id": "50839323",
+      "title": "Ask HN: Is \"automating science via AI\" just code for curing aging?",
+      "description": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?",
+      "url": "https://news.ycombinator.com/item?id=50839323",
       "source_name": "Ask HN",
-      "created_at": "2026-12-10T19:42:45+00:00",
-      "comments_count": 0,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50826155",
-      "title": "Ask HN: Is there is any open source Hacker News alternative?",
-      "description": "I like Hacker News, but I hate the fact that it's not opensource and I started hating using any single propriety service. Is there is any opensource alternative? Bonus points if it has native Android client.",
-      "url": "https://news.ycombinator.com/item?id=50826155",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-09T18:07:15+00:00",
-      "comments_count": 50,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "created_at": "2026-12-10T15:17:24+00:00",
+      "comments_count": 35,
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -366,7 +366,7 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-07T15:10:53+00:00",
       "comments_count": 27,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     },
     {
       "_kind": "pain",
@@ -378,7 +378,7 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-08T22:31:42+00:00",
       "comments_count": 14,
-      "collected_at": "2026-12-11T11:00:37.203845+00:00"
+      "collected_at": "2026-12-12T11:19:58.464834+00:00"
     }
   ]
 }
