@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:16:28.767048+00:00",
+  "updated_at": "2026-12-13T11:08:40.873891+00:00",
   "source": "Play API",
   "apps": [
     {
@@ -80,72 +80,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbIKozixCxbr1XIunbBrqpJaSQHVR-6Szf6TY3u63Ry0cI4X3W0dnXam49OE-i50OW4eRvKRd3uUmLNrGe15yAfwlwpBg",
         "https://play-lh.googleusercontent.com/pcsb/AEecphbwHdZyQC2vDdOEQwfe1vKYSK6ROkObXvaYNhj7G37pe5Ii0U6rhQMoBiqC-P5ZPJiwGoAMLUfu9GSD707nQSlBhyf3ROE",
         "https://play-lh.googleusercontent.com/pcsb/AEecphaKWNay1ofP1XS9ubQ6RYoazvxRBJfAG0hFRlcVq0H2ndBE2xhFAmsRsV2pbP_TSPU0om0oxEZ8oVJ_MJHc7TdywawPi6ua"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.mongsang.makersledger",
-      "title": "장인의 유언장",
-      "released": "2026-12-05T12:34:03Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZIHQ0d7YK3zHkOMAPV-rpMAm_5pJAhOZnMUtEnRHjGyD7I6YJmahXfHXYvwkr_C2jVdQpKEnW9sLOEz7ktmAFfqooZ1Y8",
-      "developer": "릴리게임즈",
-      "description": "스승 에드윈 크롤리가 사라진 지 얼마 안 된 항구 마을 공방. 작업대 서랍에서 나온 건 스승의 유언장과 고객 장부 한 권뿐입니다. 공방 문을 다시 열자, 첫 손님이 바닷물에 젖은 회중시계를 내밉니다. 「늘 집 서랍에만 보관했고, 물 근처에는 간 적도 없어요.」\n\n손님이 맡긴 물건을 작업대에 올리고 도구를 골라 하나씩 뜯어 봅니다. 드라이버로 나사를 돌려 풀고, 붓으로 먼지를 쓸어 내고, 확대경을 끌어 초점을 맞추고, 핀셋으로 틈에 낀 것을 조심스럽게 꺼냅니다. 그을린 금고, 멈춘 오르골, 녹슨 나침반, 등대 금고까지 날마다 물건이 다르고 여는 방법도 다릅니다.\n\n물건 속에서 찾은 흔적은 단서판에 꽂힙니다. 손님의 말 가운데 수상한 대목을 누르고, 그 말과 어긋나는 흔적을 골라 추궁하세요. 짝이 맞으면 손님은 숨기던 사정을 털어놓습니다.\n\n하루의 끝에는 인장을 찍어 물건의 행방을 정합니다. 고친 물건을 그대로 돌려줄지, 몰래 손을 써 둘지, 증거로 서랍에 넣어 둘지에 따라 돈과 평판이 달라지고, 다음 날 찾아오는 손님과 항구의 소문도 바뀝니다. 열흘 동안 쌓인 선택은 스승이 남긴 유언장의 마지막 장으로 이어지고, 결말은 네 가지입니다.\n\n진행은 날마다 저장되어, 앱을 껐다 켜도 그날 아침부터 이어서 할 수 있습니다. 세로 화면과 가로 화면을 모두 지원합니다.\n\n하루를 마치고 다음 날로 넘어갈 때 가끔 광고가 나옵니다. 인앱 결제는 없습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaPjE0iQpNfDYvaos_PrlPCFQZm1QwWjdshdCy6_5lCW8x44msqD-TqMt4tPWLp8hNfGSVMhGmM2VODrOiofjtjIfppJwd8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbVg-PzdV4qtitrtbUCJNVFHsEcsPM-PWBLlFEIMlywEqB8gsJUTK9NoqQAgwmy_yWy-L4gJRCnU7f1enb17NfcxKClgDk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb8LvC8TaWswDGoFs-tnvRnoGgtZ2RhEl3ZeEw6mZkrnKlCSJCWo9ONIAvwLGthlZPr4GwJ915ldnBmnLwDfO_BfBq15TM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaXqmpW7iQGv_2Z91-mCCnwnm9JE_XQRsmvOvbCsPl2xCOyoRfhzjD5aFN5428sCaiEkThrjn7jgEKqeyd_ua85Q5KU9Q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbZBfjiAhxwocTZQ3Y80H2vKjUyxHT2rFhdEJd4tV14Wskp1GGVicVagOGY7j8Z2pHX8G1ckCUNfNwj5Zza7uTkfbRfs0U"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.ssun.subtracker",
-      "title": "구독료 정리 - 구독·고정지출",
-      "released": "2026-12-05T08:20:13Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ1-ArIVTtjkPEfMuRwe3XIKXMS3bINzEeJ4tXaBmiSoVhKUesaPrxlhWPK4e1ENRjUQ8HoPV3DFdfiZ5kHXogqdfH6rsQ",
-      "developer": "Dev_Devil",
-      "description": "매달 빠져나가는 구독료와 고정지출을 한곳에 모아 정리하는 앱입니다.\n\n■ 한눈에 보는 매달 나가는 돈\n• 구독과 고정지출(관리비, 공과금, 통신비, 보험료, 대출 이자 등)을 함께 관리\n• 모두·구독·고정지출을 골라 합계를 바로 확인\n• 1년이면 얼마, 하루에 얼마인지, 커피 몇 잔 값인지도 알려 드려요\n\n■ 다가오는 결제\n• 월·연·주 단위 결제일을 계산해 날짜순으로 보여 줍니다\n• 결제 전 알림\n\n■ 통계\n• 연간 예산 번다운, 앞으로 12개월 결제, 이번 달 누적, 분류별 비중, 지출 순위, 결제일 달력\n\n■ 쉽게 입력\n• 넷플릭스, 유튜브, 쿠팡, 카드사, 통신사 등 90여 개 서비스 로고를 자동으로 표시\n• 원하는 사진을 아이콘으로 사용\n• 일시정지, 메모, 분류\n\n■ 내 데이터는 내 기기에만\n• 회원가입·로그인이 없습니다\n• 입력한 내용은 기기 안에만 저장되고 어디로도 전송하지 않습니다\n• 광고와 분석 도구가 없습니다\n• JSON 백업·복원, 엑셀(XLSX) 내보내기 지원\n\n한국어, English, 日本語, Español을 지원합니다.\n\n앱에 표시되는 서비스 로고는 각 회사의 상표이며, 사용자가 입력한 결제 항목을 알아보기 쉽게 보여 주기 위한 용도로만 사용합니다. 구독료 정리는 해당 회사들과 제휴 관계가 없습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbJJBkD6l0J5zqCZAAFmGYswoPfR5cwDSlpW9jJDBiJzAf-jXm2fs8FRRKc1tnbp6naWlhbKc_F6gXE0rgt9Ifleh7EEiY",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbWNthX8XTSndgAbjtECA1ZxNSYIOevmucqZ9OZDyJxnjxSKXUEpW-AB6PRBoCLVcXx4jNadfLO-sIZSG4waUHzeAcaGw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZAfjKlFkZYjKHOQNsmkj9_YBRUHCIzh1YMnYbWqKzA9uXyp_pjLTN5olYMiFTCITrObyveq7aXnqlKVyItToRkHscF3yc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaod9soBE-BuD3ktrCmmxzm4gjmGhpAZ8Ga19iGfs73nshcmksAuEGjbNQKn1RyIShz9LNW6FvtOLt-ri4qWuprUbx6SQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbNd4q1abPL7uXEbaVKr67m6MWZOc2mYXDX8XEoKno9bITbLec3vxrHjhBSv2nD3GssWW7r83hG9ywmInCiI99xvn0X-ok",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb4a2mrsC6udAHzgY3sshyyOjic8tH0ZOdoNHYylIuf46upIHuzqpSCO8wSusqqCJ91mFavUTQ-X849shbHS9ETJ5yXxtw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.zroid.randomladder",
-      "title": "Bomb Ladder 폭탄 사다리",
-      "released": "2026-12-05T07:03:37Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYgpaytUHgIkkoXblpCS28kwYYqkYYFaLHkTIA4RpPNm6uwaCHZRCqVyPtBfX9eaxhx0DURZZ03XvBJDZjiTmFdp8dZvg",
-      "developer": "2SoonSoft",
-      "description": "최소인원 3명~최대6명이서 내기를 걸고 하는 사다리 게임입니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ6UkIrAd1ID6Yyxg2b5xTkHFFPb9AOEnFOCnQ3nROcbcoVNzbUwYnY9tUJ3_GvhIILJ6kZNnJL-LcHdy2GuN4rgmy7puw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZhSgYylBISshGp3T5WEX7rHiaQ4DiLUkRlR6RACbZrv4JInFyrGmUDmaIDRkxHZuuhzk2apfqySxeQMme3IhEp4n9mxGA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaj3RGh8kWbJuzNFM2mlSsqom8WeQmoZSyoQnQR2lqFEkbkPl8J7vI2mgERfzMNFl0qajMg1A1nDfaip7Yy0Yo2OYxoSQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbFbJH4QtAtZrWMfLeEtS_QX9fxv72dNSlVSDdwJkvSXa64xB5IyRdEal1PQ2JGNxivqyuWUtX9U9GXK3qFgXYM0XTydvc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbHsxUkB8_fkxw7IcXBuS0HzBTXKc941qkl7Mb-zUp5cqKXvBkCs2dC1RGvoTfSdUir6l0RdBmKl0Tx-SHFNU7SJ0xhmA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.microcephalus.enko",
-      "title": "캡슐톡 - 뽑고 인사하는 사진 캡슐",
-      "released": "2026-12-05T04:36:05Z",
-      "icon": "https://play-lh.googleusercontent.com/Esv4z3RYfoYRsdlRwsWA4fRtmOFV7p_YbV2G-_WzjkYKGfx9htKc46zWmVxVpt9tZH6lLypJtYuT1yy7omJAGw",
-      "developer": "microcephalus7",
-      "description": "뽑고, 간직하고, 인사까지 해봐요!\n\n캡슐톡(Capsule Talk)은 한국의 캡슐 머신에서 뽑은\n사진 캡슐로 첫 인사를 보내는 앱이에요.\n캡슐 속 증명사진은 부산 남자 사진이에요.\n\n캡슐에 함께 들어 있는 QR을\n휴대폰 카메라로 찍으면 앱이 열리고\n그 캡슐 속 친구가 내 계정에 등록됩니다.\nQR이 잘 안 찍히면 사진을 찍거나\n사진첩의 이미지로도 읽을 수 있어요.\n\n캡슐을 등록한 사람만 그 친구에게\n첫 인사를 보낼 수 있고\n상대가 수락하면 대화를 시작합니다.\n\n닉네임·나이·성별과 사진으로 나를 소개하세요.\n직업은 원하는 사람만 적어요.\n내 사진을 꼭 올려 주세요.\n앱과 웹은 같은 계정을 사용합니다.\n\n앱은 무료예요.\n\n연애 상대 모집·성적 만남 요구는 금지하며\n신고·차단과 자동 이용 제한으로 안전을 지킵니다.\n\n이용약관: https://capsuletalk.microcephalus7.dev/legal/terms\n개인정보 처리방침: https://capsuletalk.microcephalus7.dev/legal/privacy\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaOsk5RfWs9X-_IkSl66TC18A5FD-0S4LXNfD4Hp5J_SjqDRFZEYRexNft53w3hzST1b6GfGtnL6EnGCX3Ka8OhzhWR0h4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha7ZnWXsNr3gIp5GDe9cx0v14De3gPluo2k3Zk9Ehf_TZS-eAUaUSd0XeBWkSzqRt_z-NQOPCqnYMyNbIeZIqHDVqfmxbE",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphapgUgYDifT8UZkDH54SdtU2VUYhMpkvod6E2LWY1CRrJ14QCWIkQsdJGll7ZitUGEgNpWQH8MK_BUk8i2aGyBuT67kfEc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY1Dyp1BRI7K366iXCTbbT-rHyGxjTyKyElAnfoapql1Z9l3rj4k9R5BrqsmXDOIwqvo6DZpStFyDaagNuHVf4fX8u8pQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaVvdBkgZ--GHoBw39y74j-r_JYUYajPm2XEjoaZ1DuCSKXs39GqmZ_LB4ZeJcAW3Sm0eUtiFxA4WMXyR9nwOrfVMvyDBMa",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ4KmYjBDAKnybhOmB6zbmlHZgLml6JE7oTaV6IvQe3ShnmNJydNK6bKrjBmBgCxB8b3XdL-OQBbfHWM41Gx6VoXHft4j1q"
       ],
       "details_version": 2
     }
