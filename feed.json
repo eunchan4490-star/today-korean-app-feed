@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-15T17:54:10.980793+00:00",
+  "updated_at": "2026-12-16T10:46:18.282279+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.rootans.wiaraero",
+      "title": "위아래로 - 3동작 한글 키보드",
+      "released": "2026-12-15T09:23:23Z",
+      "icon": "https://play-lh.googleusercontent.com/8jvNDcL9-QVaHqUOC_TTeS8OlwSYJibIpuy9LWQLsQz8adW0gnfi0EWeA3g0idXGUgBTQenomOVmeU_N9ZXe",
+      "developer": "RootAns",
+      "description": "천지인은 10번 입력합니다. 쿼티는 6번 입력합니다. 그러면 위아래로는 3번이면 끝날 수 있습니다.\n\n타이핑 횟수를 줄이고 4방향 이상 스와이프 했을 때 오타를 줄이기 위해 개발했습니다.\n\n한글 자모를 넣는 방법이 세 가지뿐입니다.\n\n· 키를 누르면 → 가운데 글자\n· 위로 밀면 → 키캡 위쪽의 작은 글자\n· 아래로 밀면 → 키캡 아래쪽의 작은 글자\n\nㄱ 을 누르면 ㄱ, 위로 밀면 ㄲ, 아래로 밀면 ㅋ 입니다.\n\n■ 왜 위아래뿐인가\n\n방향을 늘리면 키 하나에 글자를 더 넣을 수 있지만, 그만큼 외워야할 것이 많아지거나 스와이프 판정 때문에 오타가 늘어납니다.\n좌우나 대각선은 일부러 넣지 않았고 앞으로도 넣지 않습니다.\n\n사선으로 밀어도 위아래로만 판정합니다. 각도를 신경 쓰지 않아도 됩니다.\n밀다가 손을 떼기 전에 되돌리면 취소됩니다.\n\n■ 기능\n\n· 한글 · 영문 자판, 전화형 숫자 자판, 기호 자판 4장\n· 자판 맨 위 도구 줄 - 복사, 잘라내기, 붙여넣기, 클립보드 기록, 이모지, 이모티콘\n· 클립보드 기록 - 고정해 두면 밀려나지 않습니다\n· 이모지 - 기기가 그릴 수 있는 이모지를 전부 담았습니다\n· 이모티콘 - ^^ ㅠㅠ 같은 글자 조합을 따로 모아 두었습니다\n· 물리 키보드 한글 입력 (표준 두벌식)\n· 키 높이, 간격, 글자 크기, 좌우 여백을 접은 화면과 편 화면(폴더블 대응) 따로 지정\n· 색 테마 4종, 라이트 · 다크 자동\n· 타이핑 측정 화면 - 내 오타율과 타수를 직접 재 볼 수 있습니다\n\n■ 개인정보\n\n이 앱은 인터넷 권한이 없습니다.\n\n설치 전에 권한 목록에서 직접 확인하실 수 있습니다.\n\n입력한 글자는 저장되지도 기록되지도 않습니다. 클립보드 기록은 암호화해서 기기 안에만 저장됩니다.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/bjhroQ5T-7Ew9Xh6g0PklOiF9GBTmnSVvrS3TGjA2LOogdWW7V7EYoCJMW6UBpsWdIw4Ha963F1IqKDJ708S",
+        "https://play-lh.googleusercontent.com/WwL-GMgFYVWIZ5SfMmA-LiGGskF2UUaiPjKaPSVMwSMrI5eHvwA9VFO1RngBgGKtPzTEmTtEcGONpzaT3g4y",
+        "https://play-lh.googleusercontent.com/_ftGWa7GXemGEsmpivAgKh7_KSdyLm3AN3d0gTsVL3IdXatE8nx0xZnHbzMD6zgwkarZfFcM3JWPivZ3fNG_jQ",
+        "https://play-lh.googleusercontent.com/WknEwyUr2piAhFUQuSWt2jbzyBIIuqk0dI3axqYWF7N-v_ZcWDVlXkeF7vN_z3z3jtpBSssmHEf2GA9HESX_Ae0",
+        "https://play-lh.googleusercontent.com/Z8q2tuvuPmFu8uRMJCsfDOZjUBbiOfKE7-TZlcv9aDLvuDALMS8Hl9oKm7BgkFEIgRvhX0Msm3zT-WCEby2C",
+        "https://play-lh.googleusercontent.com/Ak3j7tmaE7GgMdoBBaevKl_Nt23itZfKUwCDeWxlLtHynVQLGEj9280nlTrdOXsb8T6iQXz_SawmdH-U3Icx"
+      ],
+      "details_version": 2
+    },
     {
       "id": "com.cheongsancho.twa",
       "title": "청산초 (사투리·이명으로도 알려주는 산야초 검색)",
@@ -14,6 +31,19 @@
         "https://play-lh.googleusercontent.com/JznLtOtbsg0qaMFqjDy6SnI6M6hSjHa503DtjozaRkcdx4SljvwqZl-AcLxpz5pXXCBg4-HFMtxSI_r1f-nbQA",
         "https://play-lh.googleusercontent.com/4YEpjhpLO1UBno-8dqvMXk9LC0X430a-n95OaX0OLOW3YyzKqyTi506LrWBiF0xsRWGrzISDUb3uev2uUrog5Q",
         "https://play-lh.googleusercontent.com/xY-u_a3UKchn6apKggXA_4pbERLmSDSOXo72sUaTcWOMlWC3iY-zT9LWNbXJhqCVjy4m7K2jIbB3X8csUPnR-A"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.mosindaboho.mosinda",
+      "title": "모신다",
+      "released": "2026-12-15T01:21:52Z",
+      "icon": "https://play-lh.googleusercontent.com/MGN8O0gBSv3lsNynskilAs4DcRD7GGFFseemeD6sKc1LenAZeCpSy8HpOl364KPnmeaMXlR-zhDLzWgwS55bgQ",
+      "developer": "FUBONIC",
+      "description": "빠른 매칭으로 돌봄을 도와드립니다",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/3mTEoScL4W40hYtbdNWEtTGa8kMhWCwBXxJYAFXVr4uWcKomKIz9EHlG1tx95UqNwwelUJwPqdEMZ2a0jPqyWHs",
+        "https://play-lh.googleusercontent.com/0yAe2C2ibAze11UMBSj8UBE7sNirIH4J1fusOG68Un7Q4NR8aTZFwdFMIJj6PuCYNkoobwzpBYQFttdqYQBlLg"
       ],
       "details_version": 2
     },
@@ -341,6 +371,23 @@
       "details_version": 2
     },
     {
+      "id": "com.ohiwallet",
+      "title": "오하이 월렛",
+      "released": "2026-12-11T04:29:46Z",
+      "icon": "https://play-lh.googleusercontent.com/s76Wwvr-P-9jsC__otG_bMxAnjQS1O-tWBrvDW0Mx0A369EZxOe39Qja5rkHk1yT3r1Rghxpoh6FfKtTQMGY",
+      "developer": "Hecto Walletone",
+      "description": "[가장 쉽고 안전한 디지털자산 지갑, 오하이 월렛]\n17만 명 이상의 유저와 60만 건 이상의 트랜잭션이 증명하는 신뢰.\n높은 안정성을 바탕으로 많은 분들이 선택한 디지털자산 지갑 서비스입니다.\n\n[검증된 보안, 나만 통제하는 자산]\n콜드월렛 기반으로 외부 네트워크와 차단된 환경에서 자산을 보관하여 해킹 위협을 차단합니다.\n생체 인증 또는 PIN 비밀번호로 본인만 송금할 수 있어요.\n\n[다양한 자산을 한눈에, 관리도 간편하게]\n비트코인(BTC), 이더리움(ETH), ERC-20 토큰, 카이아(KIP) 토큰까지 지원해요.\n필요한 지갑은 손쉽게 만들고, 흩어진 자산을 하나의 화면에서 확인하세요.\n\n[송금은 은행 앱처럼]\n어려운 용어나 복잡한 절차 없이, 익숙한 계좌이체 흐름 그대로 보내고 받을 수 있어요.\n\n[신뢰할 수 있는 블록체인 기술 기업, 헥토월렛원]\n오하이 월렛은 블록체인 기술 기업 헥토월렛원이 만들고 운영합니다.\n누구나 쉽게 블록체인 환경을 구축할 수 있도록 소프트웨어와 솔루션을 개발하고 있어요\n\n[서비스 접근 권한 안내]\n\n> 꼭 필요한 권한만 요청합니다. (필수 접근 권한)\n-카메라 : 이용자의 신원 확인 목적으로 신분증 촬영을 위해 사용합니다.\n- 생체ID: 스크린 잠금해제, 인증 서비스 등에 사용됩니다.\n\n> 사용자가 선택적으로 접근 권한을 설정할 수 있습니다. (선택 접근 권한)\n- 알림 수신 \n\n* 선택 접근 권한은 동의하지 않아도 서비스 이용이 가능하나, 필요한 일부 기능 사용에 제한이 있으니,\n필요 시 [스마트폰 설정 > 애플리케이션 > 오하이 월렛 > 권한] 메뉴에서 허용을 해주세요.\n\n[서비스 문의]\n웹사이트: www.ohiwallet.com\n고객센터 이메일: cs@ohiwallet.com",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/nQE-qQ0KdjrSvWgTaaTIvn6VZdQRl4h7SJZtZ4eewaxvb3uleD5ZP0dp-3iJm52RFuh-tMYUHBFYEtSiYaMb",
+        "https://play-lh.googleusercontent.com/8cfx7YwrB6zShUruPyU7QeCMirLivbc8C7Um41aFvOnlN3gU3AR0YBpv3lbLToTFmnJzNecDVaBF5cBmQEvz",
+        "https://play-lh.googleusercontent.com/_DzQX2-CULhLtzTdJTzgVyzegzXAG3UwAQkSQAkw4eyzfR5lJSJoDZ38zjpUlOYhKtjMnxELLVP_6Qgm41ne",
+        "https://play-lh.googleusercontent.com/mUvAKl0tJyTWw9uZx1exUNhbm3mFAUDk_JBmcB8b0nH-qsV0aeujT9lW77o0mYlffnpPuSwqT_rBC6g5yVCO",
+        "https://play-lh.googleusercontent.com/6L-05UdN8b5yfQBFGlzb2XHFryvuOhhxSCntlwKHblgQ0RMDGxR0FsNP1wbTvAsafUGFWYoTGiaK48z9VvC93A",
+        "https://play-lh.googleusercontent.com/87KmJgKYEeJZVS2RN6C1PZBQsc-_QcG5qV1FDGVKoQXNyftAHeltf0Tx68XAmccXp99dsCac4BoKhdKrBPieaA"
+      ],
+      "details_version": 2
+    },
+    {
       "id": "com.carfactory.car_factory_app",
       "title": "카팩토리 - 자동차 부품 중고거래",
       "released": "2026-12-11T03:29:19Z",
@@ -566,21 +613,6 @@
       "details_version": 2
     },
     {
-      "id": "com.viewzen.transitalert",
-      "title": "내려요 Naeryo - 전국 대중교통 하차 알림",
-      "released": "2026-12-09T08:36:23Z",
-      "icon": "https://play-lh.googleusercontent.com/kalErpS46Choy5Mf49Z9ntX8gmTFTNoShQXIjn4iYprv_y_IK8-1ZJaBjmYtuGOcJ6E6A0RMtQdwZpAPqvVrNQ",
-      "developer": "viewzen",
-      "description": "• 지하철 — 탄 역과 내릴 역을 고르면 남은 역을 세어 2역 전·1역 전·도착에 알려 드립니다\n• 버스 — 도시를 고르고 정류장 이름이나 버스 번호로 내릴 곳을 고릅니다\n• 기차·고속버스 — 도착 예정 시각을 넣으면 터널에서도 그 시각으로 알려 드립니다\n• 진동과 목소리 — 단계마다 짧게, 도착은 길게 떨고 목소리로도 말합니다\n• 내린 뒤 길 안내 — 고른 지도 앱으로 걸어가는 길을 엽니다\n• 다시 타기 — 최근 구간을 눌러 바로 다시 안내하고, 돌아오는 길로 바꿉니다\n\n알림은 내리는 것을 돕는 보조 수단입니다. 실제 정차·도착은 차내 방송과 표시를 함께 확인해 주세요.\n지하철은 시간표로 세어 「추정」으로 적습니다. 버스·기차는 휴대폰 위치(GPS)로 세고, 위치가 끊기면 「추정」으로 적습니다.\n\n위치는 안내하는 동안 이 폰 안에서만 거리를 재는 데 씁니다. 서버로 보내거나 남기지 않습니다.\n회원가입·로그인이 없습니다. 모든 기능이 무료이며 광고가 나옵니다. 광고는 1회 구매로 없앨 수 있습니다.\n\n자료 출처(공공데이터포털)\n• 국가철도공단 전국 도시철도 역사정보 표준데이터 — https://www.data.go.kr/data/15013205/standard.do\n• 부산교통공사 역간 거리 및 소요시간 정보 — https://www.data.go.kr/data/3033564/fileData.do\n• 대구교통공사 1호선 역 구간정보 — https://www.data.go.kr/data/15061836/fileData.do\n• 대구교통공사 2호선 역 구간정보 — https://www.data.go.kr/data/15061835/fileData.do\n• 대구교통공사 3호선 역 구간정보 — https://www.data.go.kr/data/15061797/fileData.do\n• 한국철도공사 역 위치 정보 — https://www.data.go.kr/data/15127532/openapi.do\n• 국토교통부(TAGO) 버스정류소정보 — https://www.data.go.kr/data/15098534/openapi.do\n• 국토교통부(TAGO) 버스노선정보 — https://www.data.go.kr/data/15098529/openapi.do\n• 경기도 버스정류소 현황 — https://www.data.go.kr/data/15057894/openapi.do\n• 서울특별시 정류소정보조회 서비스 — https://www.data.go.kr/data/15000303/openapi.do\n이 앱은 ViewZen 이 만든 개인 앱이며, 정부·공공기관이나 운송사를 대표하거나 그와 제휴하지 않습니다.\n\n문의: dmsystem84@gmail.com\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/e9WwG9kI8iMUS-5pkJjBJzg4xh8suYzgPjcN4jh0Me74_ptbcj2h8WNYdgXQUJMhtLj6tJc_zXko0FKmzBfe",
-        "https://play-lh.googleusercontent.com/1XrldkWjXVPEk_SCHHSFAHUePzfGHabpL4ie6orxKFmZSBR9Kfvd2Y5GxDIh5P14t2cF64hqY0jbgokDHSnGjXY",
-        "https://play-lh.googleusercontent.com/CSolP8hvhhuevOVWnhtn1aqOJ-IzRMUe8Tx5iYJ2fxgJvFfN2IczBRvvU2khYrVRAUJvw0UAm7fVotSzbpHffj8",
-        "https://play-lh.googleusercontent.com/a4y3MahKc12Kfoat5dcNgsrPcTjK7gDZlwWgqGbchvs033M6iOBuwmmvSGsFEjVQfNLs4MGGJqVIoWI9SJ3psA"
-      ],
-      "details_version": 2
-    },
-    {
       "id": "com.viewzen.receiptPrinter",
       "title": "영수증 프린터 - 블루투스 감열 프린터 인쇄",
       "released": "2026-12-09T08:32:48Z",
@@ -614,23 +646,6 @@
       "details_version": 2
     },
     {
-      "id": "com.salbye.app",
-      "title": "살바이 - 비밀 다이어트 모임",
-      "released": "2026-12-09T08:13:28Z",
-      "icon": "https://play-lh.googleusercontent.com/2c5nhN_nmKI9a2819qUM7lQJMj4NHODs_Lc00Pl6w01sqgsxJLxB7BwqVv918IiLbBXVyAXpffU1qWnosumsyw",
-      "developer": "dongnejeong",
-      "description": "혼자 하는 다이어트는 작심삼일. 살바이는 친구와 함께 빼는 비밀 다이어트 모임 앱이에요.\n\n■ 모임 만들기\n4·8·12주 중 기간을 고르고, 매일 또는 주 N회 인증 규칙을 정해 친구를 초대해요.\n\n■ 체중계 사진으로 인증\n체중계를 찍어 올리면 인증 끝. 몸무게(kg)는 나만 보고, 친구에게는 감량률과 점수만 보여요.\n\n■ 매주 바뀌는 순위\n인증하고 감량할수록 점수가 쌓여요. 매주 결과가 나오고, 마지막 날 최종 1등을 가려요.\n\n■ 함께라서 끝까지\n채팅으로 응원하고, 인증을 안 한 친구는 콕 찔러 깨워요.\n\n■ 갤럭시 워치(Wear OS)에서도\n워치 앱에서 내 모임의 오늘 인증 현황과 내 순위, 남은 날을 확인해요.\n타일을 추가하면 오늘 인증할 차례인지, 내 순위와 남은 날, 오늘 인증한 사람 수를 바로 볼 수 있어요.\n워치 페이스의 정보 표시(컴플리케이션)에 살바이를 넣으면 남은 날(D-day)과 내 순위가 시계 화면에 보여요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY2C2ICAB7xuaSX2qFzaRg4dLNgIOgG7sAe-9VKN30K7XQhR_915LHofe0LrK1qb7dg-zepXhhYTgsNVwJrvo3FMFDek8M",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbKZlFtUDgH8FyTO9tp2rxeL0_X64MPw04kMM4Yt0WWuEC_ahFbLm9J4zUuSh6a2P8Y508ejHdKE23P9hPPjIw2UYycHTLd",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYYEe2dPF5_HcaxrVcEa9krAfO1VqWuY7Azd0j1u6WKssR6fVVF3XDhJVUhiGRMdc2rczcFxDvRakctMYado6uyH2zVRRc9",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha1HqpHVyBfy8mZ4czO8ueoIs-Cl3fXntMrOhhTz_f3eqSS-Bm7UAGjNrqsXXxJwvwRV46xfSI-yNLqCR1aZnNBNauFFis",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYCafbMVK6_Tt41OvyjxgLFjo1Y1hRZXRpM5K07kkBjeUdC8jMRTl7j8oCbHJiFHMz5FZYWDNg6hnQTHqubx8uRMMc4GP8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbposmKachuuruCYIB_qfW-IEIydAaIs3fXHrnxxf8Y7BITzdjDERJhGq1Znf_uO5VFxl8UfkT3eN17N5ZOsUKGZgOjHDhK"
-      ],
-      "details_version": 2
-    },
-    {
       "id": "com.flipflap.fortune",
       "title": "달빛사주 - 신년운세, 오늘의 운세, 궁합",
       "released": "2026-12-09T05:54:53Z",
@@ -646,123 +661,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphaobmp3tjbsjc4d9R0evh4taoahRBLUF79u3dXsFnud_kzqnyC2Ank2680Yi3V6wxXHSHZtbGp7LQ_McozpJhiKMci1LQ"
       ],
       "details_version": 2
-    },
-    {
-      "id": "com.coffeefree.mallownest",
-      "title": "말랑둥지: 정리하고 꾸미기",
-      "released": "2026-12-08T23:02:07Z",
-      "icon": "https://play-lh.googleusercontent.com/CahR91wlMkCx696A_223rgHFzYmOlSzNbscwXvtBSVlIBoFPQ7lDghMLV_L3J0-N9mm4wEzdA_9rz8Ua7JS2HkM",
-      "developer": "커피프리",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.terablack.mytodo",
-      "title": "나의 할 일",
-      "released": "2026-12-08T20:30:30Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZHWFToTv2wv1nitEOecBc5AkYCR1zUeUsKIHnrwH4im6oCJxKM0QIJPOV01J3MQHDJ3EK67nfB4o1uroV791RBnfTEBZ8",
-      "developer": "TeraBlack",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.betterlifeapps.officeworker",
-      "title": "회사원 키우기 직장인 키우기 - 신입사원키우기 회사게임",
-      "released": "2026-12-08T19:12:38Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZGVOmc1vz3EAkqk-IA7WTLHwUfILax6STr10WzrUo2o4RkXpcrXL-0XKc8mDV3PounnbrUeqdsgYpQGSBEv8n20bH-_r6L",
-      "developer": "BetterAppsSoft",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.buildapps.hang_man_korean",
-      "title": "행맨 게임",
-      "released": "2026-12-08T16:26:38Z",
-      "icon": "https://play-lh.googleusercontent.com/kWpgeRWo7-S9pQixYBUn_B4xckulUku68AlOJeD-ZSZvfTcmOHW8CEvedza6Yi-cqJFqEonEkmK5rYc91y454iA",
-      "developer": "BuildApps Studio",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.goodandgoodsoft.examstudent",
-      "title": "고3 키우기 학생 키우기 - 수능 공부 시뮬레이션",
-      "released": "2026-12-08T15:48:41Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaIjaN55IwdxzvZp4darHAgPJS5njr3BhToAgn3O5Gmb-OwLhqWmKMBDdNt9nDSxNM-yjvbJX6JLxTw0AQPi2tWJFLqjU8",
-      "developer": "굿앤굿",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.swu.dorm",
-      "title": "swu 기숙사 샬롬하우스 국제생활관",
-      "released": "2026-12-08T13:55:53Z",
-      "icon": "https://play-lh.googleusercontent.com/QTZCd7OYRiZIXIYWLHobjI10ftHrFX5XOAJEq1MOFGgVmVHnSY2zqL8Z3TyogN-Xw-NRjLZe-BaFpfiS_wTKCA",
-      "developer": "한라산구름",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "cc.ssul.enoughdefense",
-      "title": "언제까지 디펜스만 할 거냐: 이제는 공격이다",
-      "released": "2026-12-08T13:29:21Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdFMEG2XmXFKhwvzWJcHVZiP2MZBr0IvMu6VdVO6-JDkRnwP9RXbTB-IESPW4mOI7yXqLbykh_BNSy1N_w1Z8dyt2UPCE",
-      "developer": "SSUL",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.pkk82.karaoke",
-      "title": "흥얼: 노래방 번호 찾기, 음역대 측정",
-      "released": "2026-12-08T13:15:08Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpharnAiPOoqMRjp5-hOaoSg9Ld9bmBDHDLNdK9SAEC6v2jntLgD2nbmJMqwc68mgC5qABA1r4LfJauqDXixUtLHcP5asIw",
-      "developer": "Trevv",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "com.cafe24.ec.pluszium0815",
-      "title": "아이백서",
-      "released": "2026-12-08T07:50:03Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYW52jL9IPEGIBvfNzlUeaLFwNPTUDPhOfLyfhGrLVm-CA2dbBFWln1VKHekV4Q6xLKZF5ov2R2yq_YNcwJ_I_b_K67ZA",
-      "developer": "cafe24 PRO 2",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
-    },
-    {
-      "id": "me.ponglife.lumi",
-      "title": "루미 - 하루 한 줄 마음기록",
-      "released": "2026-12-08T01:52:28Z",
-      "icon": "https://play-lh.googleusercontent.com/tTJTDaIg75Z633_87w9uc4wsZ5vxUhlOWvJubgGMoc8PTJf-wi0cAZTy1o0Ff4Tdaw-0L-6qZPaAbH7DGlFIKJg",
-      "developer": "(주)퐁",
-      "description": "오늘 있었던 일, 마음에 걸린 일을 한 줄이라도 남겨 보세요.\n루미는 거창한 다짐 대신 부담 없는 하루 기록에서 시작해요. 쓰기만 하면 그날의 마음을 알아봐 주고, 감정별로 정리해 드려요.\n\n■ 하루 한 줄 기록\n· 글로 쓰거나 말로 편하게 이야기해요.\n· 기록마다 \"○○한 날\" 같은 제목과 대표 감정 하나가 붙어요. 감정은 내 말로 직접 고칠 수 있어요.\n· 달력에서 지난 기록을 날짜별로 다시 볼 수 있어요.\n\n■ AI 루미와 대화 (기관 연결 시)\n· 기관과 연결된 분께 제공하는 기능이에요.\n· 더 하고 싶은 이야기가 있는 날엔 채팅이나 음성으로 AI 루미와 이야기해요.\n· 대화를 마치면 나눈 이야기가 리포트로 정리돼요.\n· 루미는 AI예요. 내 이야기를 들으며 마음을 함께 정리할 뿐, 진단하거나 처방하지 않아요.\n\n■ 내 마음 살펴보기\n· 이번 주에 어떤 감정이 자주 나타났는지 한눈에 볼 수 있어요.\n· 우울감·불안감은 대화로, 스트레스는 카메라로 일주일에 한 번 살펴볼 수 있어요.\n· 결과는 진단이 아니라 지금 내 마음을 돌아보는 참고 자료예요.\n· 스트레스 측정은 전면 카메라가 있는 휴대전화에서 쓸 수 있고, 일부 오래된 기기는 지원하지 않아요. 카메라 영상은 저장하지 않아요.\n\n■ 잠깐 쉬어 가기\n· 오늘의 픽: 매일 새로 고른 이야기, 음악, 영상을 만나요.\n· 리추얼: 일상에서 해 볼 수 있는 작은 행동을 골라 실천해요.\n· 명상: 짧은 명상으로 잠시 숨을 골라요.\n\n■ 광장\n· 오늘의 마음을 글로 나누고 서로에게 위로를 보내요.\n· 글에 달리는 댓글은 AI가 써요.\n· 불편한 글은 신고하거나 작성자를 차단할 수 있어요.\n\n■ 안내\n· 만 19세 이상을 위한 서비스예요.\n· 루미는 의료 서비스가 아니며 진단이나 치료를 하지 않아요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZWEKcLndCufxHXUVwQZhS09PjEob8EDKplU8-XTfinV2TMcS8oysKVM5l1nQ3DwPEovGSiyI5XnYymFx4lhAwoa6ELrGe6",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZrNz28hPP0T3b4y083s0OddqjZioJO267sfl70ZwbuTV8Pbz96L5IxmXejmJrFivK47JNV-15zeb1S_WCm26zlvfQE5GUt",
-        "https://play-lh.googleusercontent.com/GAZjpOMgX8NQge8eKNRMdVfrOH966RE9F4y-iUkGLID7UujTx5DM3T6UdTyefKNuFA0xzSYGt5mJ9CGyK9yo9bA",
-        "https://play-lh.googleusercontent.com/gEwShM7bI6uqNW1aRXF0EP7v0DP2Ra8fYvqQIaFp-HjL-1XGptuMsWrq1jNETcDrs7z9WeoeB0uAYomPU4WNmA",
-        "https://play-lh.googleusercontent.com/iJC5GSQbNzGiOc9myGj6KBxrzRH1YlDpMbo9dP4Vclm7oZehyqfNBZKBPFJsxd82zTPxuQXHhbie4ygUielZ4g",
-        "https://play-lh.googleusercontent.com/Tm0lSsEAHNS5oPydus7W6lwgKgfIkG9QVCUDM07-T_5v-mh6ocjz5YF3DdJBcqC25bzV1qBR1f74VcRjldV6vqQ"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.apptrackr.dkbible",
-      "title": "성경과 음성",
-      "released": "2026-12-08T01:51:01Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY-s0reeeqcCGxPTm9piz6gQ55ZJ551O8PTVVD-Y6VhQKjEtZUGHktOkWrj6M309LKLspzDH5hZeoFNmAaTlU9M7M7jGLo",
-      "developer": "Apptrackr",
-      "description": "",
-      "screenshots": [],
-      "details_version": 0
     }
   ]
 }
