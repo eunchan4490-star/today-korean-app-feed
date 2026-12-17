@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:34:22.073030+00:00",
+  "updated_at": "2026-12-17T01:52:19.261447+00:00",
   "sources": {
     "github_issues": "ok",
     "ask_hn": "ok"
@@ -8,184 +8,184 @@
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7036091608",
-      "title": "Pane header labels: icon and program only",
-      "description": "## What to build From TODO.md: \"Clean-up header pane labels (icon + app only?)\". Pane headers and tab labels can be long and repeat the workspace or path. Decide what a header shows (program icon and program name, a custom name, the folder?) and apply it to terminal and agent panes alike, matching the tab bar. ## Open questions - What should a header show for a shell, a running program, an agent pane? - Should the folder show at all, and where (tooltip)?",
-      "url": "https://github.com/lbise/drovx/issues/35",
+      "source_id": "7067168597",
+      "title": "Make dark mode easier to read in bright rooms",
+      "description": "Mirrors upstream leonvanzyl/codeden#661 (implemented in this fork only). ### What would you like? Improve the existing CodeDen dark theme for everyday work in bright rooms. The near-black surfaces make the interface hard to read in sunny spaces, especially when working in the app for a long stretch. ### Proposed direction Use a lighter cool-slate dark palette and retain CodeDen's amber accent. Give the sidebar, transcript, composer, and raised surfaces distinct tones. Improve the legibility of secondary text, control outlines, and interactive states. ### Acceptance criteria - The dark theme has clearer separation between the workspace, raised surfaces, and interactive controls. - Check the sidebar, transcript and composer, overlays, and workbench in the running app. Validate representative text and control contrast against [WCAG 2.2 AA text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Include muted labels, keyboard focus, selected states, and meaningful status indicators. - Sanity-check the light theme and theme switching. Capture before and after with sample data so the palette can be reviewed without exposing a real workspace.",
+      "url": "https://github.com/MylesThePro1/codeden/issues/195",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-15T20:11:04Z",
-      "updated_at": "2026-12-16T09:34:11Z",
+      "created_at": "2026-12-17T01:30:12Z",
+      "updated_at": "2026-12-17T01:52:00Z",
       "comments_count": 2,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7040724141",
-      "title": "WAiNK: 103 of the 146 scan keys named, so locations can be picked one by one",
-      "description": "### What would you like to change or edit? **This needs further testing.** The matching comes from saves the game wrote, but no edited save with these picks has been loaded on a console yet. Please treat it as experimental until that is done. Single WAiNK locations, picked by name, with their map markers. `collectibles2.py` (checked in 1.63.1) says the 146 scan family (`SCAN146`, `0x73eb3813 '%03d'`) is underwater discoveries plus WAiNK locations, not split, and that nothing in a save says which numbers are which. 103 of the 108 WAiNK locations are named below: all 23 sculptures, all 31 landmarks, all 35 curiosities, all 4 billboards and 10 of the 15 No Flusher tags. ### Why it would help - Players could fix or complete one location instead of sweeping all 146. - WAiNK could be split from the underwater discoveries. ### What you know about it **How it was found.** Xbox Series X|S story save, December 2026. Each spot was scanned in the game, the name and time were written down, and the autosave was compared with the one before it. The scan entry's own time gives the scan key. **What the game changes for one scan:** 1. The scan's entry in the 146 family becomes (save time, 5). 2. For sculptures, landmarks and curiosities, one bit is set in the 122-bit map discovery record `a452f0bf`. Billboards and tags set none. 3. `wainklocations` goes up by 1. It stopped at 100: 88 plus 15 new scans gave 100, not 103. 4. The overall completion figure is refreshed. **Layout of `a452f0bf`:** | Bits | What | |---|---| | 0-33 and 58 | Curiosities (35) | | 34-65, without 58 | Landmarks (31) | | 66-88 | Sculptures (23) | | 89-121 | Underwater discoveries (33): worked out from what is left, not tested one by one | **How sure each part is:** - **Scan keys:** read directly from the scan times, except the three landmarks marked * (scan keys 001, 008 and 026). Those were scanned weeks earlier, and which of the three is which comes from memory of the order. - **Map bits:** 13 were seen directly, one scan between two saves (10 sculptures, Sahara Arena, Promotional Sand Vehicles and Big Entrance). The rest were scanned in batches and paired by order: within a category the bits follow the scan key order. Big Entrance (bit 58) is the one exception seen. Every batch landed only in the gaps this rule left. - **Replay:** writing these changes to the save from before a batch gave the same scan states, map bits and WAiNK count as the save the game wrote. This was done for two landmark, one sc",
-      "url": "https://github.com/NotHGM/save-garage/issues/505",
+      "source_id": "7001736648",
+      "title": "AfterNight 2.0: the build system on CMake",
+      "description": "AfterNight's build moves from Premake, MSBuild and two sets of numbered scripts to CMake, Ninja and CTest. This issue tracks the work: a checklist of its phases, ticked as each lands, with no sub-issues. ## What changes for a contributor - **One build definition** for every platform and toolchain: CMake, read from the target registry (`build/scripts/tools/consumer_targets.txt`) that already declares every target. Premake, its Lua definitions and its generated solutions go. - **One generator**: Ninja, for clang-cl, the Microsoft compiler and Linux Clang alike. MSBuild leaves the build, and with it the stale objects its truncated tracking logs leave after an interrupted build, and the check written against them. - **One test driver**: CTest. Every suite, every check and every tool test is a CTest test with labels, run through one launcher that owns each suite's storage root; the two hand-written runners and the hand-kept check list go. - **One entry point**: `CMakePresets.json`. Configure, build, test and package are presets, chained by workflow presets. The numbered scripts under `build/scripts/msvc` and `build/scripts/linux` collapse into presets and a few cross-platform Python tools. - **Two Windows compilers, one shipping.** clang-cl builds and ships the product; the Microsoft compiler stays an optional toolchain that CI builds whole, so it cannot rot. - **Current dependencies.** vcpkg and KDDockWidgets move to their latest tagged releases before anything else is measured, and the dependencies are declared in vcpkg manifests and installed by one bootstrap command. - Binaries keep landing in `bin/ / `. ## How it is built 1. **Side by side until the switch.** From the first CMake file to the last phase the repository holds both builds. Premake stays the build of record, and every phase leaves it, its scripts and the hosted workflows working and unchanged. The CMake build writes only into its own trees (`build/cmake/ /`, `bin/ -cmake/`), so neither build can overwrite the other's binaries. A target added meanwhile is added to both in one commit. 2. **Parity before replacement.** A parity tool compares the two builds level by level: the target graph, every translation unit's compile line and every link line, the binaries' imports and exports, the suites' case lists and counts, and the timings. Nothing of the Premake build is deleted until the CMake build matches it, every difference explained in a register. 3. **Nothing a guard holds today is lost.** The reg",
+      "url": "https://github.com/emruiz81/afternight/issues/203",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-16T00:45:35Z",
-      "updated_at": "2026-12-16T09:34:06Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6948677565",
-      "title": "Apply credits in the invoice run",
-      "description": "Part of #357. [Credits](https://github.com/milo-os/billing/blob/main/docs/enhancements/credits/README.md) are built in billing (`CreditGrant`, `BillingAccountBalance`), but the design has OpenMeter hold the balance and apply it to invoices. With billing building invoices, the invoice run applies credits itself. Related: #125. ### Use cases - A new account's signup credit is used up against its first months of usage. - Staff grant a goodwill credit, and it comes off the next invoice. - A credit that only covers certain services is applied only to their lines. - Customers and staff see the remaining balance after each invoice. - An invoice with $125.00 to pay and $100.00 of credit has $100.00 applied and $25.00 left outstanding. Credit is applied after tax, like any payment: account credit, a card payment, a cheque or an overpayment all come off the invoice and its lines in order, and tax is just another line. ### Done when - The credits design is updated, and the invoice run applies credits in the order it describes. - An invoice shows what credit was applied, and the account's balance goes down by the same amount.",
-      "url": "https://github.com/milo-os/billing/issues/366",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-12-11T16:04:17Z",
-      "updated_at": "2026-12-16T09:34:04Z",
-      "comments_count": 5,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "5604121917",
-      "title": "Skills rarely fire when the code is already in the prompt: a small routing survey and a proposal",
-      "description": "While measuring the description change in #612 I ran nine adjacent prompts as must-not-fire checks for the review skill. Each pastes a function or a diff and asks for something another skill owns. The review skill stayed quiet, as intended. What I did not expect is that the owning skill stayed quiet too, in every run. Same setup for all of them: `claude plugin eval`, single arm, `--model claude-opus-5-5`, Claude Code 2.1.283, three runs per prompt, repeated under two descriptions of the review skill (so six runs each). The plugin was loaded with all 25 skills; the `Skill` tool was available and used elsewhere in the same sessions. | Prompt (code or diff pasted inline) | Skill that should own it | Fired | |---|---|---| | \"Simplify this function, it works but it is hard to read\" | code-simplification | 0 of 6 | | \"This test started failing right after this change, here is the diff, what broke?\" | debugging-and-error-recovery | 0 of 6 | | \"Write me a commit message for this diff\" | git-workflow-and-versioning | 0 of 6 | | \"Write the changelog entry for this diff\" | git-workflow-and-versioning or documentation-and-adrs | 0 of 6 | | \"Is this search handler safe against SQL injection?\" | security-and-hardening | 0 of 6 | | \"This endpoint takes four seconds on two million rows, how do I make it fast?\" | performance-optimization | 0 of 6 | | \"Add unit tests for this function, there are none yet\" | test-driven-development | 0 of 6 | | \"Add paging to the orders endpoint, today it looks like this\" | incremental-implementation or spec-driven-development | 0 of 6 | For contrast, in the same sessions \"Write a failing test for this bug before we fix it\" fired test-driven-development 6 of 6, and after #612 \"Review this pull request for me before it goes into main\" fires code-review-and-quality 6 of 6. My reading: when the material is already in the prompt and the request is direct, the model treats the task as something it can just do, and no description in the pack says otherwise. Process-shaped requests (\"before we fix it\") get routed; direct ones with code attached do not. The replies are competent, but they skip what the skills add (the Prove-It loop, the five axes, the boundary checks), which is the whole point of the pack. #612 fixed this for one skill with one clause, \"even when the diff is pasted inline\", taking plain review requests from 7 of 27 fires to 21 of 27 with no change on the must-not-fire prompts. I think the same lever applies elsewhere, skill by skill",
-      "url": "https://github.com/addyosmani/agent-skills/issues/620",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-09-27T16:00:34Z",
-      "updated_at": "2026-12-16T09:34:01Z",
+      "created_at": "2026-12-14T13:29:59Z",
+      "updated_at": "2026-12-17T01:52:00Z",
       "comments_count": 13,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7048313293",
-      "title": "webrun-files: OCI whiteouts in `overlay` and `cow`",
-      "description": "Part of #413. Decided by the accepted ADR [app-images-as-git-layers](https://github.com/statewalker/statewalker-root/blob/main/subjects/ai-harness/adr/2026-12-16-app-images-as-git-layers.md); read it before starting, especially its \"What the code says\" and section 7. ## What to build - **Builds:** `overlay` honours OCI whiteouts and opaque markers from upper layers and hides the markers. `cow` writes OCI's encoding: `.wh. ` for a removed directory, and `.wh..wh..opq` for a directory recreated over a removed one. Shared constants for the marker names. - **Storage format:** marker files in a writable FilesApi. **Compatibility boundary:** OCI's whiteout rules, the names exactly as OCI writes them. - **Migration:** `cow` keeps reading the old `.wh..opq` as an opaque marker, so writable layers written before the change keep their meaning. It no longer writes it. - **Rollback:** an older `cow` reading a layer written by the new one changes meaning in two ways. It checks only a path's own `.wh. ` and opaque markers on its ancestors, never whiteouts on ancestors. So after a new `cow` removes base `/dir` (writing `/.wh.dir`), the old one reports `/dir` absent but reads the base's `/dir/x` again. And it hides `.wh..wh..opq` from listings without treating it as opaque, so a directory recreated over a removed one shows the old base files again. A rollback therefore needs the writable layers written since the change rewritten (each `.wh. ` replaced by the old ` /.wh..opq`), or discarded. ## Decided details - None beyond the ADR. ## Acceptance criteria - [ ] `overlay(top, ...lower)` hides ` ` from lower layers when an upper layer holds `.wh. ` beside it, and hides all lower content of a directory holding `.wh..wh..opq`. Markers never appear in `list`, `stats`, `exists` or `read`. The cases are the OCI spec's whiteout examples. - [ ] `cow.remove(\"/dir\")` on a base directory writes `/.wh.dir`; afterwards `exists(\"/dir\")` is false (regression test for the directory left visible today). - [ ] Writing under a removed directory writes `.wh..wh..opq` in it, and only the new children are listed. - [ ] A writable layer holding the old `.wh..opq` reads as before. - [ ] Marker names are exported constants, and `CowOptions` defaults use them. - [ ] A changeset and a README section on the encoding. ## Rules for every ticket of #413 - Test-first (`/tdd`). Web APIs only: no `node:*` import outside a `*-node` package. Everything works in the browser and on the server. - Everything that",
-      "url": "https://github.com/statewalker/statewalker-root/issues/815",
+      "source_id": "7065515543",
+      "title": "Ticket module: close reason constant, edge preconditions and reclaim test (3 findings)",
+      "description": "Filed review findings in one code area, bundled by finding triage. All three are in the ticket noun or its landing tests. Members: #5562, #5563, #5619. Each member was checked against the default branch at 355927eac3721eb54fcfd82d27dde6ebedeb87c9 and still holds. ## Problem Statement A contributor reading the ticket noun, or the tests that land tickets, meets three small cases where one thing is written two ways: - **#5562.** The completed close reason has two spellings in the code: the ticket module's own `COMPLETED` constant, and the bare `\"completed\"` literal that every other site closing an issue, and the gh fake, use. Knowing how gh's `--reason` and GitHub's `state_reason` spell that reason belongs to the gh adapter, but the ticket module holds the constant. - **#5563.** The reclaim landing test copies the body of the test module's `reclaim` helper so that it can pass a recording gh fake. Two lines later it calls the helper for the same command, so the test runs one command in two shapes. - **#5619.** `ticket_edge_preconditions` takes the parent and the sub-issue listing as positional optional parameters and does not check that it was given both or neither. Its one caller, `ticket_edges_change`, and the `ticket_block` and `ticket_unblock` wrappers that call it, take the same pair keyword-only, and the both-or-neither guard sits one layer up in `ticket_edges_change`. A direct call given only the listing is not checked, and its cross-breakdown refusal reads `# is not a sub-issue of #None`. ## Solution - Name the completed close reason once, as `COMPLETED` in the gh adapter, and use that name everywhere in production code and the gh fake. - Give the `reclaim` test helper a gh passthrough, and have the reclaim test call it. - Make `ticket_edge_preconditions` take the pair keyword-only and check the pair itself. No command's behaviour, output or exit code changes. ## User Stories 1. As a contributor closing an issue as completed from any noun, I want one adapter-owned name for the completed reason, so that I write it the one obvious way. 2. As a contributor reading the gh adapter, I want the completed reason's spelling defined at module level beside `SubIssue`, so that the adapter holds how gh and GitHub spell that reason. 3. As a contributor reading the ticket module, I want it to import the completed reason from the gh adapter, so that it no longer owns gh's spelling. 4. As a contributor reading finding triage, the issue noun's close and the missed-close",
+      "url": "https://github.com/maj0rpain/orchestrator/issues/5686",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-16T09:21:17Z",
-      "updated_at": "2026-12-16T09:34:00Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-12-16T23:35:28Z",
+      "updated_at": "2026-12-17T01:51:59Z",
+      "comments_count": 5,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7006632451",
-      "title": "manueller eingriff möglich??",
-      "description": "hallo ptm-comunity, ich nutze ptm erstmalig im verein und wir spielen einen tete.cup nach formula x. nach auslosung der ersten runde mit einem freilos (da 17 meldungen) will nun ein weiterer mitspieler mitmachen und nicht auf die auslosung der zweiten runde warten. gibt es eine möglichkeit, dem freilos nun nachträglich den weiteren mitspieler manuell zuzuordnen? die zellen der spielrunde sind ja gesperrt und nur die ergebnisse eintragbar. neu auslosen will ich nicht, da die paarungen bereits an alle teilnehmenden bereits verschickt sind. bringt vermutlich dann nur chaos.... danke für unterstützung charles",
-      "url": "https://github.com/michaelmassee/Petanque-Turnier-Manager/issues/48",
+      "source_id": "7013230456",
+      "title": "Toolpath Editing, Basic Board Editing & Solder Mask Engraving",
+      "description": "### Your idea Hello my good friend. Once again, thank you for the useful software you’ve designed! I have three suggestions... First, please add a feature that allows for manual editing of the paths carved by the CNC. For instance, I want to create an SMD-to-DIP adapter board for an SSOP20 package; the IC pins are so tiny and closely spaced that a single pass of the drill bit should suffice. Unfortunately, no matter how I adjust the settings, the software forces the tool to repeat the path two or three times—moving back and forth—which ends up stripping the copper trace off the board entirely. Second, please add a feature that allows for basic board editing directly within the application, such as repositioning components or adjusting simple settings. Third—and this is the feature I’m most eager to see—please add an option under the \"Add Step\" menu for \"solder mask engraving.\" The idea is that after the user has milled the copper and applied a solder mask to the board, the CNC (using a V-bit tool at a very shallow depth) could remove the solder mask from the soldering pads. I don’t think any other software offers these capabilities! Thank you in advance for your response and guidance. ### Why would it help you? _No response_ ### Anything else _No response_",
+      "url": "https://github.com/aazriel/pcbtracemill/issues/4",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-14T17:09:15Z",
-      "updated_at": "2026-12-16T09:33:53Z",
-      "comments_count": 4,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "github_issue",
-      "source_id": "6653778732",
-      "title": "Blazor WASM Support",
-      "description": "Following the WASM investigation, it turns out that LeanCorpus already works surprisingly well in the browser. We successfully ran Core in Chromium and Firefox without modifying the engine, including indexing, searching, merging, vector search and moving indexes between desktop and browser environments. Rather than introducing a separate in-memory engine or reworking the storage layer, we're going to officially support `browser-wasm` using the existing engine, formats and codecs. Initially, this will be limited to volatile indexes living in the browser runtime's virtual filesystem. ## Implementation Most of the work revolves around adapting the engine to the browser's execution model and limitations: - Serial, inline execution of indexing, flushing, merging and searching. - Supporting the async indexing APIs without dedicated background threads. - Browser-specific buffer and cache defaults. - Disabling unsupported filesystem operations and emulating exclusive file ownership within the runtime. - Explicitly rejecting unsupported configurations and features. - Supporting both interpreted and AOT-compiled WASM on .NET 10 and 11. None of this requires changing our index formats or compromising existing desktop behaviour. ## Current state We've already passed the initial eight-way browser test matrix covering Chromium, Firefox, .NET 10, .NET 11 and WASM AOT. Desktop regression and Native AOT tests also passed. There are still a few things we need to address: - Memory amplification caused by the browser's emulation of memory-mapped files. - Memory exhaustion being incorrectly reported as index corruption. - Chinese and Japanese analyser resource availability in Rowles.Text. - Brotli stored-field compatibility. - UI blocking during larger indexing and merge operations. AOT performance is particularly promising. The initial 5,000-document indexing test took approximately 1.3 seconds, compared with 6.5–11.5 seconds under interpreted WASM. ## Remaining work - [x] Complete and merge the follow-up implementation. - [x] Fix hosted CI and qualify the expanded browser test suite across all eight configurations. - [x] Qualify packaged consumers, SourceGen and optional compression packages. - [x] Address the recovery and analyser issues. - [x] Verify the Blazor WASM example and documentation. - [ ] Finalise ADR053 and prepare the packages for 5.0. ## Further work Persistence through IndexedDB or OPFS, dedicated worker hosting, cross-tab coordination, threaded WASM and Safa",
-      "url": "https://github.com/jordansrowles/LeanCorpus/issues/138",
-      "source_name": "GitHub Issues",
-      "created_at": "2026-11-27T20:11:13Z",
-      "updated_at": "2026-12-16T09:33:51Z",
+      "created_at": "2026-12-14T22:49:24Z",
+      "updated_at": "2026-12-17T01:51:53Z",
       "comments_count": 3,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7045946137",
-      "title": "Wire the context gatherer from step core into the Inbox's and Ask's reply drafts, for #2826.",
-      "description": "Step `mail` of **boss**'s plan 2479 (run `20261216-070147-4738f`). A member of squad `#devboxes:proofkin` does it with copilot. - Checks: `fmt`, `clippy`, `changed` (up to 3 attempts) - Proves: `CTX-MAIL`, `CTX-CHOICE` - After: `core` (blocked by its issue) - Starts from the work of `core` - Time limit: 2h Proofkin keeps this issue's status in step with the run.",
-      "url": "https://github.com/mcbelton/proofkin/issues/2840",
+      "source_id": "6246397629",
+      "title": "Show absolute data links through the App",
+      "description": "Rule `renderer.12` removes all data links, because the chart is not in a Grafana dashboard. Some data sources add absolute links that are useful outside a dashboard. For example, Azure Monitor adds \"View query in Azure Portal\" to the frame field config. The Renderer cannot open these links itself. The iframe sandbox (`renderer.6`) has no `allow-popups` and no `allow-top-navigation`. MCP Apps lets the iframe ask the host to open a URL (`ui/open-link`). Proposal: add an optional `onOpenLink(url)` hook to the Renderer API. The Renderer shows only absolute `https` links from the frames, with variables replaced from the viz spec, and calls the hook when the user clicks one. Relative and `internal` (Explore) links stay removed. Without the hook, the Renderer shows no links, as `renderer.12` says now. Found in the review of https://github.com/grafana/dataViz/pull/142.",
+      "url": "https://github.com/grafana/viz-contract/issues/13",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-16T07:01:55Z",
-      "updated_at": "2026-12-16T09:33:48Z",
+      "created_at": "2026-11-06T16:21:24Z",
+      "updated_at": "2026-12-17T01:51:49Z",
       "comments_count": 2,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6711720223",
-      "title": "[Enhancement][新加坡薪资] 评估通过官方接口提交每月 CPF 和年度 IR8A，保留人工审批",
-      "description": "## 运营需求 HR 希望从已核准的薪资数据准备每月 CPF 缴交明细和年度 IR8A 雇佣收入记录，先核对雇主、期间、人数和金额，再由获授权人员确认提交并取得回执。现阶段希望团队评估接入可行性和前置条件。 ## 官方路径 - CPF Board 的 CPF Contributions API 支持通过薪资软件提交月度明细。IRAS 的 AIS-API 2.0 支持雇主通过薪资软件校验、提交年度雇佣收入记录，包括 IR8A。两项有各自的接入要求。请评估 NyxID 经官方软件接入流程直接集成，或通过雇主已经使用且支持此功能的薪资软件连接，并确认雇主授权、测试及生产准入条件。[One-Stop Payroll 开发者入口](https://www.onestoppayroll.gov.sg/partner-with-us-1/) · [IRAS 软件接入说明](https://www.iras.gov.sg/digital-collaboration/for-software-developers/payroll-software/how-to-support-ais-submission-as-a-vendor) - CPF 的付款方式影响人工审批应放在哪里。PayNow QR 可交由财务付款；已有 Direct Debit 授权时，确认并提交 CPF 后可能自动扣款。此时须在正式提交前向授权人展示金额和扣款后果并取得确认。若雇主要求逐笔手工付款且当前配置无法满足，只生成待办和核对摘要。IR8A 是雇佣收入申报，不涉及代员工缴税。[CPF Board 付款说明](https://www.cpf.gov.sg/employer/making-cpf-contributions/payment-modes) ## 建议首轮验收 用虚构薪资数据在测试环境分别验证两个流程。准备和校验可以自动完成；正式提交须由获授权人员确认指定雇主、期间和当前版本。记录官方回执或错误，CPF 申报受理与实际付款状态分别显示。遇到超时先核对状态，防止同一期间重复提交。审批通知和普通日志仅展示核对所需摘要，避免暴露员工证件号或逐人薪资。",
-      "url": "https://github.com/ChronoAIProject/NyxID/issues/3169",
+      "source_id": "7064806090",
+      "title": "[V1][Blocker] Complete authorized real runtime activation profile",
+      "description": "## Current exact-head checkpoint — 46f42ea1e3b397a510ee92d2ffed600ae20fe598 **Hosted qualification on this exact head:** - All **5/5 required PR-event gates passed**: runtime-only contract [49951212844](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951212844), combined runtime [49951212761](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951212761), renderer/AppArmor [49951212825](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951212825), TLS proxy [49951212812](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951212812), optimized binary and independent rebuilds [49951212748](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951212748). - **4/5 branch-push gates passed**: runtime-only [49951207417](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951207417), combined [49951207336](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951207336), renderer [49951208000](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951208000), TLS [49951207467](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951207467). Optimized push [49951207486](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951207486), attempt 3, was cancelled during optimized A compilation; not counted as passed. - SQLite research qualification passed on this head: [49951212981](https://github.com/mohammadrezamie/university-course-scheduler/actions/runs/49951212981). - The hosted runtime-only contract now executes the review-gates, checkpoint CLI, review-status matrix and workflow-concurrency regression suites; the exact-head run passed. Push/PR concurrency is isolated rather than suppressing either event. PR #155 remains **Draft** and is stacked on validation/v1-optimized-qualification. This is not a main-branch release or deployment approval. The production CD admission gate still needs exact main-push evidence and independent signed approvals. No server, SSH, DNS/CDN, transfer, activation or real-data operation occurred. The remaining release blocker is the separate live runtime/store and its signed startup plus ongoing revocation boundary, followed by isolated live backup/restore, real-intake enforcement, production receiver/atomic activation and rollback, and owner/operator acceptance. The research Rust run",
+      "url": "https://github.com/mohammadrezamie/university-course-scheduler/issues/154",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-01T03:27:18Z",
-      "updated_at": "2026-12-16T09:33:48Z",
+      "created_at": "2026-12-16T22:49:13Z",
+      "updated_at": "2026-12-17T01:51:42Z",
+      "comments_count": 3,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6976146267",
+      "title": "[Feature Request]: 为精通之路（Mastery Path）增加主题集合、生命周期管理与跨主题学习关联",
+      "description": "### Feature Request Description > **需求更新**：本 Issue 最初提出的是为精通之路增加文件夹分组管理功能。经过进一步使用和思考，我发现传统文件夹只能解决部分管理问题，因此将原方案扩展为「主题集合（Collections）+ 生命周期管理（Lifecycle Management）+ 跨主题关联（Cross-topic Relationships）」。 > > 以下功能可以分阶段实现，希望能优先支持基础的主题组织与管理能力。 随着用户长期使用 DeepTutor，精通之路中的学习主题（Topic）会不断增加。目前以独立主题为主的管理方式，在主题数量较少时十分方便，但当用户持续学习多个领域、积累几十甚至上百个主题后，会逐渐遇到以下问题： 1. **主题数量不断增长**：所有主题集中展示，查找和管理成本越来越高。 2. **缺少学习生命周期管理**：正在学习、暂时搁置、已经完成的主题混合在一起。 3. **主题之间存在知识关联**：不同主题可能依赖相同的基础知识，希望能够利用已有的学习成果。 4. **重复学习**：创建新主题时，需要反复向 AI 描述自己已经掌握的知识。 5. **跨领域知识难以分类**：同一个学习主题可能同时属于多个技术领域或学习方向。 希望能够在保留现有精通之路独立学习机制的基础上，进一步完善多主题管理能力。 ### Related Module Frontend/Web、Backend、Mastery Path ### Use Case 我在使用 DeepTutor 时，发现精通之路非常适合系统学习一门技术，同时也很适合学习一些相对独立的小专题。 例如，我既希望通过精通之路系统学习 LangChain、SQLAlchemy、DeepResearch 等技术，也希望通过相同的教学机制学习 `.gitignore`、Git 分支管理、Python 装饰器等小知识点。 对于这些小专题，我同样希望拥有独立的学习目标、大纲、练习、掌握记录和间隔复习计划。 目前可以考虑通过以下两种方式缓解主题数量增长的问题，但各自存在一定的局限性： - **将多个专题放入同一条精通之路**：不同专题可能具有独立的学习目标、学习资料、学习节奏和复习需求。同时，单个主题下的模块和知识点数量也会不断增长，影响大纲的可维护性。 - **为不同领域创建独立工作区**：增加工作区切换和资料管理成本。我希望能够在同一个工作区内共享知识库和学习资料，同时管理多个不同的学习方向。 此外，随着学习深入，不同主题之间的知识关联也会越来越明显。 例如，在学习 DeepResearch 之前，我可能已经通过其他精通之路学习了 Python 异步编程、LangChain、LangGraph 等技术。我希望 DeepTutor 能够利用这些已有的掌握记录，为新的学习主题制定更加个性化的学习计划。 ### Additional Context ## 一、主题集合（Collections） 建议在现有 Topic 之上增加一个轻量级的组织层级，允许用户按照学科、技术领域、项目或学习用途组织自己的学习主题。 例如： ### 1. 基础功能 - 创建、重命名和删除集合。 - 将已有主题加入指定集合，支持批量操作。 - 创建新主题时可以选择所属集合。 - 在精通之路列表和学习记录侧栏中，支持按集合展开和折叠。 - 提供「全部主题」和「未分类」视图。 - 支持在集合中按照名称、最近学习时间、学习进度等方式排序。 - 删除集合时保留其中的所有学习主题及学习记录。 第一版支持单层集合即可，后续可以根据实际需求考虑多层嵌套。 ### 2. 支持一个主题加入多个集合 相比传统文件夹，我更希望能够支持 Collections 的组织方式。 例如，Elasticsearch 同时属于「数据库」和「RAG 与知识库」两个学习方向，LangChain 同时属于「AI Agent 开发」和「RAG 与知识库」。 同一个主题可以出现在多个集合中，底层只保留一份学习数据。 无论从哪个集合进入该主题，其学习大纲、聊天记录、知识点掌握程度及间隔复习计划都保持一致。 ### 3. 集合学习概览 希望能够在集合中展示一些汇总信息，例如： | 指标 | 示例 | | --- | --- | | 集合名称 | AI Agent 开发 | | 包含主题 | 12 | | 已完成主题 | 7 | | 正在学习 | 2 | | 待复习知识点 | 16 | | 已掌握知识点 | 236 / 380 | | 最近学习时间 | 今天 | 同时支持按照集合进行统一复习。 当一个主题属于多个集合时，全局统计与复习队列应避免重复计算。 ## 二、主题生命周期管理（Lifecycle Management） 随着学习时间增长，已经完成的课程会逐渐增多。如果所有历史主题都持续展示在首页，将影响用户快速找到当前的学习任务。 ### 1. 学习状态 建议支持以下学习状态： | 状态 | 含义 | | --- | --- | | 计划学习（Planned） | 已创建但尚未开始 | | 正在学习（In Progress） | 当前正在学习 | | 暂停学习（Paused） | 暂时搁置，未来可能继续 | | 已完成（Completed） | 已完成当前学习目标 | ### 2. 主题管理功能 - 支持主题名称搜索，后续可以扩展至模块和知识点搜索。 - 支持置顶常用主题。 - 支持根据学习状态筛选。 - 支持归档和恢复主题。 - 支持按最近学习时间、创建时间、学习进度排序。 - 支持批量分类和批量归档。 ### 3. 归档与间隔复习独立管理 这是我认为十分重要的一点。 **学习完成、主题归档、停止复习应该是三个可以独立管理的状态。** 例如： | 主题 | 学习状态 | 是否归档 | 是否参与复习 | | --- | --- | --- | --- | | DeepResearc",
+      "url": "https://github.com/HKUDS/DeepTutor/issues/3511",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-13T05:13:08Z",
+      "updated_at": "2026-12-17T01:51:41Z",
+      "comments_count": 3,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6941030905",
+      "title": "GitLab Issues provider, read side (`INTEGRATION_PROVIDER=gitlab`): milestones = sprints with real start/due dates, the GitHub `board:*` / `priority:*` label grammar — gitlab.com or self-managed; writes refused (follow-up)",
+      "description": "Sixth tracker provider. The competitive set already treats GitLab as a first-class connector — aideliverymanager.com sells \"Works with Jira, GitLab & MS Project\" on its landing page — and GitLab self-managed is the tracker of the same on-prem shops this README is written for: banks, telcos and consultancies that cannot put their backlog on GitHub or Jira Cloud. `backend/app/integrations/factory.py:17-98` falls back to `MockTaskProvider` for anything but tfs / dump / github / jira / linear, so such a team cannot point the product at its real backlog today. Read side only, the way Jira (#4) and Linear (#5) landed; the write side is the declared follow-up. Verified against master 1a50db1; GitLab behaviour below is from docs.gitlab.com (`/api/issues`, `/api/milestones`, `/api/project_members`, `/api/rest`). ## What `GitLabTaskProvider` over REST v4 — `GET /projects/:id/issues`, `/projects/:id/milestones`, `/projects/:id/members/all` — for gitlab.com or a self-managed instance, mapped onto the same `TaskProvider` contract as the GitHub provider (`backend/app/integrations/github_task_provider.py` is the reference): | Contract field | GitLab | |---|---| | `external_id` | issue `iid` (as str) — the same id `GET /projects/:id/issues/:issue_iid` takes | | `sprint_name` / `iteration_path` | milestone `title` / `gl: # ` | | `ExternalSprint` | `name=title`, `path` the same string, `start_date` / `end_date` from the milestone's `start_date` / `due_date` — real sprint windows (a GitHub milestone only carries a due date) | | status | `state == \"closed\"` → `done`; else the GitHub label grammar `board:backlog` / `board:in-progress` / `board:review`, first match wins; an open issue with none → `todo` | | `priority` | `priority:low\\|medium\\|high\\|critical` label, default `medium` | | `work_item_type` | `type:bug` / `type::bug` / `bug` (a GitLab default label) → `Bug`, else `Issue` | | `story_points` | `weight` — Premium and Ultimate only, `None` on Free | | `estimated_hours` | `estimate: h` label, else `time_stats.time_estimate` (seconds) rounded to whole hours, else `None` | | `assignee_name` / `assignee_external_id` | first of `assignees` (fallback `assignee`): `name` / `str(id)` | | `project_name` | leaf of the project path (`acme/payments` → `payments`) | | `external_state` / `state_changed_at` / `external_changed_at` / `external_created_at` | `state` / `closed_at` or `updated_at` / `updated_at` / `created_at` | | `tags` | labels joined with `,` — GitLab returns them as p",
+      "url": "https://github.com/mahmoudsegni/delivery-agent/issues/121",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-12-11T09:06:43Z",
+      "updated_at": "2026-12-17T01:51:36Z",
       "comments_count": 2,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "6947065700",
-      "title": "[LAT-001] Add built-in optical FPV latency test with black/white target and live inset",
-      "description": "## Goal Add a built-in **Optical FPV latency test** to the Android app. The user points the FPV camera at the phone/tablet screen; the app displays a high-contrast black/white test target and a small live FPV preview in a corner, then automatically estimates the delay between a displayed target transition and that transition arriving back through the FPV camera/receiver/decoder. This is an optical loopback measurement, not a synthetic software timestamp benchmark. ## User workflow 1. Open Tools/Diagnostics → Optical latency test. 2. App checks that a live decoded video source is available and explains the setup: aim the FPV camera at the screen, keep the target visible, avoid reflections, and hold the device steady. 3. Start test. Show a large, high-contrast black/white target occupying most of the display, with a small live FPV feed inset in a corner. The inset must not overlap the sampled target patch. 4. Emit a known, deterministic pseudo-random black/white transition sequence (not a simple fixed-period blink) with presentation timestamps. Use transition intervals suitable for the supported video rates and avoid aliasing with 50/60 Hz display refresh. 5. Observe the returned target in decoded incoming video. Automatically locate/validate the target region or guide the user to align it; sample a robust central patch away from borders, overlays and the inset. 6. Correlate the observed black/white sequence with the emitted sequence, estimate delay and confidence, reject ambiguous/unstable runs, and repeat enough transitions to report median and spread. 7. Display measured latency in milliseconds, sample count, confidence/quality, and measurement components/limitations. Provide retry and stop controls. ## Measurement model - Record monotonic timestamps for target state changes at the app's display/presentation boundary; do not use wall-clock time. - Associate each decoded input frame/line observation with its best available capture/completion timestamp and document the timestamp semantics. - Estimate the offset by matching the observed luminance sequence against the known emitted sequence over a bounded delay window; use robust thresholding/hysteresis and reject frames with invalid sync, stale timestamps, clipping, motion/poor target visibility or ambiguous correlation. - Report the result as an **optical loopback latency estimate** from visible target transition to decoded observation. Explicitly document included stages and uncertainty: display scanout/re",
-      "url": "https://github.com/Piroman1200/Analog-SDR-FPV/issues/78",
+      "source_id": "6600249314",
+      "title": "[Cleanup] Share campaign detail rendering between view and manage routes",
+      "description": "## Problem The campaign detail and campaign manage pages duplicate substantial data loading and rendering for the same campaign fields (overview, dates, funding, and investors). Fixes to one view can drift from the other and create inconsistent user-facing details. ## Suggested implementation Extract the shared campaign summary/data presentation into a typed component or shared route-level helper. Keep management-only actions and authorization checks in the manage route, and preserve its existing access control. ## Affected files - `agro-production/client/src/app/campaigns/[id]/page.tsx` - `agro-production/client/src/app/campaigns/[id]/manage/page.tsx` - `agro-production/client/src/components` (new shared component if appropriate) - Related page tests ## Acceptance criteria - Common campaign fields have one shared rendering implementation. - Manage-only controls remain restricted to authorized users. - Both routes preserve their loading, not-found, and error behavior. - Tests cover both view and manage rendering after extraction.",
+      "url": "https://github.com/Cylo-Traders/Agrocylo-Global/issues/1481",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-11T14:43:45Z",
-      "updated_at": "2026-12-16T09:33:42Z",
-      "comments_count": 34,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-11-25T08:21:03Z",
+      "updated_at": "2026-12-17T01:51:34Z",
+      "comments_count": 3,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7023440386",
-      "title": "Bifröst page: show the app's setup under Setup in the menu bar",
-      "description": "--- prompt-version: story-v4 --- # Bifröst page: show the app's setup under Setup in the menu bar Follow-up to https://github.com/OrigoSoftwareSolutions/bc-origo-bifrost-core/issues/1878, which groups the actions on the Bifröst page (page `\"Bifrost ori\"`) into Dashboards, Messages, Setup, Tools, Licence, Apps and Connectors. Gunnar, 15.12.2026, in chat: \"go for this updates for page actions on Bifrost\". **Starts when** core#1878 is merged, as a draft PR; **merges after** the Foundation release that contains it. It goes into this app's next normal release and starts no release of its own. ## Today `app/src/Setup/WhseBifrostPage.PageExt.al`, page extension `\"Whse Bifrost Page ori\"`, adds `action(WhseSetupWizard)` with `addafter(BifrostSetup)`. The action is only in the overflow menu. ## Change 1. Raise the Foundation floor in `app.json` to the released version that contains core#1878, with everything the repository's floor checklist lists. 2. Add an `actionref` to `WhseSetupWizard` in `Category_Setup` (for example `WhseSetupWizard_Promoted`), in the page extension above. ## Rules - No existing action or object is renamed or removed. Captions, `Visible` conditions and permissions stay as they are. - No new table, field or message type. \"Setup ori\" in Foundation is not touched. ## Acceptance criteria | AC | Criterion | |---|---| | AC1 | On the released Foundation version with core#1878, the app's setup action is under **Setup** in the menu bar of the Bifröst page, in 1033 and 1039 (one capture each). | | AC2 | The action still opens the same page, and a user who could not see it before still cannot. | | AC3 | Every action name in the app's last released page extension still exists (name comparison), and AppSourceCop reports no breaking change. | | AC4 | The Foundation floor is the released version, nothing lower and nothing unreleased. CI is green with 0 errors and 0 warnings. | | AC5 | Changelog entry. Docs that show or describe the old place of the action are updated in a docs PR on bifrost `staging`, or the PR says \"no docs impact\". | ## Clarifications (Architect, 15.12.2026) 1. **Permission check (AC2).** Compare the menu before and after the change with the same permissions, profile and Foundation version, in 1033 and 1039, for three users: the app's Full set, its Read set, and a user who can open the Bifröst page but not the setup page. If Business Central disables the action instead of hiding it, keep that and report it. No visibility rule and no permis",
-      "url": "https://github.com/businesscentralal/bc-origo-bifrost-warehouse/issues/165",
+      "source_id": "7040424454",
+      "title": "formal: Flow/ と Bridges/ を、モジュールの木のディレクトリへ移す",
+      "description": "*🤖 by Claude Code* 親: #1227 ## 問題 PR #1226 で書き直した方法論は、上部を次のように組み立てる（本体 3章「木として書く」）。 - モジュールの外形と下側を分ける。親の外形は独立に書く。 - 親の下側は、下方向のモジュールの組だけで与える。 - Lean では、モジュールごとに外形のファイルと下側のファイルに分ける。 - 子は親を import しない。つなぐ型は、振る舞いを持たない型の層に置く。 既存の `formal/lean/Ensemble/Flow/`（`AgentBoundary`、`AgentSession`、`BatchRecovery`、`DispatchRecovery`、`SessionResume`、`Shutdown`、`ThreadDialogue*` など約 30 ファイル）は、この構成になっていない。理想の契約、モジュールの契約、外部モジュールの仮定が混ざっている。 - ファイル名に `Axioms` を含むものがある（`BatchRecoveryAxioms`、`ItemObservationAxioms`、`ThreadDialogueAxioms`）。ただし、Lean の `axiom` 宣言は使われていないことを確認済みである。中身が仮定の構造体か Prop かは、個別に確かめる。 ## 目的 `Flow/` を、理想の契約、モジュールの外形、下側（詳細化の証明）、外部モジュールの外形（モック）に分ける。そうして、どのモジュールの下側が「上部で詳細化済み／下部で置き換え／外部／未接続」のどれかを辿れるようにする。 ## 合意したディレクトリの方向（2026-12-16、オペレータとの議論） ファイルの分け方もディレクトリの分け方も、ある程度モジュールの構造に合わせる。 - Agent は Ensemble の子ではなく仮定である。Ensemble の詳細化は、Agent の外形を満たす任意のものについて量化して書く。 - あるディレクトリの下のファイルが import してよいのは、その下、型の層、外部モジュールの外形だけである。`Agent/` は `Ensemble/` を import しない。この規則に反する import は、本質的な複雑さの候補として一覧にする。 - 中間（置き換え）は、置き換える上部のモジュールのディレクトリの下に置く。`Bridges/` は最終的に解体する。 - ファイル名（外形・下側・満たす例など）とディレクトリの型は、#1228 で 1 モジュール分作ってから固める。 本体の該当箇所は 3章「木として書く」と 10章「モジュールの契約の置き場」、修正案は N-23（PR #1226）。 ## 想定している解決方法 - 分け方の型は、#1228（試行）で作った形に合わせる。試行の前に `Flow/` 全体を組み替えない。 - 既存の証明は捨てず、外形と下側に振り分ける。親の外形が、子の組み合わせとして定義されている箇所は、独立の外形に書き直す。 - 循環、複数の親、階層の飛び越しが残る箇所は、本質的な複雑さとして印を付け、一覧にする。 - lakefile（`Agent` と型の層のライブラリ、名前空間 `Ensemble.Agent.Pi` → `Agent.Pi`）、`Flow/README.md` と [formal/lean/README.md](https://github.com/otolab/agents-ensemble/blob/main/formal/lean/README.md) の索引、[CONVENTIONS.md](https://github.com/otolab/agents-ensemble/blob/main/formal/lean/CONVENTIONS.md) の置き場の規約を更新する。 ## 受け入れ条件 - `Flow/` と `Bridges/` の各ファイルが、どのモジュールの外形・下側・置き換えに当たるかを、ディレクトリと索引から辿れる。 - import の規則を検査でき、違反が本質的な複雑さの一覧と一致している。 - `lake build --wfail` が通る。 - 本質的な複雑さに当たる箇所が、一覧になっている。 分け直しが大きくなるなら、関心事ごとに段階を分けてよい。段階の切り方はオペレータと合わせる。 ## 関連 - PR #1226（本体 3章、10章「モジュールの契約の置き場」「外形と下側のファイルの置き方」） - #1228（試行。同じ親の子。先に進める） - #1209（conductor の下部契約を agent-harness コアの具体化として書き直す）",
+      "url": "https://github.com/otolab/agents-ensemble/issues/1230",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-15T09:57:29Z",
-      "updated_at": "2026-12-16T09:33:40Z",
-      "comments_count": 15,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-12-16T00:25:17Z",
+      "updated_at": "2026-12-17T01:51:33Z",
+      "comments_count": 45,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "5763662762",
-      "title": "ThetaData 期权 Standard 订阅月：数据总目标、下载队列、每日检查与退订",
-      "description": "ThetaData 期权订阅期的下载清单。**清单正本在 [IB2/DOWNLOAD.md](https://github.com/exusiai-team/i/blob/i10/r1-thetadatadx/IB2/DOWNLOAD.md)**（PR #125 合并后在 main），本 issue 只记进度与讨论（评论）。 - 2026-10：Value 订阅月（P0–P3，已下完），见评论与编辑历史。 - 2026-11-30 起：期权 Standard。总目标、优先级、实测、TODO 见 DOWNLOAD.md；整理快照见[这条评论](https://github.com/exusiai-team/i/issues/10#issuecomment-7271010356)（之后有改动，以 DOWNLOAD.md 为准）。 - 下载客户端换成 thetadatadx、原始文件改存原生格式、新端点 trade-quote / greeks1 / quote-band、本地转换 `convert.py`、下载机队列 `theta_standard`：PR #125。 - 下载放另一台电脑：`python sellput/explore/theta_standard/run.py --sync --report`，每批下完自动同步 HF 并核对；旧数据（B5）在下载机上用 `download/convert.py` 本地转成原生格式，不重下。 - **规模（2026-11-30 定）**：不下 1 秒全链，QQQ 改为现价带 ±5%、最近 3 个到期。新增约 **450 GB**、4 并发约 **9 天**；连同已有约 88 GB，bucket 合计约 **540 GB**。 - 2026-12-03 的缺日核查与修复起点（原 94 个目标）见[评论](https://github.com/exusiai-team/i/issues/10#issuecomment-7378955169)，2026-12-10 全 bucket 逐日核查见[这条](https://github.com/exusiai-team/i/issues/10#issuecomment-7582042577)；当前状态见下。 ## 当前状态（2026-12-10） - **下载全部完成**：112 批、28,663 / 28,663 块，2026-12-09 08:23（北京）结束，队列已停（`theta-queue.yml` disabled）。 - **bucket 实况**：`extra/` 共 24,689 个文件、**874 GB**。79 个标的、2016 年（或上市后）起到 2026-11；Greeks 只有 2016–19。总清单与打勾见[进度评论](https://github.com/exusiai-team/i/issues/10#issuecomment-7271010356)。 - **缺日**：2026-12-10 逐文件逐日查了 22,943 个文件。9,686 个缺行的（文件，日）里，9,024 个是合法空日或公司行为（dte 窗口内没有到期日、周度合约还没挂牌、零成交、反向拆股与分拆、SMCI 摘牌期），15 个疑似公司行为，**647 个真缺**，已进补数清单（[核查记录](https://github.com/exusiai-team/i/issues/10#issuecomment-7582042577)）。 - **补数**：theta-repair 在 GitHub 上接力跑，约每小时一轮，每轮重新探测服务端，有数据就补；EOD / OI 年文件现在也能补（`f02b2c6`）。今天已补回 QQQ 1 秒 2022-07-28、07-29。2019-08-28 仍全回无数据，官方日期索引却列出这一天（复现见[评论](https://github.com/exusiai-team/i/issues/10#issuecomment-7543610475)）。 - **部分缺失**：`.gaps.json` 记的 2,378 条服务端报错，加上 TQQQ 2020-10-12、SPXW 2020-09-22 两个行数异常少的 1 秒天，共 2,380 条，已进 bucket `_meta/repair/gaps.json`。theta-repair 每轮用剩余预算逐合约补（[核查记录](https://github.com/exusiai-team/i/issues/10#issuecomment-7582042577)）。 - **待办**：退订前每个端点随机 20 块重下比对；向 ThetaData 报告缺日。issue 保持打开。",
-      "url": "https://github.com/exusiai-team/i/issues/10",
+      "source_id": "7065241965",
+      "title": "Add an optional one-time extra life rule to arenas",
+      "description": "## Description **Context** The arena contract eliminates every player who picks the majority option, or fails to reveal, each round. **Current limitation** Hosts have no rules to tune game length or forgiveness. A single \"extra life\" (survive one would-be elimination) is a common elimination-game mechanic that changes strategy and session length, and it must be enforced on-chain to be trustworthy. **Expected outcome** Arena config supports `extra_lives` (0 or 1, per player). A player with a life remaining who would be eliminated survives, consumes the life, and the event says so. Failing to reveal still eliminates. ## Acceptance Criteria - [ ] Config field validated at creation and frozen after first join - [ ] `resolve_round` consumes lives deterministically; events include `life_used` - [ ] Player status view exposes `lives_remaining` - [ ] Edge rules documented: zero-survivor rounds, final-round ties, interaction with min-survivor logic - [ ] Backend projection, replay and proof bundles include life usage; the UI shows lives in the player list - [ ] Storage-layout snapshot, cost-bench at max players, property tests for conservation ## Technical Scope **Files / modules** - `contract/arena/src/lib.rs` - `contract/arena/src/eliminations.rs` - `contract/arena/src/types.rs` - `backend/src/services/projection/arenaEventTypes.ts` - `frontend/src/components/arena-v2` **APIs / contracts** New config field and event payload field. **Edge cases** - All remaining players use lives in the same round - Reveal timeout must not consume a life --- _Complexity: High (200 points) · Scoped to one wave (~1 week)._",
+      "url": "https://github.com/INVERSEARENA/inversearena-frontend/issues/1910",
       "source_name": "GitHub Issues",
-      "created_at": "2026-10-08T14:33:25Z",
-      "updated_at": "2026-12-16T09:33:39Z",
-      "comments_count": 19,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-12-16T23:17:15Z",
+      "updated_at": "2026-12-17T01:51:31Z",
+      "comments_count": 8,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7044878542",
-      "title": "design(hande): 한데 기록 보관 — 사진은 파일보관함, 대화는 Google Drive 2년 (기록 전용 봇 · E2EE 경계)",
-      "description": "## 왜 오너(2026-12-16 KST): 한데 사진은 **파일보관함**에, 대화도 **스냅샷으로 함께** 보관하자. Google Drive는 용량이 넉넉하니 **대화 보존기한 2년**(2년 전 대화까지 남게)으로 하자. 지금 한데에는 장기 보관이 없습니다(2026-12-16 실측, Wiki `LOG-20261216-daegyo-1`·seoyoon-family-wiki#12669). - 릴레이 **첨부**: 30일이 지나고 방의 모든 기기가 읽었으면 삭제, 60일이면 무조건 삭제(`archive/native-mls/server/blobs.go` 31–34줄). - 릴레이 **메시지**: 30일이 지나고 모든 기기가 읽었으면 삭제. 무조건 삭제 상한은 없습니다(`store.go` prune — 읽지 않은 기기가 있으면 계속 남음). - 릴레이 스냅샷(대기 호스트 2곳)은 **30일 보관**이고, 월간 Drive 백업 대상이 아닙니다. 이 이슈는 **설계만** 합니다. 배포, 봇 신원 발급, 방 초대는 각각 별도 운영 승인 대상입니다. ## 핵심 제약 — E2EE - 릴레이와 스냅샷에는 **암호문만** 있습니다. MLS 전방 보안 때문에 기기가 키를 지운 뒤의 옛 암호문은 읽을 수 없습니다(`docs/NATIVE-E2EE.md` 229–234줄). 그래서 **「릴레이 스냅샷을 Drive에 2년 보관」은 읽을 수 있는 대화 기록이 되지 않습니다** → 채택하지 않습니다. - 읽을 수 있는 기록은 **방 구성원 기기만** 만들 수 있습니다. 지난 기록 복구는 명시적으로 내보낸 암호화 아카이브로만 하고, 그 평문은 민감 정보로 다룹니다(`docs/DEVICE-KEY-CUSTODY.md` 147–150줄). - 새 구성원은 **들어온 뒤의 메시지만** 받습니다. 따라서 자동 보관은 시작일부터이고, 그 전 기록은 오너 기기에서 1회 내보내기로만 남길 수 있습니다(D5). ## 이미 있는 부품 | 부품 | 상태 | 근거 | |---|---|---| | 봇이 file-v2 첨부를 받아 복호화 | 완료 | `bot/src/attachment.rs` (#636 · #499) | | 봇 방 모드 `silent`(응답하지 않음) | 완료 | `bot/STEWARD.md`, `NATIVE-RELAY-OPERATIONS.md` | | 방 초대·제거·모드 변경(steward) | 완료 | #372 | | 파일보관함 → Drive 매일 증분 사본(추가만, 삭제 없음) | 운영 중(12-16 05:17 `copy_rc=0 check_rc=0`) | Wiki 서서 RUNBOOK `ND-4334` | | 릴레이 스냅샷(첨부 포함) | 운영 중 | Wiki 서서 CHANGES `ND-4603` | ## 제안 구조 (권장안) 1. **기록 전용 봇** — actor `archive`(기기 1대). `native-mls-bot`에 새 sink 모드 `archive`를 더합니다. turn을 열지 않고 답하지 않으며, 받은 메시지와 첨부를 기록으로만 넘깁니다. 실행 호스트는 **파일보관함과 같은 호스트**(서서)입니다. 방 구성원 목록에 「기록」으로 보이며 숨기지 않습니다. 2. **사진·파일** — 복호화한 원본을 파일보관함 `한데/ / / _ _ `에 둡니다. 기존 Drive 매일 증분이 `일/파일보관함/한데/`로 자동 사본을 만듭니다. 보존은 파일보관함 규칙(영구, 수동 정리)을 따릅니다(D4). 3. **대화** — 방별 하루치 JSONL(`seq`, 릴레이 `created_at`, 보낸 actor, 본문, 첨부 참조 경로)을 만들고 **age로 암호화**(오너 공개키만 서버에 둠, 개인키는 서버에 없음)해 `한데기록/ / / - .jsonl.age`로 저장합니다. 평문 대화는 디스크에 남기지 않습니다. Drive 담당 노드가 `일/한데기록/`에 `rclone copy` + `check`로 올리고, **730일 지난 파일은 Drive에서 지웁니다**(2년 롤링). 4. **감시** — 기록 봇이 뒤처지면 릴레이 메시지 정리를 막습니다(메시지에는 무조건 삭제 상한이 없음). 그래서 커서 지연 경보를 둡니다. 매일 결과는 `history.tsv`에 한 줄로 남기고, **실패할 때만** 오너에게 알립니다. ## 용량 추정 - 첨부: 최근 30일 동안 서버에 올라온 247건이 약 329 MB → 월 약 0.3 GB → **2년 약 8 GB**(평균 기준, 동영상이 늘면 증가). - 대화 JSONL: 텍스트라 작습니다(2년 1 GB 미만 추정, 착수 시 확인). - Drive 여유 대비 1% 미만입니다. ## 방 분류 (2026-12-16 열린 방 25개, 구성원 actor 기준) | 분류 | 방 | 비고 | |---|---|---| | 가족(사람 2명 이상) | `family`, `family-card`, `community-news`, `insta-news` | 정인 포함 → **동의 필요**(D2). `family`가 첨부의 대부분(109건) | | 오너 + 노드 에이전트 | 노드 방 11개, `agents`, `leads`, `",
-      "url": "https://github.com/jinwon-int/family-messenger/issues/1094",
+      "source_id": "6342644416",
+      "title": "Roadmap: worktrees and tasks",
+      "description": "Goal: go from finding terminals again to driving parallel work: a task, its worktree, the card running the agent, the review and the merge, in one place. Each item is built on its own branch and lands through its own pull request. Issues labeled `ready` are the ones being built; the list order follows dependencies. ## Selected (`ready`), in build order - [x] #9 - [x] #10 - [x] #11 - [x] #12 - [x] #13 - [x] #14 - [x] #15 - [x] #16 - [x] #17 - [x] #18 - [x] #19 - [x] #20 - [x] #21 ## Fixes found along the way (`ready`, own pull request on `main`) - [x] #35 ## Later - [ ] #22 - [ ] #23 - [ ] #24 - [ ] #25 - [ ] #26 - [ ] #27 - [ ] #28 - [ ] #29 - [ ] #30 - [ ] #31 - [ ] #32",
+      "url": "https://github.com/sasselin/tcanvas/issues/33",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-16T05:51:07Z",
-      "updated_at": "2026-12-16T09:33:38Z",
-      "comments_count": 36,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-11-12T04:12:57Z",
+      "updated_at": "2026-12-17T01:51:30Z",
+      "comments_count": 3,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "github_issue",
-      "source_id": "7047456891",
-      "title": "Barrier: load Apple Accelerate as the supernodal Cholesky's BLAS on macOS",
-      "description": "## Problem The barrier's supernodal Cholesky (#290) calls BLAS for its dense blocks, loaded at run time with `dlopen` (OpenBLAS preferred; `CMakeLists.txt` lines 55-86, `src/lp/sparse_cholesky.cpp`). CMake only takes a `.so` or `.dylib` from `BLAS_LIBRARIES`. On macOS, `find_package(BLAS)` finds the Accelerate framework, a `.framework` path, so a macOS build most likely prints `mipx: no shared BLAS library in BLAS_LIBRARIES; own loops` and the dense blocks run on mipx's own loops. Confirm this from a macOS build log first. Accelerate is the system's BLAS on macOS (no added dependency), and on Apple silicon it runs dense double-precision kernels on the CPU's matrix units. ## Change - On macOS, with `MIPX_USE_BLAS` on and no shared OpenBLAS found, load Accelerate at run time (`/System/Library/Frameworks/Accelerate.framework/Accelerate`) through the same loader, with the same fallback to mipx's own loops. Keep `dlopen`, not a link, for the reason the file's comment gives. - Check the interface the loader resolves: the Fortran symbols (`dgemm_` and the rest, LP64) with their hidden character-length arguments, against Accelerate's classic and new (`ACCELERATE_NEW_LAPACK`) interfaces. - Threads: Accelerate threads by itself (`VECLIB_MAXIMUM_THREADS`). Keep to mipx's thread budget (`--threads`) as the OpenBLAS path does, or document the difference. - Linux builds unchanged. ## Tests - The macOS build loads Accelerate for the barrier, or says why not; the sparse Cholesky and barrier tests pass with it on macOS, and on Linux as before. - Factor residuals with Accelerate agree with mipx's own loops on the existing test matrices. ## Smoke (on a Mac) Own loops vs Accelerate, barrier only, paired and interleaved, at least 3 repeats, arm order rotated, on about 20 public LPs (Netlib and the MIPLIB relaxations already used in this repository) where the factorization takes most of the barrier's time (picked from a first untimed pass). One thread, then the default thread count. Per instance: factorization time, total time, iterations, status and objective, both arms. Mac conditions: no core pinning, no machine lock, the uneven P/E-core scaling stated, each run under 1 h. The choice is macOS-only (Linux has no Accelerate), so it is settled on the Mac: on by default on macOS if the smoke shows it faster with correct answers, else opt-in. ## Done when macOS builds load Accelerate for the barrier's dense blocks (or fall back with a message), the tests pass on macOS and Linux, ",
-      "url": "https://github.com/spoorendonk/mipx/issues/806",
+      "source_id": "7030495386",
+      "title": "[P0][ICS-AFFILIATE-001] 15-day commercial vertical slice & Jan 2 readiness",
+      "description": "# CURRENT EXECUTION CONTROL — 2026-12-16 (supersedes earlier conflicting checkpoints) **Owner authorization:** Direct execution of Issue #51 and repository changes required for the 15-day delivery is authorized. This does not authorize spending, paid upgrades, external account creation, production deployment, autonomous publication/DMs/purchases or financial transactions. Those remain explicit approval gates. ## Current verified position - Issue #51 remains the sole principal P0 for the 15-day window. Architecture is **cloud-first**; Windows is development/homologation only. The operational workspace must be accessible in a browser, including from a phone, without depending on the owner's PC. - The campaign XLSX is a planning/source artifact, not the application or operational database. Local Windows import is not a delivery prerequisite. Do not create a parallel upload path unless a demonstrated gap requires it and the canonical cloud persistence path is used. - PR #44, #49, #67 and #68 remain merged work to preserve. PR #54 is stale; PR #86 is paused. Biblr integration remains deferred under Issue #84. Do not duplicate already merged functionality. - PR #87 is the active cloud implementation branch, OPEN / Draft / mergeable. Its current branch HEAD is `4939a8054c43164ff245f71dcfc2a639cf6f1bc4`; the latest application-code SHA is `7def134a261c4e3a69b36dcea3725c3836ab852f`. Commits after the tested code SHA are documentation-only updates to the staging acceptance plan, cloud foundation review and execution checkpoint. - All four required PR workflows completed **SUCCESS on exact application-code SHA `7def134...`**: Cloud Container (49909331831), PostgreSQL Store Contract (49909331627), MVP Complete Offline Homologation (49909331898), and Market Intelligence Pilot Offline (49909331914). Both Ubuntu and Windows jobs passed for the latter two. These results apply to the application-code SHA, not the documentation-only HEAD. - PR #87 contains the authenticated cloud API/container entrypoint, PostgreSQL-only cloud runtime, OIDC/owner/scope enforcement, private browser Owner Workspace, product/offer authoring and evidence-bound approval, Product Intelligence assessment/approval, evidence-first Content Engine package generation/review/approval, campaign creation/approval/manual ZIP export, manual publication registry, affiliate CSV result import and commission reconciliation. - The Content Engine package is currently deterministic/template-based; it does **not** ",
+      "url": "https://github.com/Mayerikson/intelligence-commerce-studio/issues/51",
       "source_name": "GitHub Issues",
-      "created_at": "2026-12-16T08:35:11Z",
-      "updated_at": "2026-12-16T09:33:35Z",
-      "comments_count": 2,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-12-15T15:38:14Z",
+      "updated_at": "2026-12-17T01:51:28Z",
+      "comments_count": 98,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "github_issue",
+      "source_id": "6600270192",
+      "title": "[PWA] Handle empty or malformed push notification payloads",
+      "description": "## Problem The service worker calls `event.data.json()` directly while handling push events. If a push payload is empty or malformed JSON, parsing throws before the notification is shown, so the event fails without a useful fallback. ## Suggested implementation Parse push payload defensively and validate the fields used for the notification. For invalid or missing payloads, show a safe generic notification with an internal default URL. Keep click-target validation covered by the related service-worker issue. ## Affected files - `client/public/sw.js` - Service-worker push event tests ## Acceptance criteria - Valid JSON payloads render their title, body, icon, and internal target. - Empty and malformed payloads do not throw and render a safe generic notification. - Tests cover valid, empty, and malformed payloads.",
+      "url": "https://github.com/Cylo-Traders/Agrocylo-Global/issues/1483",
+      "source_name": "GitHub Issues",
+      "created_at": "2026-11-25T08:22:27Z",
+      "updated_at": "2026-12-17T01:52:18Z",
+      "comments_count": 5,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -196,32 +196,32 @@
       "url": "https://news.ycombinator.com/item?id=50908326",
       "source_name": "Ask HN",
       "created_at": "2026-12-15T18:02:09+00:00",
-      "comments_count": 282,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 334,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "ask_hn",
-      "source_id": "50914832",
-      "title": "Ask HN: Is the mood tense?",
-      "description": "Hello Hackernews, I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to rather tense. I have feel the change across many open source projects, old and new, and even on HackerNews and elsewhere. I am not sure what I can attribute this to but it feels like people are generally being treated far more disposable and replaceable than I would consider respectful. It is also possible that AI allows people who are generally apt at politicking and toxic behaviour to get more sway over things now that they can fake, or honestly maybe even substitute, competence with AI more? I am not sure. Thoughts?",
-      "url": "https://news.ycombinator.com/item?id=50914832",
+      "source_id": "50924910",
+      "title": "Ask HN: What happened to Anthropic's C compiler?",
+      "description": "I was wondering what happened to Anthropic's C compiler? Are there any other AI-driven projects that are working on building better compilers?",
+      "url": "https://news.ycombinator.com/item?id=50924910",
       "source_name": "Ask HN",
-      "created_at": "2026-12-16T04:20:38+00:00",
-      "comments_count": 27,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-12-16T19:42:21+00:00",
+      "comments_count": 3,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
       "source_kind": "ask_hn",
-      "source_id": "50910683",
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "description": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site. The last thing I want is the saying \"That's why we can't have nice things\" to apply to Hacker News. Have you noticed any slowdown or is it just me?",
-      "url": "https://news.ycombinator.com/item?id=50910683",
+      "source_id": "50922488",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "description": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becoming a product of money, rather than thought. But the internet definitely does. It feels like people don't value an original contribution, or the work required to arrive at an original contribution. All I feel is sadness, and maybe betrayal. What is so great about an AI being able to do an animation in the style of some famous animator? If you feel glee for this- why?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
       "source_name": "Ask HN",
-      "created_at": "2026-12-15T21:02:43+00:00",
-      "comments_count": 132,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "created_at": "2026-12-16T17:10:35+00:00",
+      "comments_count": 219,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -232,8 +232,32 @@
       "url": "https://news.ycombinator.com/item?id=50906074",
       "source_name": "Ask HN",
       "created_at": "2026-12-15T15:26:14+00:00",
-      "comments_count": 441,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 460,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50910683",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "description": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that grab info from the site. The last thing I want is the saying \"That's why we can't have nice things\" to apply to Hacker News. Have you noticed any slowdown or is it just me?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-15T21:02:43+00:00",
+      "comments_count": 141,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50914832",
+      "title": "Ask HN: Is the mood tense?",
+      "description": "Hello Hackernews, I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to rather tense. I have feel the change across many open source projects, old and new, and even on HackerNews and elsewhere. I am not sure what I can attribute this to but it feels like people are generally being treated far more disposable and replaceable than I would consider respectful. It is also possible that AI allows people who are generally apt at politicking and toxic behaviour to get more sway over things now that they can fake, or honestly maybe even substitute, competence with AI more? I am not sure. Thoughts?",
+      "url": "https://news.ycombinator.com/item?id=50914832",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-16T04:20:38+00:00",
+      "comments_count": 121,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -244,20 +268,8 @@
       "url": "https://news.ycombinator.com/item?id=50872798",
       "source_name": "Ask HN",
       "created_at": "2026-12-13T04:16:47+00:00",
-      "comments_count": 1342,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50903238",
-      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-      "description": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work. Now I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\"). What are you doing?",
-      "url": "https://news.ycombinator.com/item?id=50903238",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-15T10:40:41+00:00",
-      "comments_count": 31,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 1347,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -268,8 +280,8 @@
       "url": "https://news.ycombinator.com/item?id=50880426",
       "source_name": "Ask HN",
       "created_at": "2026-12-13T19:58:37+00:00",
-      "comments_count": 1280,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 1287,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -280,8 +292,8 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "source_name": "Ask HN",
       "created_at": "2026-12-14T14:50:12+00:00",
-      "comments_count": 754,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 767,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -292,8 +304,20 @@
       "url": "https://news.ycombinator.com/item?id=50865757",
       "source_name": "Ask HN",
       "created_at": "2026-12-12T14:19:14+00:00",
-      "comments_count": 553,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 564,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
+    },
+    {
+      "_kind": "pain",
+      "source_kind": "ask_hn",
+      "source_id": "50903238",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "description": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work. Now I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\"). What are you doing?",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "source_name": "Ask HN",
+      "created_at": "2026-12-15T10:40:41+00:00",
+      "comments_count": 34,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -304,8 +328,8 @@
       "url": "https://news.ycombinator.com/item?id=50854831",
       "source_name": "Ask HN",
       "created_at": "2026-12-11T15:57:15+00:00",
-      "comments_count": 160,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 161,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -317,7 +341,7 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-13T09:36:49+00:00",
       "comments_count": 5,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -328,8 +352,8 @@
       "url": "https://news.ycombinator.com/item?id=50883318",
       "source_name": "Ask HN",
       "created_at": "2026-12-14T00:24:34+00:00",
-      "comments_count": 140,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "comments_count": 141,
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     },
     {
       "_kind": "pain",
@@ -341,31 +365,7 @@
       "source_name": "Ask HN",
       "created_at": "2026-12-11T22:04:24+00:00",
       "comments_count": 142,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50902355",
-      "title": "Ask HN: I'm tired of hearing about what AI will do. What have you done with it?",
-      "description": "We're always hearing about how AI \"will eventually\" do X or do Y for people. But what has it done for you? What have you done with it?",
-      "url": "https://news.ycombinator.com/item?id=50902355",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-15T08:34:17+00:00",
-      "comments_count": 21,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
-    },
-    {
-      "_kind": "pain",
-      "source_kind": "ask_hn",
-      "source_id": "50869932",
-      "title": "Ask HN: How unsafe are old devices?",
-      "description": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to them under my own account. They don't browse the net, they really only play free games that chuck ads at them every other minute. Is there a security risk here, and how much of one?",
-      "url": "https://news.ycombinator.com/item?id=50869932",
-      "source_name": "Ask HN",
-      "created_at": "2026-12-12T21:36:41+00:00",
-      "comments_count": 59,
-      "collected_at": "2026-12-16T09:34:22.073030+00:00"
+      "collected_at": "2026-12-17T01:52:19.261447+00:00"
     }
   ]
 }
