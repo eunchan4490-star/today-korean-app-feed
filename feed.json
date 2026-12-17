@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:46:18.282279+00:00",
+  "updated_at": "2026-12-17T04:12:56.586264+00:00",
   "source": "Play API",
   "apps": [
     {
@@ -44,6 +44,21 @@
       "screenshots": [
         "https://play-lh.googleusercontent.com/3mTEoScL4W40hYtbdNWEtTGa8kMhWCwBXxJYAFXVr4uWcKomKIz9EHlG1tx95UqNwwelUJwPqdEMZ2a0jPqyWHs",
         "https://play-lh.googleusercontent.com/0yAe2C2ibAze11UMBSj8UBE7sNirIH4J1fusOG68Un7Q4NR8aTZFwdFMIJj6PuCYNkoobwzpBYQFttdqYQBlLg"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.MosindaCodi.mosindacodi",
+      "title": "모신다 돌보미",
+      "released": "2026-12-15T01:21:26Z",
+      "icon": "https://play-lh.googleusercontent.com/fmRdbRFZRbowOtzKJNlWPG1TLl6IRpdhXPYSE19LKEabQrS5laxQt0tNt62ZHwc2p6q1Lmazu3TEJ3k-phB0fQ",
+      "developer": "FUBONIC",
+      "description": "대상자에 따른 맞춤형 돌봄에 신청 하거나 관련 서비스를 제공하고 커뮤니케이션을 진행할 수 있습니다",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/lRcHquddRaHX7rFCz5KcLOnvFT7RU81bax4FsCn2Jpggpd5CC5jWm7xs92kDfb004UbYFHwlXO6wqyOn219jVIE",
+        "https://play-lh.googleusercontent.com/OenACAU43v5c5s1yMLPoWUtEy8dmDrzZob_oA_4zizEP_TTZY7HuUsCs95PWJ4MFI5cKtm72admSKkx0TkUE",
+        "https://play-lh.googleusercontent.com/wyQusDChm_Fknu_EEpxhOqZGRdSaHhXxc6bXOmDH2-GMX-7cC2EIRqcNjRE-vcOGAqFPeqr2VAA_EqCcu2Na",
+        "https://play-lh.googleusercontent.com/Awj85ow36r-f7ywp7ZqTTrrlz2m71E000wfkRhnXhv8tQUlk9Noo3sBl0H7fPIcXamIoJb0xAFip4xrIXcGudA"
       ],
       "details_version": 2
     },
@@ -530,135 +545,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphYXt_yxfSBnspk4TTI6D0Nvx75aGtgH8uk5_SlQP2SgEBAvqNHldu0DjqLidb1b7o3WhmPufOqrz_2R4GJg7Xn-lP7rkiA",
         "https://play-lh.googleusercontent.com/pcsb/AEecphZHxx03BQXcqGPajOA3C-mXh3rU-oWAeaHUmyiyZaODJv09DxdULJHRbtXU9JqIReVui7jaaujAPsnATPSYko6ys5AfF7A",
         "https://play-lh.googleusercontent.com/pcsb/AEecphY77Sd-Uk9abwzSoANtm0vzEf6urgCHDHQewjA-ICr_PxqD4X5x3RfkcEuweOO43I5EwG8PtyZfWjX5xj42nIHzSFmybjc"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.viewzen.routine",
-      "title": "루틴 가이드 - 습관·데일리 루틴 관리",
-      "released": "2026-12-09T18:40:41Z",
-      "icon": "https://play-lh.googleusercontent.com/hzRUi8GmVAzOvEV-C8oZdLTA5vpCn5RGDVXZhNm-Ijnb6rEP3YthNAw1PSc4864epLTXagZzy8SKXd2mBlSE",
-      "developer": "viewzen",
-      "description": "'루틴 가이드'는 매일 지키고 싶은 습관을 등록해 두고 하루의 실천을 기록하는 습관 관리 앱입니다.\n\n물 마시기, 운동, 독서처럼 반복할 일을 아침·저녁·상시로 나누어 등록하면, 오늘 해야 할 것만 체크리스트로 모아 보여 줍니다. 오늘의 운세도 같은 화면에 나옵니다. 하루치를 모두 마치면 연속일이 올라가고, 루틴 탭에서 최고 기록과 최근 7일 흐름을 봅니다.\n\n저녁에는 회고 메모와 명상 타이머로 하루를 마무리합니다. 추천 루틴 팩과 30일 분석도 코인 없이 바로 씁니다.\n\n루틴과 기록, 회고 메모는 모두 기기 안에만 저장되므로 앱을 지우면 함께 사라집니다. 구글 로그인은 선택이며, 프리미엄은 로그인 없이 살 수 있습니다.\n\n앱은 무료이며 화면 아래에 배너 광고가 표시됩니다. 일회성 상품 '프리미엄(광고 제거)'을 한 번 구매하면 배너가 사라집니다. 자동으로 갱신되는 정기결제(구독) 상품은 없습니다. 프리미엄은 설정의 구매 복원으로 되찾을 수 있습니다.\n\n반드시 알아 두세요. 이 앱은 인터넷 연결이 필요하며 오프라인·비행기 모드에서는 사용할 수 없습니다. 오늘의 운세는 엔터테인먼트 목적의 참고용이며 과학적 근거가 없습니다. 이 앱은 의료·건강 진단이나 치료를 제공하지 않습니다.\n\n문의: dmsystem84@gmail.com\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/V7-oH7ZZ5YBdWOnrC4ch4ohcMYxIiC09XX_FU-zqIqacYazlFJ6m9H5uCT8dvdYB89iBN53nmFGuUhgY3UQe",
-        "https://play-lh.googleusercontent.com/8XfcrbWGng6TfEfRYL6QfDZvvjssCL7J-xNK30Ur06kGzTXKQRZi8UrMnoxg3QtKnSVy2cLssn2KMZMWOxBcWwE",
-        "https://play-lh.googleusercontent.com/heb1K5NqHjJee5zhMYocYuuB_eYNIl0fEdZA20yYCYVMcyoSwTLnGgf2TlMNuofaqnH807qT5S6QWWLWRykd",
-        "https://play-lh.googleusercontent.com/y5pL5zEFEIFKekGEll_QL4CLuDoeQeYiHPxQxFJ4Z-LN06NZP-SKqbTH-MCA7DQ5S79TsSkeVEQC1wR6TUXFyw",
-        "https://play-lh.googleusercontent.com/_HHMqDEW71QzjFjPnAJWYIcaiE1KePyCFhSCz__o6sG3q0GQBSZDZaN9lb5_QLJVLQzU9sIQjCdEeiu2QJmz"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.cowbgame.talesearth",
-      "title": "테일즈어스: 운명의 구슬",
-      "released": "2026-12-09T15:34:34Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYdhpluW4P3S3B_Ij6Wb2NvRARO4bBa_0MHvTxrLxD_zWotiiTjsB3BzD2kf9IqChLvV1Ff4hdIuGb6qaOYelabx0gaYMs",
-      "developer": "cowb",
-      "description": "세계 동화 속 영웅들이 3D 미니어처로 깨어나는 테이블탑 그리드 전술 전략 게임입니다.\n\n8×6 나무 전장 위에 수호자를 배치해 적의 사선을 가로막고, 인게임 에버라이트로 영웅을 영입·합성하며 3챕터 12전선과 무한 방어전에 도전하세요.\n\n• 8×6 테이블탑 그리드 전술: 수호자(탱커)의 인접 아군 가로채기와 진형 배치가 승패를 가릅니다.\n• 세계 동화 미니어처 & 시너지: 같은 원작과 진영의 영웅을 조합해 강력한 결속 효과를 발동하세요.\n• 긴장감 있는 로그라이트 전멸 규칙: 전투 패배 시 출격 부대가 전멸하므로 예비 병력 관리가 중요합니다.\n• 100% 인게임 영입: 현금 결제 없이 플레이로 획득한 에버라이트로 모든 영웅을 수집할 수 있습니다.\n• 에버라이트 공명 스킬: 전투 중 공명 게이지가 100%에 도달하면 축복(회복) 또는 섬광(광역 피해)으로 전세를 뒤집으세요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZHSwkNaeFo32Cy_VnfsJlIXVTH42Uw38ugwbRyzSOj4y9OqgSJfNm1yDmTk79DvxA2kFu1ovsYCLBcrIFHdIZtaLAlKXw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaua6LWCw5oUIu-Dfvwn1O85L4sHnfo3ceoZsbjyNgxh-dCWOAOlVucgSeMCK6YBEixBVg-2MFL3xFZUbQPoaS-gonI9BI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaQ-wCPAtdzyWnr28wHhXtB2HHueSM2kFrgI0rLF0aS1Ydgal8jTfjV344Jm9ZROSbwSWV8bFVD0PUbVBYcZ5uJUmS6yS0"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.cowbgame.maestro",
-      "title": "방구석 마에스트로 : AR 오케스트라 지휘",
-      "released": "2026-12-09T15:02:09Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaLLdFN-NuX1T6P1QFEBc2DYgfG_rqVwvhP9X-QtkYw5qCo0vXHqDU6BZ7kGOGoJ_r6fZCubxLpWuPArxcDEXoIhJxiu-o",
-      "developer": "cowb",
-      "description": "🎼 방구석에서 손끝 하나로 세계 최고 오케스트라의 지휘자가 되어보세요!\n\n[방구석 마에스트로]는 스마트폰 전면 카메라(온디바이스 AR 손 인식) 또는 터치만으로 베토벤, 모차르트, 비발디, 드보르자크, 그리그, 차이콥스키의 명곡 11곡을 직접 지휘하는 신개념 클래식 오케스트라 리듬 게임입니다.\n\n✨ 주요 특징\n• 📷 실시간 AR 손 지휘 (기본 모드): 전면 카메라 앞에서 검지 손가락을 흔들면 황금 지휘봉이 손끝을 따라 움직입니다! (카메라 없이도 터치 모드로 완벽 플레이 가능)\n• 🎻 실제 관현악 풀 사운드 & 실시간 믹싱: 지휘 강약과 정확도에 따라 현악·목관·금관 밸런스가 실시간으로 살아 숨 쉽니다.\n• 🎩 움직이는 3D 지휘자 캐릭터 8종 상점: 아르투르, 클라라, 폭풍의 루트비히, 황금의 오르페우스 등 개성 넘치는 지휘자와 전용 지휘봉 이펙트를 수집해 보세요!\n• 🔴 원터치 유튜브 쇼츠 / 릴스 녹화: 내 AR 지휘 모습 + 실제 교향곡 사운드를 최대 60초까지 바로 녹화해 갤러리에 저장하고 공유할 수 있습니다.\n• 🏆 전 세계 마에스트로 세계 순위: 종합 세계 순위와 11개 교향곡별 순위에서 전 세계 지휘자들과 경쟁하세요!\n• ✨ 강제 광고 없는 클린 플레이: 연주 몰입을 방해하는 강제 팝업 광고와 배너가 없습니다!\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYWQCrRSth796nTM-oA5kSbQX2p8-KtOJzI8Lnw549JcGMIWA0qFVSgwaQlJ86eL6ArgjRYtHhzn1YZcJJV-ax-YbN2G97h",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYAy4esF1nyWxkafDk-DNJ5evsMkxJoTeLffIT379hydBlbxf3OB42B-OCQOdlS3BiMLTx6_gexUkdc9uompXJ-zEuI6ig",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZA6LE1kdnKFw4a9UwKNWVFs1KQHJuktZzNPMjhCH3E-0urIbY47wja-td2mx76iTGdYyr93ZTvQrK2qpDeq-EoQvKShA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYy3GhbWoLQWDyyEZWvCCuObQ_hId27v3Txwh7ruFUSE9rH_OGxuokdscrEpYKxTBOmlFZGBJTV9Y5uENfGw8fuKsxrSA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.slt.tourguide.contacts",
-      "title": "투어가이드 연락처: 픽업 명단 일괄 저장",
-      "released": "2026-12-09T12:00:40Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaI4M8eCdeF8NhQpqIM4o6obdyrh6Wt9EAGjcWNJWgZ__XG-wb5PnyXUzVTMT0agLRQEQTcIkjXC5xduhxlANRZXhnxq2s",
-      "developer": "DJ.H",
-      "description": "외국인 관광객 투어를 맡을 때마다 관광사 명단을 보며 손님 번호를 하나씩 저장하고 계신가요?\n투어가이드 연락처는 픽업 명단(PDF·엑셀)을 올리면 손님 연락처를 폰에 한 번에 저장하고, WhatsApp 안내 메시지와 당일 탑승 체크, 투어 후 연락처 정리까지 돕는 가이드용 앱입니다.\n\n■ 명단 파일 → 폰 연락처 한 번에\n• 관광사에서 받은 픽업 명단(PDF·엑셀·CSV)을 고르면 이름·픽업 장소·전화번호·인원을 자동으로 읽습니다\n• 열 순서가 다른 여러 관광사·OTA 명단도 머리글(이름·연락처·인원 등)을 보고 읽습니다\n• 명단에 적힌 총인원과 맞는지 확인해 주고, 형식이 이상한 번호는 따로 알려 줍니다\n• 「1212 명동역 Emma Larsson (2)」처럼 날짜·픽업 장소·이름·인원으로 저장돼 WhatsApp에서도 바로 찾습니다\n• 이미 저장된 번호는 물어본 뒤 빼거나 함께 저장합니다\n• 스캔하거나 그림으로 된 PDF 명단도 폰 안에서 글자를 읽습니다\n\n■ WhatsApp 안내 메시지, 손님마다 차례대로\n• 전날 픽업 안내 · 당일 아침 인사 · 투어 후 감사 인사 문구가 들어 있습니다\n• 손님 이름, 픽업 시간·장소, 인원, 버스 번호가 손님마다 영어로 채워집니다\n• 「차례대로 보내기」로 한 명씩 넘기며 보내고, 보낸 손님은 체크됩니다\n• 문구는 내 말투로 고치거나 새로 만들 수 있습니다\n\n■ 투어 당일 탑승 체크\n• 손님 줄을 누르면 탑승 체크, 아직 안 온 사람만 모아 봅니다\n• 전화와 WhatsApp 채팅을 바로 엽니다\n\n■ 투어가 끝나면 깔끔하게 정리\n• 그 투어로 저장한 연락처만 골라 한 번에 지웁니다\n• 저장한 뒤 이름을 바꿨거나 원래 있던 연락처와 합쳐진 것은 지우지 않습니다\n\n■ 명단은 폰 밖으로 나가지 않습니다\n• 회원가입·로그인 없이 바로 씁니다\n• 손님 이름과 번호는 이 폰에만 저장되고 서버로 보내지 않습니다\n• 글씨와 버튼이 커서 현장에서 보기 쉽습니다\n\n■ 이런 분께 추천합니다\n• DMZ·남이섬·서울 시내 등 외국인 관광객 투어를 진행하는 가이드\n• 매번 수십 명의 번호를 손으로 저장하던 관광통역안내사\n• 투어가 끝나면 쌓이는 손님 연락처를 정리하고 싶은 분\n\n※ 읽지 못하는 명단은 앱에서 「명단 양식 알려 주기」로 보내 주시면 다음 업데이트에서 읽을 수 있게 고칩니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaOlgOIT1ED8P6b1V1vC0ncxTlj9wSBOefgKZ56ZZ3pLSvGTJIPL-1xaub8Ftn4S1XpFs7vVM0N6T9L_UAwekZBFnW6st8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbmGgSjxjTR7Abxzr-zGddsq1WOY7BN-5xgWTpP3pz4rXklXxqi0aL3J783vf6kK8Vm8-URRmHgetQoyd9cGAsOM5ME4g",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ1qK7Dq2rRfF_foFvf2thvgRxi9fvsETQhyYk_Ny1BvUa9ro-xJyP22ofUiB6IOjnG4qC5-X4o8QDeR1MEKCmshtnEPQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphae-P7i7S34YSj5NG10_eiat7hx3zWlF3XMsQBYdgIDNQuqiE0qm_pLOXarqMCdv-OE7p7F40dweINJ_IVtDS3IWV9QXLUB",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphblELwW2yiHt9ttf0moSFNG2fZzvUVcc42k1aSv4xnPFrT2Ejlq5n2RTNEqDDB8WGdBbuaMSlsc8m3ZG6nhdBTUObe9lQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaCak5v_lLGgDH2Pnme7Sx_5Ko4ARgLxL__mNg1X_wxrTos3AbJlS5h7zOF8dTSuOc1Hq78jrIKY20RkUavN3ScJ3cqMPL8"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.insightcrayon.pedal_friends",
-      "title": "헬스 프렌즈: 실내자전거·스텝밀 레이스",
-      "released": "2026-12-09T10:56:01Z",
-      "icon": "https://play-lh.googleusercontent.com/I4LwvX0Y02DA_Z3hDX56DP_UQ9HO6bcys4D80XaXBjfnYWX3df0S_oSQX_ur1Ir-VY50DBPt4e6Vw_szZf0ZhQ",
-      "developer": "INSIGHTCRAYON",
-      "description": "운동하는 만큼 동물 친구가 달리고 올라요!\n헬스 프렌즈는 실내 자전거와 스텝밀(천국의 계단)을 귀여운 동물 친구들과 겨루는 3D 레이스로 바꿔 주는 홈트·헬스장 운동 게임이에요. 들어갈 때 오늘 탈 기구를 고르면 돼요.\n\n■ 사이클: 세계의 도로를 달려요\n• 실내 자전거(스핀바이크·헬스 자전거) 크랭크에 블루투스 케이던스 센서를 달면, 페달 밟는 만큼 고양이가 달려요.\n• 해안 도로, 벚꽃 강변, 한강 야경, 알프스 고개, 오로라 설원까지 14개 코스, 84개 스테이지.\n• 저항 다이얼 단계를 고르면 코스마다 몇 단으로 맞출지 알려 줘요.\n\n■ 스텝밀: 세계의 산을 올라요\n• 천국의 계단을 오르는 만큼 동네 언덕부터 후지산, 킬리만자로, 에베레스트까지 9개 산을 정상까지 올라요.\n• 구간마다 \"레벨 10으로 올려요\"처럼 맞출 레벨을 목소리로 불러 줘요.\n• 걸음은 세 가지로 세요: 발목 모션 센서(WT9011DCL 등, 가장 정확), 신발 끈에 단 센서(러닝 풋팟·케이던스 센서), 센서 없이 휴대폰만으로.\n\n■ 네 가지 모드\n• 레이스: 동물 친구들과 1등 다툼\n• 추격: 앞서 달아난 도망자 잡기\n• 탈락: 꼴찌가 떨어지는 서바이벌\n• 도주: 추격 그룹을 따돌리고 도착\n\n■ 매일 조금씩, 꾸준히\n• 하루 목표 시간과 연속 운동 기록 (두 기구를 합쳐서 세요)\n• 오늘의 레이스와 미션, 오늘 첫 판 보상 2배\n• 시간·거리·오른 높이·케이던스·걸음과 어림한 칼로리 기록\n• 정해 둔 시간에 운동 알림\n\n■ 운동한 만큼 모이는 보상\n보상 상자와 코인으로 옷·헬멧·고글·프레임·휠·이펙트 100여 가지, 동물 친구 7종(고양이·토끼·돼지·다람쥐·너구리·여우·거북이)을 모아 꾸며요. 레벨·코인·옷장은 사이클과 스텝밀이 함께 써요.\n\n■ 광고와 결제\n운동 중에는 광고가 나오지 않아요. 결과 화면에서 원할 때만 광고를 보고 코인을 2배로 받을 수 있어요. '광고 제거'(한 번 결제)를 사면 운동 사이 광고가 사라지고 후원자 유니콘 후드를 받아요. 코인은 팔지 않고, 무작위로 나오는 유료 상품도 없어요.\n\n■ 로그인은 선택\n로그인 없이 바로 시작해요. Google·Apple로 로그인하면 기록·코인·옷장·광고 제거가 클라우드에 보관돼 폰을 바꿔도 이어서 할 수 있어요.\n\n※ 칼로리와 파워는 케이던스·저항 단계·걸음·체중으로 어림한 값이며 의료용 측정이 아니에요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/wcv23Cf_JGvbvYXG8TCBJxVnNVXpXzQrfNsoIwFb1KED4j4l06xDk6HDVO_DTsO6uiYPHisNkILHJ-zc-IsY2w",
-        "https://play-lh.googleusercontent.com/WexHNUdcTU-3hWf-58gbAm22zsUWXJqd8jyZdBDt_toAS2hYK6e7_BoGyXVlqx_RU1gj1oXzkHKkfWwLVD7AEA",
-        "https://play-lh.googleusercontent.com/iTwvJoJMnvqrr6RcM8zn0bQkXoruW07qKkDR-Dej16RrXsAZVesu6VrSXvY-98Ws5WkVKAKXLyuKfpdDoQ4w_7s",
-        "https://play-lh.googleusercontent.com/84YWz8Ms1IHphwy_l3louOAXzTuKoPeSgaRGNJnH_SJUnQ_f5lp5lqecOZCsC5C7ItCIuowTPnZ1jZAVDt0XGw",
-        "https://play-lh.googleusercontent.com/7yn2xbVfeDUFd6d20R46tr06Tvefz8aJD2uDOKkR48_0Uh9f5I-Lg941IWRcP6KjKvLYI11Cu81DcgSAEso7cw",
-        "https://play-lh.googleusercontent.com/NqHijlspS9nD2rJ8kz-oI-NNyqbGfZgmgrXPbFuVAxjCDl90xXUz9vELxusD1-bEcOOZ_crpC5PQb0WoIWWIyQ"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.viewzen.receiptPrinter",
-      "title": "영수증 프린터 - 블루투스 감열 프린터 인쇄",
-      "released": "2026-12-09T08:32:48Z",
-      "icon": "https://play-lh.googleusercontent.com/xCkt-XPSbNsvq_4Zp0S-ydZRw3e_PG00aSk8YwXqsjr5CQ0Cy6LVKJAV0ssq4qqll50_4Md6EyG70o6-C3_0Og",
-      "developer": "viewzen",
-      "description": "• 글자·그림·선·빈 줄을 쌓아 문서를 만듭니다 — 순서 바꾸기·지우기\n• 글자 크기·굵게·정렬(왼쪽·가운데·오른쪽·양끝 맞춤)\n• 인쇄할 모양을 화면에서 미리 봅니다\n• 폰에 이미 짝지은 블루투스 프린터를 골라 바로 인쇄 — 마지막 프린터를 기억합니다\n• 자주 쓰는 문서를 양식으로 담아 두고 다시 씁니다\n• 견본에서 시작 — 주문 확인표·대기 번호표·와이파이 안내·택배 감사 쪽지·가격표\n• 복사해 둔 글을 붙여 넣어 접수증 만들기\n• 화면 테마 — 시스템 설정·라이트·다크\n\n58mm 감열 프린터(ESC/POS) 기준입니다. 프린터는 폰의 블루투스 설정에서 먼저 짝지어 주세요.\n문서와 양식은 이 폰 안에만 저장됩니다. 회원가입과 로그인이 없습니다.\n\n무료판은 인쇄물 맨 아래에 「영수증 프린터 무료판 · ViewZen」 한 줄이 찍히고 광고가 나옵니다. 기능은 모두 같습니다.\n프리미엄(1회 구매)은 그 줄과 광고를 없앱니다.\n\n문의: dmsystem84@gmail.com\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/3r46L-kBcRUJLZ8uP2lZJDUGVtKuD6aLAqyUML1kv7jIih5h86ND9alL6Z3nzZ1lHxsDDKbrKC31Lo0nweoWvw",
-        "https://play-lh.googleusercontent.com/QsKIej9kUPOCEaD7KfDpiHWWwwKjvD2pyw1AViSSPWZXXeHN-4LQx1txYT0bua6z0ewGjZ83TuTpxZqBwrZ3TQ",
-        "https://play-lh.googleusercontent.com/32Z4aLOr8UAsvY5S0-Uwf7hxfFjrVVjS2h1ZekOmbwatFbW2jlD0UNyUY_A0h0CkYV10ZdgJyEI_smfxDtJ4",
-        "https://play-lh.googleusercontent.com/1iP8BdVmFvDkvVSSIVDhuNcqvfISA2vpFPv5Ksz5jgTk-yU3eavc5wk0GQBNTmkgDgPGVJmLe4TxCAf5KjxSWrg",
-        "https://play-lh.googleusercontent.com/otWkQVFhec5IE6R7f3KZyVJQKI6ZtT5KOQSt9Xd3NHuyzIqEIK3nJBBsqBAYtnEHdgE-QgvkspVy45P8UNX0YA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.bestsoftwaremobile.collegestudent",
-      "title": "대학생 키우기 - 변호사 · 판사 · 검사 키우기",
-      "released": "2026-12-09T08:19:40Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaURleVKJcVlYioPv_KmxuNnX2h9h54kVN-xturtk51oou9JXHdf3tJuTka9te1kJiEZW4UbQH9Xgz-ONXtHXEwyAE1vVg",
-      "developer": "Appslator Lab.",
-      "description": "새내기 대학생 한 명을 키워 판사 · 검사 · 변호사까지! 대학 4년과 로스쿨, 변호사시험을 거쳐 법정에 서는 법조인 키우기 인생 시뮬레이션이에요.\n\n■ 대학 4년\n· 새 학생 만들기: 얼굴 · 집안 · 고향 · 대학 · 전공 · 특성\n· 학기마다 칸 3개를 골라 한 학기 보내기(전공 공부 · 교양 · 동아리 · 알바 …)\n· 학기 끝 성적표, 군 복무 시기 고르기, LEET 준비\n\n■ 로스쿨과 변호사시험\n· 원서 · 면접 · 두근두근 합격 발표\n· 로스쿨 3년, 모의 법정과 변호사시험\n\n■ 판사 게임 · 검사 · 변호사\n· 사건 120개(민사 · 행정 · 형사)를 증거와 진술로 풀어요\n· 변호사는 쟁점 다투기, 검사는 진술 대조와 기소 결정, 판사는 양측 비교와 판결\n· 판결문과 이길 확률 · 유지될 확률까지, 재판 게임 · 법정 게임의 재미\n\n■ 엔딩과 도감\n· 법조인 엔딩 60가지, 업적 24가지\n· 저장 칸 3개, 턴마다 자동 저장\n\n■ 설정\n· 소리 · 배경음 · 진동 켜고 끄기\n\n※ 로그인 없이 바로 시작하고, 기록은 폰 안에만 남아요.\n※ 게임 속 법 · 제도 · 판결은 재미를 위해 단순화했어요. 법률 상담이 아니에요.\n※ 등장하는 인물 · 학교 · 법원 · 로펌 이름은 모두 지어낸 것이며 실제와 관계없어요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ4S-na8nm54s3oODg27kBInAlWJpirrbzEGAwudr_q8SyeniuYBa1CDs8fWwHgFZQDpV-ZI2oZzotePzcKofNEsJn879s",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZOZycamkg5pOTAbcO0Bk1pwlGIf-1zyE38lvIEMTX-I-agteDOaazx-69xyA-CrDKTYTDTrP9Bzy3Bbm6jI9SdsShYxQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbk-lpsx072P-plnreWDjR5eeQDWe0MK05jN7n7liyCPHJZq1OqsZLpChhD3C1u1HZo9wRGNuFSsei1cbkqQoLTVwEUDKdK",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYxl_ykxQ-mP4TKcinWEdOlpdru5XjUt7kilSY7mFf9uEJ8D9QJ7RzBN6wKp7sQlbjRWz8U73V97bWrshJpzyH2tkgu8OCB",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYqgEhjdPNlwLRSNcYIgt0ymAtAv88soLQm0lCgUJIe397quIgTFqSN27tWjmf5g3TDTB37fNb1OG3lj8B5dV69dBcIq_g",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZA-4ZxK-mf0udVEyzGJ5oQn5iVoQOpVJmcWwTT4j0qV7d2JDzIflCZreUHNf7Dc16bjcRyJ3EHvZbIYsiPFtc3lZbc8g"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.flipflap.fortune",
-      "title": "달빛사주 - 신년운세, 오늘의 운세, 궁합",
-      "released": "2026-12-09T05:54:53Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZLDLHmn9okCkNXMHra3MmDalB2NNEBQUCn6nV8DzgcvQlxOaBsDisCayT281iGF0-4bh4k4xLaeHlpJBa3XZIO1YcdCAA",
-      "developer": "FLIPFLAP",
-      "description": "달빛 아래에서 조용히 펼쳐 보는 나의 사주.\n생년월일을 넣으면 사주 여덟 글자를 세우고, 날마다 달라지는 오늘의 운세를 보여 줍니다.\n회원가입 없이 바로 쓸 수 있고, 입력한 정보는 기기 안에만 저장됩니다.\n\n■ 오늘의 운세\n· 내 일간과 오늘의 일진으로 그날의 한마디와 풀이를 보여 줍니다.\n· 챙길 것과 피할 것, 행운의 색과 방향을 함께 알려 줍니다.\n· 원하는 시각에 오늘의 운세 알림을 받을 수 있습니다.\n\n■ 내 사주\n· 연·월·일·시 네 기둥의 명식과 십신, 오행 분포, 지금의 대운을 한 화면에서 봅니다.\n· 양력과 음력(윤달 포함)을 모두 받으며, 태어난 시간을 몰라도 볼 수 있습니다.\n· 절기가 바뀌는 시각과 옛 표준시, 서머타임까지 반영해 계산합니다.\n\n■ 자세한 풀이\n· 예순 가지 일주별 풀이와 재물, 직업·적성, 연애·결혼, 건강, 대인관계 다섯 분야의 풀이를 읽습니다.\n· 열 번의 대운을 나이대별로 짚어 봅니다.\n· 풀이를 PDF 문서로 저장하거나 공유할 수 있습니다.\n\n■ 궁합\n· 상대의 생년월일을 넣으면 두 사람의 사주로 궁합 점수와 풀이를 보여 줍니다.\n· 상대를 여러 명 저장해 두고 점수 순으로 볼 수 있습니다.\n· 상세 궁합에서는 총평, 끌림과 부딪힘, 생활 리듬, 돈을 대하는 결, 잘 지내는 법까지 여덟 가지 주제로 살펴봅니다.\n\n■ 신년운세\n· 12월부터 2월까지, 새해의 흐름을 내 일간에 맞춰 보여 줍니다.\n· 재물, 일, 관계의 흐름과 좋은 달, 한 해의 한마디를 담았습니다.\n\n■ 결과 카드\n· 오늘의 운세, 내 사주, 궁합, 신년운세 결과를 카드 이미지로 저장하거나 공유할 수 있습니다.\n\n■ 꼭 알아 두세요\n· 풀이는 전통 명리 이론을 바탕으로 한 참고·오락용 내용이며, 의료·법률·재무 등 전문적인 조언을 대신하지 않습니다.\n· 이름, 생년월일 같은 입력 정보와 풀이 결과는 기기 안에만 저장되며 서버로 보내지 않습니다.\n· 앱에는 광고가 있습니다. 자세한 풀이와 상세 궁합은 광고를 한 번 보면 그날 하루 동안 열립니다.\n· 만 14세 이상을 위한 앱입니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY0FrVUmv2XYbWFZ45lu61H4b14oJ6TvP5F0B2ghqauQq_aXsXLFHzlBZCO9OzU_o--LqGJPNa-pEO1SYXolufCcbhjNgrE",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY_1fJ4ZGJ8iPTyHiz5Gy4A9XZ2wZbuRTHWQI71MYoXweqC4y_1t5pTYAzUBJo3yLlOFz16Oga9Y9ffeAZg4TYkNyU0TIo",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha1LTI2840MxRNCqRaTuoT3k8AOxi6JnER3xL70OstYJOUGsp7OZLNCmDbiOVdfbP0-k7VADbNN1cfmpDCFD-PlDhZFwUU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaNRr67t7Xt0nJVGIBR1lDAZ1ueHWHavgG0E0R_RZMDzMWJk-ox3Qc8pDxgnJc2WcAH-ipd_ZIwyBvrDLgEgQXxTDTONQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb5Rcekk0i4xQt6IiHmEWMKLqypggea4S2UFod8KPRl2qWnov67_5txw9_4WFkrszCn4m6SXvHYOiB0AgTACYpolYHkuA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaobmp3tjbsjc4d9R0evh4taoahRBLUF79u3dXsFnud_kzqnyC2Ank2680Yi3V6wxXHSHZtbGp7LQ_McozpJhiKMci1LQ"
       ],
       "details_version": 2
     }
