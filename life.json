@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:41:47.760117+00:00",
+  "updated_at": "2026-12-17T01:55:07.107988+00:00",
   "sources": {
     "378084485": {
       "app_name": "배달의민족 - 배달팁 무료 배민클럽",
@@ -9,7 +9,7 @@
     "1018769995": {
       "app_name": "당근",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     "839333328": {
       "app_name": "토스",
@@ -32,6 +32,70 @@
       "_kind": "pain",
       "problem_category": "life",
       "source_kind": "app_store_review",
+      "source_id": "378084485:14915599808",
+      "app_id": "378084485",
+      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
+      "title": "메뉴얼이 없음",
+      "description": "10년 가까이 썻지만 괜찮은 어플인데 액체류 배송받을때 다 흘러서 배송되고 그에대한 피드백이 원할하지 않고 건물청소까지함",
+      "rating": 1,
+      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
+      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
+      "created_at": "2026-12-15T03:34:30-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "378084485:14915254426",
+      "app_id": "378084485",
+      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
+      "title": "최악",
+      "description": "쿠팡이츠랑 비교했을때 그냥 안좋은점만 몇백개임 배달 지정도 이상하게되는듯 배달 시키면 한시간이상 지연되는게 기본 문제점 파악좀해라",
+      "rating": 1,
+      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
+      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
+      "created_at": "2026-12-15T01:23:04-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "378084485:14910460601",
+      "app_id": "378084485",
+      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
+      "title": "배달시간무한연장",
+      "description": "예정시간내에오는일이 없어요 계속 연장돼요 그냥 길게 써놓고 그전에도착하는게 만족도 높을듯",
+      "rating": 1,
+      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
+      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
+      "created_at": "2026-12-13T20:00:06-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "378084485:14910398383",
+      "app_id": "378084485",
+      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
+      "title": "배달대행JOAT",
+      "description": "한집배달 이름 음식 픽업전에 다른집 개쳐돌다가 음식 다쳐식고불고 맛없어진뒤에야 픽업해서 한집 배달로 쳐 바꾸세요 배달시간으로 장난질치고 패악질부리는거 진작 알았다만 여기만 있는 동네맛집 시키려고 한번더 속아서 이번엔 한집배달로 시키면 안늦겠지(쿠팡이츠는 실제로 개빠름) 싶었는데 진짜 별의별 창의적이고 반인륜적인 방법으로 개지랄병눈물의똥고쇼 떨어가며 쳐늦으시네요 제발 망해주세요 우리나라 배달문화 발전을위해",
+      "rating": 1,
+      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
+      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
+      "created_at": "2026-12-13T19:34:34-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
       "source_id": "378084485:14906954576",
       "app_id": "378084485",
       "app_name": "배달의민족 - 배달팁 무료 배민클럽",
@@ -42,7 +106,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
       "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
       "created_at": "2026-12-13T00:32:49-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -58,87 +122,71 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
       "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
       "created_at": "2026-12-12T18:09:18-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
       "problem_category": "life",
       "source_kind": "app_store_review",
-      "source_id": "378084485:14902078257",
-      "app_id": "378084485",
-      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
-      "title": "팝업 스트레스 너무 심해짐",
-      "description": "함께 주문하기 하려고 링크 누르면 팝업만 뜨고 함께주문 안 돼서 3번 왔다가야 됨.",
-      "rating": 1,
-      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
-      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
-      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
-      "created_at": "2026-12-11T19:43:30-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "life",
-      "source_kind": "app_store_review",
-      "source_id": "378084485:14899284208",
-      "app_id": "378084485",
-      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
-      "title": "고객센터가 형편없음",
-      "description": "고객센터가 형편없음. 답답한 ai랑 대화하는 기분. 상담이력 저장 안됨. 상담처리관련 문의하면 처음부터 다시 설명하라고 함. 한집배달 더 비싼의미 없이 배차 느릴 때가 많음. 멤버쉽 가입자보다 비가입자에게 할인 더 크게 적용되는 경우 꽤 있음.비가입자와 동시 비교해봄. 뭐든 담당부서가 따로 있어서 답변하기 곤란하다고 함.",
-      "rating": 1,
-      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
-      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
-      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
-      "created_at": "2026-12-11T04:25:35-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "life",
-      "source_kind": "app_store_review",
-      "source_id": "378084485:14898663470",
-      "app_id": "378084485",
-      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
-      "title": "최악",
-      "description": "기본적으로 타 어플보다 메뉴 가격도 높고 요즘엔 배달비가 5000원 내외인데다가 결제 할때마다 배민클럽 가입하라는 창 뜨는것도 너무너무너무 짜증남. 비싸서 쿠폰이라도 쓰려니까 조건도 많아서 실제로 사용하기 힘듦.",
-      "rating": 1,
-      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
-      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
-      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
-      "created_at": "2026-12-11T00:30:39-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "life",
-      "source_kind": "app_store_review",
-      "source_id": "378084485:14897858022",
-      "app_id": "378084485",
-      "app_name": "배달의민족 - 배달팁 무료 배민클럽",
-      "title": "배민클럽 가입이 안되요",
-      "description": "릴스나 유튜브에 배민클럽 홍보 열심히 하시고 혜택도 좋아보이길래 가입하려했는데 저는 신청할수없는 지역이라고 하네요.. 이럴거면 제눈에는 안띄게하던가 저처럼 배달비 많이 나와서 힘든사람들 위해 배민클럽을 만든거 아니었나요 정작 저같은 사람들은 혜택을 못보는데 배민클럽무료 쿠폰을 받아도 쓸수가없어요 지역해당이 안되서 무슨 섬나라에 사는것도 아니고 경기도에 사는데 왜 안되는건지 이해가 안가네요",
-      "rating": 2,
-      "url": "https://apps.apple.com/kr/app/id378084485?see-all=reviews",
-      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=378084485/sortBy=mostRecent/json",
-      "source_name": "배달의민족 - 배달팁 무료 배민클럽 · App Store 공개 리뷰",
-      "created_at": "2026-12-10T18:43:13-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "life",
-      "source_kind": "app_store_review",
-      "source_id": "1018769995:14895866618",
+      "source_id": "1018769995:14916242453",
       "app_id": "1018769995",
       "app_name": "당근",
-      "title": "채팅하기가 없음",
-      "description": "배송받는거 구매하기전에 채팅으로 궁금한거 채팅하고 싶은데 질문하기? 뭐 이딴것만 있고 참.. 구매하고싶은데 꺼려짐;",
+      "title": "당근 절대 고가 안삽니다",
+      "description": "안심결제 시켜놓고 오도가도 못 하게하고 계정 잠그고 사기꾼이네요 너무 많이 컷네",
       "rating": 1,
       "url": "https://apps.apple.com/kr/app/id1018769995?see-all=reviews",
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=1018769995/sortBy=mostRecent/json",
       "source_name": "당근 · App Store 공개 리뷰",
-      "created_at": "2026-12-10T07:31:27-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "created_at": "2026-12-15T06:43:33-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "1018769995:14915748886",
+      "app_id": "1018769995",
+      "app_name": "당근",
+      "title": "그놈의 AI 작성글",
+      "description": "AI 작성글로 질만 떨어짐. AI로 편의성 증가도 안되는데 왜 하는지 모르겠음. 판매자는 AI로 딸칵, 구매자는 이것저것 다 물어보면서 따져봐야하고 만약 체크 못한 곳에 하자가 있으면 구매자 책임이 되어버림. 고객센터 응대도 3주 걸렸고 내가 문의글 한번 더 안썼으면 더 오래걸리거나 묻혔을 듯. 당근은 서비스 이용자 의견 좀 잘 받아들이기 바람 AI 투자 이전에 고객응대랑 배송비나 수익모델 자체를 재검토 하는게 나을듯.",
+      "rating": 1,
+      "url": "https://apps.apple.com/kr/app/id1018769995?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=1018769995/sortBy=mostRecent/json",
+      "source_name": "당근 · App Store 공개 리뷰",
+      "created_at": "2026-12-15T04:22:21-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "1018769995:14911583677",
+      "app_id": "1018769995",
+      "app_name": "당근",
+      "title": "바로구매",
+      "description": "바로구매 너무 불편합니다 ㅠㅠ 상품에 대한 자세한 정보, 배송방법 등 문의하고 싶은데, 채팅은 안 되고 결제 후 문의만 가능하니까 구매자 입장에선 불편해요.. 정책 보완해 주셨으면 좋겠습니다😓",
+      "rating": 3,
+      "url": "https://apps.apple.com/kr/app/id1018769995?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=1018769995/sortBy=mostRecent/json",
+      "source_name": "당근 · App Store 공개 리뷰",
+      "created_at": "2026-12-14T03:46:15-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "839333328:14917190145",
+      "app_id": "839333328",
+      "app_name": "토스",
+      "title": "토스는 다 좋으나 쇼핑은 최악인 회사",
+      "description": "분명히 30일동안 0원 뽑기를 하면 상품을 무료로 준대서 열심히 참여했는데 갑자기 무슨 미션을 1일 놓쳤다고 ( 구매미션이였는데 뭔지 몰라서 하루 놓침, 1일 뒤 구매함) 그래서 상담사분께 문제없냐고 물어봤더니 미션은 하루카운트 안샌다고 문제없다고 하셔서 계속 진행 근데 29일째에 하루 부족하다고 당첨 안된다고 안내받음 그 이후 다시 상담사분께 문의드렸으나 자기는 모르겠다고 안된다며 끝까지 안된다고 함 뭐 이딴 서비스가 다 있나요? 나름 개발자고 토스 오픈소스 es-toolkit 기여하려고 보고 커뮤니티 활발하게 활동하는데 이러는건 아니죠 고객 ux를 이렇게 만드는 기업이 어딨어요 이건 진짜 하",
+      "rating": 1,
+      "url": "https://apps.apple.com/kr/app/id839333328?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
+      "source_name": "토스 · App Store 공개 리뷰",
+      "created_at": "2026-12-15T11:22:03-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -154,7 +202,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
       "source_name": "토스 · App Store 공개 리뷰",
       "created_at": "2026-12-12T20:20:02-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -170,7 +218,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
       "source_name": "토스 · App Store 공개 리뷰",
       "created_at": "2026-12-12T01:56:00-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -186,7 +234,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
       "source_name": "토스 · App Store 공개 리뷰",
       "created_at": "2026-12-11T17:51:10-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -202,7 +250,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
       "source_name": "토스 · App Store 공개 리뷰",
       "created_at": "2026-12-09T19:25:12-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -218,23 +266,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
       "source_name": "토스 · App Store 공개 리뷰",
       "created_at": "2026-12-09T18:58:32-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "life",
-      "source_kind": "app_store_review",
-      "source_id": "839333328:14891017249",
-      "app_id": "839333328",
-      "app_name": "토스",
-      "title": "남들 다 주는 토스쇼핑 쿠폰 왜 없는지",
-      "description": "다른 사람들은 여러번 토스쇼핑 50% 쿠폰 쓰는데 못받는 사람은 손가락 빨면서 구경이나 하라고? 이젠 삭제하고 보내줄 때 된 거 같아서 그만 하차합니다. 혜택도 차별하고 다른 결제앱들 연말이라 이벤트 많이 하던데 여긴 더 이상 쓸 이유가 없네요",
-      "rating": 1,
-      "url": "https://apps.apple.com/kr/app/id839333328?see-all=reviews",
-      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=839333328/sortBy=mostRecent/json",
-      "source_name": "토스 · App Store 공개 리뷰",
-      "created_at": "2026-12-09T04:11:06-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -250,7 +282,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=454434967/sortBy=mostRecent/json",
       "source_name": "쿠팡(Coupang)-모바일 쇼핑 · App Store 공개 리뷰",
       "created_at": "2026-12-13T06:55:55-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -266,7 +298,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=454434967/sortBy=mostRecent/json",
       "source_name": "쿠팡(Coupang)-모바일 쇼핑 · App Store 공개 리뷰",
       "created_at": "2026-12-11T03:01:20-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -282,7 +314,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=454434967/sortBy=mostRecent/json",
       "source_name": "쿠팡(Coupang)-모바일 쇼핑 · App Store 공개 리뷰",
       "created_at": "2026-12-07T03:52:48-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -298,7 +330,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=454434967/sortBy=mostRecent/json",
       "source_name": "쿠팡(Coupang)-모바일 쇼핑 · App Store 공개 리뷰",
       "created_at": "2026-12-07T00:24:26-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -314,7 +346,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=454434967/sortBy=mostRecent/json",
       "source_name": "쿠팡(Coupang)-모바일 쇼핑 · App Store 공개 리뷰",
       "created_at": "2026-12-06T14:35:44-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -330,7 +362,23 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=454434967/sortBy=mostRecent/json",
       "source_name": "쿠팡(Coupang)-모바일 쇼핑 · App Store 공개 리뷰",
       "created_at": "2026-12-05T03:25:21-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "life",
+      "source_kind": "app_store_review",
+      "source_id": "311867728:14913673414",
+      "app_id": "311867728",
+      "app_name": "네이버지도 - 장소의 발견과 예약, 내비게이션",
+      "title": "광역버스 제외 선택 가능하게 해주세요",
+      "description": "어떤 방식으로 길찾기를 해도 배차 시간이 2시간인 광역버스만 나오는데 현실적으로 불가능한 방안만 내놓으니 어플 삭제해버리고싶어요",
+      "rating": 3,
+      "url": "https://apps.apple.com/kr/app/id311867728?see-all=reviews",
+      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
+      "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
+      "created_at": "2026-12-14T14:42:57-07:00",
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -346,7 +394,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
       "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
       "created_at": "2026-12-12T16:48:19-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -362,7 +410,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
       "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
       "created_at": "2026-12-11T01:33:42-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -378,7 +426,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
       "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
       "created_at": "2026-12-10T00:35:03-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -394,7 +442,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
       "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
       "created_at": "2026-12-09T15:45:54-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     },
     {
       "_kind": "pain",
@@ -410,23 +458,7 @@
       "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
       "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
       "created_at": "2026-12-09T15:36:09-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "life",
-      "source_kind": "app_store_review",
-      "source_id": "311867728:14888823473",
-      "app_id": "311867728",
-      "app_name": "네이버지도 - 장소의 발견과 예약, 내비게이션",
-      "title": "주행선에 교통정보표시",
-      "description": "카플레이쓰는데 주행선에 교통정보표시가 자꾸 꺼져있습니다 확인하면 켜져있는데말이죠 설정에서 껐다가 켜야 교통정보가 켜집니다",
-      "rating": 3,
-      "url": "https://apps.apple.com/kr/app/id311867728?see-all=reviews",
-      "source_feed_url": "https://itunes.apple.com/kr/rss/customerreviews/id=311867728/sortBy=mostRecent/json",
-      "source_name": "네이버지도 - 장소의 발견과 예약, 내비게이션 · App Store 공개 리뷰",
-      "created_at": "2026-12-08T13:43:33-07:00",
-      "collected_at": "2026-12-15T15:41:47.760117+00:00"
+      "collected_at": "2026-12-17T01:55:07.107988+00:00"
     }
   ]
 }
