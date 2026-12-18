@@ -1,7 +1,91 @@
 {
-  "updated_at": "2026-12-17T04:12:56.586264+00:00",
+  "updated_at": "2026-12-18T03:33:15.606360+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.samlab.ClassUp",
+      "title": "클래스업 학생",
+      "released": "2026-12-18T00:13:13Z",
+      "icon": "https://play-lh.googleusercontent.com/MXZPCjuaF9DFdtNfGpO0-XYsCg8UpKP18QNtMUmWZKibI8VSz2AXxh4YdeqqzAiUu7Ov5XdwrqLltoz5DSaJIg",
+      "developer": "샘랩(주)",
+      "description": "클래스업은 학원 운영을 혁신적으로 개선하기 위해 설계된 스마트 관리 플랫폼입니다. \n\n클래스업은 학원의 운영 효율성을 극대화하고, 학부모와 학생들에게 보다 안전하고 편리한 환경을 제공합니다. \n\n클래스업 주요 기능은 다음과 같습니다:",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/zBEV_Rn3GegHgDnY8wYRu_SCzSi4vh671wi2zqXzTRqr_D8_y_vKc7pyftShsuAlM1u_vPxdKXzZjTR3jTCJzj4",
+        "https://play-lh.googleusercontent.com/6c2oaBktjNbxQt44glDS6xJd9zDDrWPdunNAtrgOuc4FMckp4pugCuu8sLmR62vrN_JIFCl6g9ddJy-xFTCC83Y",
+        "https://play-lh.googleusercontent.com/5jTgBee_ubfD61NIRM-0vHuaL5KYx6y2-ZknfUNnpZo0XZ6VFRID2MmCj1aueAEkQk8q4tHjq89r06ZBrJVrGZc",
+        "https://play-lh.googleusercontent.com/ghheVzg2WCVO0m-jY63SPHOzqyb-38nGUuKp6zKkhKfMbXzHMLLasQfdQ5wVbmhbNY_c4oRZ0m7_yhEOCoJ27g",
+        "https://play-lh.googleusercontent.com/z9JmUJZGrml9aGZEiGuT4LwTW_FaWz9yffBGM0AWzH7fiPCyz3jdvnVj4SzqM1fvjQgpxEP3x0Hcq7wYYOFG",
+        "https://play-lh.googleusercontent.com/76Qd0P5iU3DEpPmBtP3vCftApe0WT7akkFqVCtNRbBKxrI8w13jGS-ea9EPul1CIXzR6QIFZucDk0zM1KRlWGA"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.samlab.classupadmin",
+      "title": "클래스업 - 간편한 학원 관리 앱",
+      "released": "2026-12-18T00:12:57Z",
+      "icon": "https://play-lh.googleusercontent.com/NvN1Hau5N-1W0z6Eg9F7HaznDUFKVHOUnqm8k70ypPjmvy3lgrxReTo85_RtBDDdbq-C6rVO5-RMnzavNb3Bzg",
+      "developer": "샘랩(주)",
+      "description": "클래스업 학원 운영을 혁신적으로 개선하기 위해 설계된 스마트 관리 플랫폼입니다. \n\n클래스업은 학원의 운영 효율성을 극대화하고, 학부모와 학생들에게 보다 안전하고 편리한 환경을 제공합니다.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/4FZ5UDuWDSVTOngzySxGHwxY7L5PKG8-FQpkH5nmSxJzg6JoY8iuUqL8nTHNBV0oHWA4GyQyIkTbpggC8WF9vB4",
+        "https://play-lh.googleusercontent.com/G5f53QjB8nRCubG9Tst-Q113fM7imC5V6WSby0Ofcxpr-DKdB9FELmllI81jjW24Qlq3GvdLV8_Bic70ygVy7A",
+        "https://play-lh.googleusercontent.com/hQO9YprsGRMGTDlbR_iWV8nfRTsUX1Mef9m2HbfeqGpxoqvmj7DSa-RgPc0pBBCd6xQc1r-NR2RW1r6p4wiU_g",
+        "https://play-lh.googleusercontent.com/TcdBmft49O2ejL8xiFop7FJ70h_N0eCOp4boX_cbLlJEGAWov8jGNfnVqfHEISE7MTT4J8_vn_89t7-givnsRQ",
+        "https://play-lh.googleusercontent.com/wexxPOWvNylRWtzGQIuiw6b5b1VKpui1HfMf4MBk99lnR1ja49pe_cq0KHU_LUhScrWL2G06LkpGRv5kA6lPGh0",
+        "https://play-lh.googleusercontent.com/0LydzrLMCdcNQRNy__46L4MH8GYG96YN56aa_GnegYoiMaYMXLJJCarWWZa4MiZdl9Z3u2v9Ud3D2yT26eGs"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.samlab.letmeupappkiosk",
+      "title": "렛미업 키오스크 - 스터디카페 키오스크",
+      "released": "2026-12-18T00:08:45Z",
+      "icon": "https://play-lh.googleusercontent.com/B-RDJA5iaIzme6Jbg_88BrScvQBRMUfYPrMYVlq192vqvd13FEMBMT9LQ5VwIsotruo-W6lrrlfzJtuQ5L7-",
+      "developer": "샘랩(주)",
+      "description": "태블릿으로 싸고 편리하게 이용하는 스터디카페 키오스크",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/O0otIxcJIo8z9uDG6_WsEdVKuuefVKXtRkn1SdDG0R-R7nIeewgdihdYKvewZuwHcuhngTaF7FIEySEVvvyAGBc",
+        "https://play-lh.googleusercontent.com/L4K6YlXIRC1akf3kih_97vkz_-gxdEOoIsqUJOuYha7iwjtW1NILz0khS_QKcUAkJnyX6n0uCyqoqn68yhd2Nw",
+        "https://play-lh.googleusercontent.com/r3cz3D3Y-BJ4PQIWFgnmYKh_zaeZfutzyPpIje7H6jCJanGBiuZ900hqo4p9nlvpTCnMEmRWXYYsQ7XfZ5dkMg",
+        "https://play-lh.googleusercontent.com/Q5YRqpXIhCzTaE3N4SQPrJvZN-sLX6UMhbsxmDnXNR3Uw9V62eg9ioFgQNmUyDIp6e-KKrNvyaTPqKR1Q3PL3A",
+        "https://play-lh.googleusercontent.com/MZMOUKt8Y7qeo5RwvOh3SgtT-xmlJOLdy1f_JxBZUro3PYNCON1E6Nsc41w97CHz58l50zIi-XGxmSgEaGbVTg",
+        "https://play-lh.googleusercontent.com/KJr3EZGKf3JMaSXgu5_U7ekUiw74jXdVNqRSgCRVQm7z7ZyXcf8IyIA_h2XSbpzfmZKJg7rAhhpskEeDGll1f_A"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.samlab.letmeupapp",
+      "title": "렛미업 스터디카페 - 스터디카페 예약 앱",
+      "released": "2026-12-18T00:07:47Z",
+      "icon": "https://play-lh.googleusercontent.com/QYtV3dvcVShPpNFhAvOmebskx4ghs_EnQT4HWzwI0WfeKmyAjYE19j9QxjcR8IkUi-6CRn_9LogONhD-AL9Gdg",
+      "developer": "샘랩(주)",
+      "description": "• 맞춤형 스터디카페 큐레이션\n내 취향에 딱 맞는 스터디카페를 추천해 드려요.\n\n• 모든 지점을 한눈에 관리\n자주 이용하는 지점을 모아 편리하게 관리할 수 있어요.\n\n• 내 위치 기반 추천\n현재 위치에서 가장 가까운 스터디카페를 보여드려요.\n\n• 좌석·사물함 현황 실시간 확인\n좌석과 사물함 현황을 실시간으로 확인하여 혼잡한 시간도 피할 수 있어요.\n\n• 빠르고 쉬운 이용권 구매\n원하는 지점의 이용권을 간편하게 구매하고 바로 이용할 수 있어요\n\n• 세미나실 예약 기능\n세미나실 예약으로 회의나 스터디모임으로도 이용할 수 있어요.\n\n• 이용권 연장도 간편하게\n현재 이용 중인 이용권을 바로 연장 구매할 수 있어요.\n\n* 렛미업에 대한 더 자세한 내용은 https://www.letmeup.co.kr/을 방문해 주세요.\n\n----\n전화 문의 : 1688-4264",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/3IUlf0Ay9tZ9ESYlZ-N-Z69gQZ3NGz2ligV4vb_Ls4cMqJNNFnAgna8yyEFCgZa4v0pJQCahz708MXXFJHYn",
+        "https://play-lh.googleusercontent.com/zmw6yi-vStKGqwVo9ftwmzYi4ZhCA5PbVWWMVqXGNUJo7eYhreuyOAkPmTXRBDkQVsXau1UHdqXhhVddD39I7Q",
+        "https://play-lh.googleusercontent.com/_zgEXfZC6CrkuEMS9QFuJ4bnN42XIhDwsjfmNhsmpDfIM9aEh5gCH59vpS_6dwhhpIR00GbDPlhkNg04md4P",
+        "https://play-lh.googleusercontent.com/Ua-wO5pXq-ycBWF5lmSOd7tybPNB_VvCKEE-26Un6NCI_CEtaMZmU5EVwVdB6bpoLyZl-KtrglkyIWci0lZp8Q",
+        "https://play-lh.googleusercontent.com/guci-qK9fFrqUSfBCk6ZRvAKZfxWTvVKW2_e-3UumXaIQ6OtjfY3Xtm6arK_veudbyzpNIfZIh9X2kcWXDZMuQ",
+        "https://play-lh.googleusercontent.com/m65zX86L26-D1BmUvdLLTjjXDnWRl3l_mopuiY63NLS9ZdFcnt2eY1KfJQVAD1QdxZJdzcdxMrqhtivCboarYA"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.moavant.rematch",
+      "title": "한판더 - 넘기며 하는 미니 게임",
+      "released": "2026-12-16T06:46:57Z",
+      "icon": "https://play-lh.googleusercontent.com/iRy3KdJo8k8dBygYsbou-BDZh5bHsjpu143CemZ1lf_QgbAF4Lq_owxGczoovd2JuULnJQsI9RVzYy_NYMMM-wY",
+      "developer": "모아반트",
+      "description": "넘기면 바로 한 판.\n한판더는 10~30초면 끝나는 미니 게임이 한 장씩 이어지는 앱이에요. 고를 필요도, 배울 필요도 없이 화면을 넘기면 다음 게임이 나와요.\n\n■ 이렇게 해요\n1. 카드가 나오면 '시작'을 눌러요. 설명은 한 줄이에요.\n2. 게임하는 동안에는 화면이 넘어가지 않게 잠겨요. 다음으로 가고 싶으면 아래 '다음 게임' 버튼을 눌러요.\n3. 끝나면 내 점수와 최고 기록이 나와요. 다시 하거나, 기록을 올리거나, 친구에게 도전장을 보내요.\n4. 아래로 넘기면 새 게임, 위로 올리면 방금 한 게임이에요.\n\n■ 이런 게임이 있어요\n- 순발력: 딱 맞는 순간에 누르고, 빨리 누르고, 피하기 (예: 반응속도, 두더지)\n- 두뇌: 기억하고, 찾고, 순서대로 풀기 (예: 순서 기억, 색 글자)\n- 퍼즐: 맞추고, 합치고, 한 색으로 모으기 (예: 블록, 색 분류)\n- 액션: 쌓고, 막고, 달리며 쏘기 (예: 디펜스, 쏘며 달리기)\n\n지금 70가지가 넘는 게임이 있고, 새 게임이 계속 더해져요. 판마다 속도·개수·색·규칙이 조금씩 달라서 같은 게임도 매번 새로워요.\n\n■ 친구와, 모두와 겨뤄요\n- 판마다 번호가 있어서, 같은 번호면 누가 해도 똑같은 문제가 나와요.\n- 도전장 링크를 보내면 친구가 같은 판으로 바로 겨룰 수 있고, 친구가 내 기록을 넘으면 알림이 와요.\n- 장르마다 랭킹이 있어요. 그 장르에서 낸 가장 좋은 기록으로 TOP 10에 도전해 보세요.\n\n■ 마음에 든 게임은 모아 두세요\n- 좋아요를 누른 게임은 내 프로필에 모여서 언제든 다시 할 수 있어요.\n- 다른 사람을 팔로우하면 팔로잉 탭에서 그 사람이 올린 기록으로 바로 도전해요.\n- 판마다 댓글을 남길 수 있어요. 불편한 사람은 차단하고, 문제가 있는 댓글은 신고할 수 있어요.\n\n■ 이용 안내\n- 게임은 로그인 없이 바로 할 수 있어요.\n- 좋아요·댓글·팔로우·기록 올리기는 구글 또는 카카오 계정으로 가입한 뒤에 쓸 수 있어요. 구글·카카오 계정의 이메일이나 프로필 사진은 가져오지 않아요.\n- 만 14세 이상 가입할 수 있어요.\n- 설정에서 '다음 게임' 버튼 위치(왼쪽·가운데·오른쪽), 진동, 소리를 바꿀 수 있어요.\n- 궁금한 점이나 불편한 점은 설정 > 문의하기로 보내 주세요. 답변이 오면 알림으로 알려 드려요.\n\n문의: rematch@moavant.com\n운영: 모아반트\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha9bdJe_DOkpJILvVk5h5SPprIbtmpVEpkt5O0iQD_YREdscI85-zfkwjB4KcTnhjU3qg5gYvbbeTkPh-D7mabBIJazDmaW",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbC16n0t5Y25tsw2wiBsKr4lWzWcsBty3WRX9psLgrroPrxpG-ZhnEtYSCIxJLpy55AljXSl9vSsUdsIATcDJKbOouvumI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYTLR8SNCEFHCLBF9s4hEqvnNNTa4jzZP7z1Cm5TBlIbnZdIZ3nCr_HGaCDs-NEZ3H7WVms5rUZMSQyAVDhfyLqiGRVh4I",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphapbO0uW-jfi6sJwlJLTHH79_GFeQ1kE90JBSi1Hl6p0FPVFdHxQN1tMZaX-44cMWCThpu6VEW7Gi_p4MZ2AISrjaZySk3n",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb9Tf4qHWU_joJJnM08Z8JB4ak_-RQYc1OTu5fOTZzAdGBgZUPDewfCjmXRe3a37Z8L6ITDFGrQ17FejMThQtUZbr-O7w"
+      ],
+      "details_version": 2
+    },
     {
       "id": "com.rootans.wiaraero",
       "title": "위아래로 - 3동작 한글 키보드",
@@ -59,6 +143,23 @@
         "https://play-lh.googleusercontent.com/OenACAU43v5c5s1yMLPoWUtEy8dmDrzZob_oA_4zizEP_TTZY7HuUsCs95PWJ4MFI5cKtm72admSKkx0TkUE",
         "https://play-lh.googleusercontent.com/wyQusDChm_Fknu_EEpxhOqZGRdSaHhXxc6bXOmDH2-GMX-7cC2EIRqcNjRE-vcOGAqFPeqr2VAA_EqCcu2Na",
         "https://play-lh.googleusercontent.com/Awj85ow36r-f7ywp7ZqTTrrlz2m71E000wfkRhnXhv8tQUlk9Noo3sBl0H7fPIcXamIoJb0xAFip4xrIXcGudA"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.nightroomstudio.kangho",
+      "title": "강호 머드 : 무림 온라인",
+      "released": "2026-12-14T04:33:04Z",
+      "icon": "https://play-lh.googleusercontent.com/iBs_IUgjohHvk5jj5wN4fSq-g0mDuBpS8GALHkjwBaQfkw3sCQM7fvxh29kuSz9-Lkae1MdvrUrq1OxWi0myIg",
+      "developer": "NightroomStudio",
+      "description": "텍스트로 펼쳐지는 당신만의 강호.\n\n 강호는 한국 전통 무협 세계를 배경으로 한 텍스트 기반 온라인 MUD RPG입니다. 무공을 익히고 장비를 갖추며, 수많은 지역과 퀘스트를 따\n 라 자신만의 무림 이야기를 만들어 보세요.\n\n ■ 다양한 무공과 전투\n 여러 종류의 무공을 수집하고 성장시켜 자신만의 전투 조합을 완성할 수 있습니다. 적과 지역에 맞춰 무공과 장비를 구성하고 더 강한 상대\n 에게 도전하세요.\n\n ■ 방대한 무림 세계\n 각 지역을 탐험하며 다양한 NPC를 만나고, 메인 이야기와 여러 임무를 진행할 수 있습니다. 지도와 전투 기록을 통해 텍스트로 펼쳐지는 무\n 림을 경험하세요.\n\n ■ 꾸준히 이어지는 성장\n 능력치 투자, 장비 강화, 칭호, 환생 등 다양한 성장 요소가 준비되어 있습니다. 환생을 거듭하며 더 강한 협객으로 성장할 수 있습니다.\n\n ■ 동료와 영물\n 개성 있는 동료와 영물을 모으고 성장시켜 전투에 활용하세요. 동료 장비와 영물 특성을 조합하여 캐릭터의 부족한 부분을 보완할 수 있습\n 니다.\n\n ■ 편리한 자동모험\n 바쁜 시간에도 자동모험을 이용해 사냥과 성장을 이어갈 수 있습니다. 자동 이동과 전투 설정을 조절하고, 통계 화면에서 모험 결과를 확인\n 하세요.\n\n ■ 다른 협객들과 함께하는 온라인 세계\n 같은 강호에 접속한 다른 이용자들과 실시간으로 대화하고 정보를 나눌 수 있습니다. 거래소를 이용해 필요한 장비와 재료를 거래할 수도\n 있습니다.\n\n 고전 MUD의 상상력과 현대적인 모바일 인터페이스가 만난 새로운 무협 세계를 만나보세요.\n\n ※ 게임 이용에는 네트워크 연결이 필요합니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/DWzqlcWp0cX5naGJ7LqNR8zzRRZX2S5l2If3npTTMeoVaNLq62EWfXJvt7OWJfQOu-w3beYuQglaBYiOFgGNaA",
+        "https://play-lh.googleusercontent.com/a2_fy0Mx8uiL-yviDEz34dTX0yAfvtZAs9dQ4nw8EgdoDzk92JDnmhcZXjLtplIxTBg8ahx_qfrbL-HkAfEeKw",
+        "https://play-lh.googleusercontent.com/xCyCOvpntGz4TCMak_BCzwwQSiip3dnJRiDp9hKh7xs0oDmRqUwyn_TIObyPI3z_-4yfE5jhsWgtIOgQLLTtRHs",
+        "https://play-lh.googleusercontent.com/V_raLPzazjm-RBapRB9hSCtMU_KE79QOHdUK-TNQo9609m9MJvJ-KJc1p3cEnusf5vbH9xroyHrRefJXkNUj5Uc",
+        "https://play-lh.googleusercontent.com/W9mLuLTj9nLys0LUs7rSaFDdzif3yrJpt4uYUSvk8uNjGbBgUQpwR1DbET941oAQoFjZSHn9fzQ5762xIbn7",
+        "https://play-lh.googleusercontent.com/cX5kP9C6ECfNn-i2X3BmEWO_-fSLYmvlHgIi23TgSWLtFm0JV5XTUVQX1nZ5FZB7QifM5Ic1rEAhWJWWeX-PwQ"
       ],
       "details_version": 2
     },
@@ -414,137 +515,6 @@
         "https://play-lh.googleusercontent.com/esspDHUNba67qnRzrK3IczLOlmhhAe52KusFQUem88Xj4ZD8jbqHNb1nalx2njNjidQaJkaj7qGjFg-X8jEW-g",
         "https://play-lh.googleusercontent.com/Muo1SzzuqTOZrnHr7SrTN6jRaWsa8R9gfnsL8vGXQsqO3fawtOSCkADJ04bPP5qQ-dNyZlujqHWJKGzTqhto9yg",
         "https://play-lh.googleusercontent.com/kUhV2TpP9rZNuCdBk6BoR3PHLUHi_JJJoVVWOSZ8cPpKRzbkOOozvR9P2WtSpVqg31_f6o24TkXdCusFxd0cWw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.tenappsclock.armycareer",
-      "title": "군대 키우기 군인 키우기 - 한국 군대 게임 군대계급",
-      "released": "2026-12-10T20:39:43Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbHujR00nRlZwav2lUlslANttMLRy_0HyBAoiTlguNnc1RQ1OBB6a0Hp9QkR5O-0i9GgRG-qFlvZ7pKn_UFZzQ0zUybTa0",
-      "developer": "TenAppsClock",
-      "description": "입대 날, 어떤 길로 갈지 직접 고르세요. 병사로 18개월을 버티고 전역할 수도, 부사관으로 원사까지, 장교로 별을 다는 꿈을 꿀 수도 있어요. 한 주, 한 해씩 시간표를 짜고 훈련 · 휴가 · 사건을 넘기며 내 군인을 키우는 한국 군대 키우기 게임이에요.\n\n■ 세 갈래 출발\n· 병사: 이등병 → 일병 → 상병 → 병장, 한 주씩 시간표를 짜요\n· 부사관: 하사부터 원사까지, 한 해씩 분기 칸 4개를 채워요\n· 장교: 육사 · 학군 · 학사 가운데 골라 소위부터 대장까지\n· 병사로 시작해 간부로 갈아타는 숨은 길도 있어요\n\n■ 시간표로 키우기\n· 훈련 · 공부 · 체력 단련 · 휴식 · 외출 칸을 골라 능력치를 올려요\n· 체력 · 사격 · 전투 기술 · 정신력 · 지식 · 인망 · 지휘력\n· 피로가 쌓이면 휴식 · 외출 칸으로 풀어 주세요\n· 추천 시간표 한 번에, 다음 이벤트까지 빨리 넘기기\n\n■ 진급 · 휴가 · 사건\n· 진급 심사 결과는 인사 명령으로 발표돼요\n· 포상 휴가 · 정기 휴가에서 집 · 가족 · 친구와의 이야기\n· 생활관 동기 · 선임 · 후임과 함께 겪는 사건 240가지\n· 고르는 답에 따라 능력치와 인망이 달라져요\n\n■ 엔딩 30가지 · 도감\n· 만기 전역, 직업 군인, 장군, 대장 등 엔딩 30가지\n· 만난 사건 · 엔딩 · 업적이 도감에 모여요\n· 결과 카드를 그림으로 저장하고 친구에게 보내기\n\n■ 안내\n· 게임이에요. 실제 군 제도 · 복무 기간 · 급여와 다를 수 있어요.\n· 등장인물 이름은 모두 지어낸 이름이에요.\n· 군인 이름 같은 게임 기록은 이 폰 안에만 저장돼요. 따로 서버로 보내지 않아요.\n· 앱 안에 광고가 나와요.\n\n[카테고리]\n시뮬레이션 (기획서 10장)\n\n[방침]\nhttps://blog.naver.com/blackholeshin/223188952505 (ten 계정 앱 공통 — 대진표 · 비즈 도안과 같음)\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZI05zbHjyUr4kzcYjtjIFg_u1qWf08027kR2ZrhgYUDB02IoT42NGy6DUitfXPAsp4NaZMQDmlyH5COQ31w9swuQN2CNI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZtl3vbnWAmbQ8knF9Q4ANk9ahRwGOvQMlc0bZeuvdopS6zhwIKbsyLXkRF70IS3bdRIJkPkyw8vL2JiCVhj27g3YGYm0yB",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphawqnC8A47QOR18XPVJzsKYuZ4aEITDmo3b1Ovgec9qSS8H2W0_BAIs7Wxv_JLIuOZkbwKnUl26kyI1K9mkSgC01-0O_Q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha5j0Z6sveLT8yDx8xBaHKLOYVZ73L8KNXuLNeEbnsxtL-weitRBm8SPGp_zbmk6_NNIUMF1XidKnbosG-EPrt2LwuH-nA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYBlNRuLAss5lmE06qwt7SfN3GAn3-0h8-5x6nYVRklx911M8KCtAiQ6Fc5XKNGJPJA5wNH5197bmBKUnBZL9cSG-HzwI0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZr9Ir9ThuvayH-MOXrNlKlhuNBjYBpj0c7l8-3vklNAMQ4yg5hQCJKKISvnnuawKTIAzeIt6dkPuyS7Sk2aTcjK3m-5yE"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.workinvision.superapp.gongsi",
-      "title": "공시의 정석",
-      "released": "2026-12-10T20:21:50Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYWCYUQRHEEhVdSbykgnpEAo0bO8yC_PgY-mTWRGIBXG9QvPhmxc_LMkKDr1VMAaSAJOsZ8EMTKee-ASr8pqeRh59fc_GQ",
-      "developer": "Sir Durius",
-      "description": "공시의 정석 — 공무원·공기업 채용 시험을 과목별 문제은행으로 준비합니다.\n\n■ 이런 시험을 준비합니다\n· 공기업 NCS 직업기초능력평가\n· 경찰공무원 채용시험(순경·경위), 소방공무원 채용시험, 군무원 채용시험\n· 국어·행정법·행정학 등 공시 필수 과목\n\n카탈로그 기준 5개 팩 · 23과목 · 2,300여 문항을 과목별로 골라 학습할 수 있습니다.\n\n■ 수록 시험·자격증 — 5개 팩 · 23과목 · 2,321문항\n· 공기업 NCS 직업기초능력평가\n· 경찰공무원 채용시험(순경·경위)\n· 소방공무원 채용시험\n· 군무원 채용시험\n· 공시 마스터팩(시드)\n\n■ 학습 기능\n· 문제은행 — 과목과 단원을 골라 기출문제를 풀고 바로 채점과 해설을 확인합니다.\n· 실전 CBT 모의고사 — 실제 시험처럼 제한 시간, OMR 답안지, 검토 표시, 자동 채점을 제공합니다.\n· 성적 리포트 — 과목별 정답률과 합격 기준 대비 결과를 보여 줍니다.\n· 취약점 분석 — 취약점 레이더로 약한 단원을 한눈에 보고 우선 공략합니다.\n· 오답노트·복습 — 틀린 문제와 어려움 표시 문제만 모아 반복 학습합니다.\n\n■ 오프라인 학습\n필요한 과목 팩만 미리 받아 두면 인터넷 없이도 이어서 공부할 수 있습니다. 기본 내장 팩이 있어 설치 직후에도 바로 시작할 수 있습니다.\n\n■ 안내\n· 회원가입이나 로그인 없이 사용할 수 있습니다.\n· 학습 기록은 기기에만 저장되며 서버로 전송되지 않습니다.\n· 광고 없음, 인앱 결제 없음.\n· 문의: km46170008@gmail.com\n\n※ 시험 일정과 합격 기준은 시행 기관의 최신 공고를 확인하세요. 이 앱은 학습을 돕는 문제은행이며, 어떤 시험 기관과도 제휴하거나 보증받지 않았습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbjy6NoT7KXF8Qwncj9AC1KNMSdUNySoVRuCMimE14jSSVohIzlEVrR2YiCiL2UszviNmFi3REOa5bWlmgDFJ-d2luxpV8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZiQZu9b9V5q7eEn39nEqKL8xz1KuCjyScGW2xTL2qCEMsFm7VMrQSzzcSzlwb_7Vp8X_zQdTmyNy6CD_k4CIP_GseIcml4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbn2u_bjC63IV3NRPRqGCfLYti_9gDuAhWknm2dDKFHKTHWpiOIwdjzUS6pbEZ9im_Mhr11yJz2LBID4DnuBulV_f9K6lZK",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZPs9-TZMbuyjhX8ICR-RGMf40M623NOE0WJQXGMUB9TFwBN3L-hS2Z4eq2zy1nwOOOadzZoLnR__1uR86w9JjmKoG7zI0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaOkZ7PPvQkXzLng_80aVJjOD-bbJa1gEZBsWLxKyBVZubTizbF_l2B9J9IBrssRN7DOuFNaGG5vy2Si9Gg5ZXOzz9lITw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbqNXsiI0Rh5X6kBdtG2vY2EDviktjIZYayBLsCOhV4JLhLNeB5KbLSlKW7U4C3XFvptPWNCEfXc6DyMWARXjtUCny_A0s"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.tenappsclock.bracketmaker",
-      "title": "대진표만들기 복식대진표 - 토너먼트 리그대진표 팀나누기",
-      "released": "2026-12-10T18:42:44Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZ1RH_fIegPia-MKQ2qGifBHg-00H8Dn3Mfv36V-c7K5WyhX8ULiIY9bRi7O1hF8wr2uegjgaY_xLnk52fsw7AyojObOet",
-      "developer": "TenAppsClock",
-      "description": "동호회 대회 대진표, 아직 종이에 손으로 그리세요? 참가자 이름만 붙여 넣으면 토너먼트 · 리그전 · 복식 대진표가 바로 만들어져요. 배드민턴 · 탁구 · 테니스 · 족구 · 배구 · 축구 · 풋살 · 농구 · 볼링 · 당구 · 게임 대회 어디에나 쓸 수 있어요.\n\n■ 대회 방식\n· 토너먼트: 싱글 · 더블(패자부활), 부전승 자동, 3·4위전\n· 리그전: 모두 한 번씩(또는 두 번) 붙는 풀리그, 승점표 자동\n· 조별 리그 + 본선: 조별 리그 뒤 조 상위가 토너먼트로\n· 파트너 바꾸기 복식: 경기마다 짝이 바뀌는 개인전 복식, 경기 수는 같게 · 짝은 안 겹치게\n· 팀 나누기: 급수 · 남녀를 보고 고르게 팀을 나누고 그 팀으로 바로 대회 만들기\n\n■ 만들기 3단계\n① 방식 고르기 ② 참가자 이름을 한 줄에 하나씩 붙여 넣기(급수 · 성별 · 소속도 함께) ③ 종목 · 규칙 · 코트 수 고르기\n· 최근 참가자에서 지난 이름을 다시 불러와요\n· 배치는 랜덤 · 넣은 순서 · 시드(급수)\n\n■ 점수 넣기\n· 경기를 누르고 세트 · 골 점수를 넣으면 이긴 쪽이 저절로 올라가요\n· 리그전은 승 · 패 · 세트 득실 · 승점이 바로 계산돼요\n· 잘못 넣었으면 되돌리기 한 번으로\n\n■ 대회 화면\n· 대진표 · 경기 · 승점표 · 공유 탭을 옆으로 밀어 넘겨요\n· 대진표는 두 손가락으로 확대 · 축소, 이름을 길게 눌러 끌면 자리를 바꿔요\n· 진행 화면: 가로 화면에 코트별 지금 경기와 이어질 경기를 크게 보여 줘요\n\n■ 우승 발표 · 공유\n· 결승이 끝나면 색종이와 함께 우승 · 준우승 · 3위를 보여 줘요\n· 대진표 · 결과표 그림을 단체방에 바로 보내기\n· 인쇄용 A4 PDF(대진표 · 경기 기록지) 저장\n· 대회 파일 내보내기 · 불러오기로 다른 폰에 옮기기\n· 끝난 대회는 기록 탭에 모여요\n\n■ 안내\n· 참가자 이름 · 점수 같은 대회 정보는 이 폰 안에만 저장돼요. 따로 서버로 보내지 않아요.\n· 앱 안에 광고가 나와요.\n\n[카테고리]\n스포츠 (기획서 10장: 대진표 앱 대부분 스포츠)\n\n[방침]\nhttps://blog.naver.com/blackholeshin/223188952505 (ten 계정 앱 공통 — 비즈 도안 · 분실물 찾기와 같음)\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZNeJOJkXXMl-A1iy56hrPRfcYuMEZaWoFSCB0q-OGgDakYjaw8UG9xaBGUgZutiqJmXGBoMp7VrwC1dXqylLscbNe4fw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaB2HUGsqx44yu4ppbQB2eN2r0LUgP6gB3MHa7_dgb2gJCn34iD_FerjE2iBhI3TmUN1H4nYlLZDLKxSuklOtLwPtZyRw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYQtM6oiCxFUp-cN8rMUUh4tlRLVtGbnqOZIYdKy8wSmqdnyHmbzceZ711llzMmDRFhv6a-zzcYkUoNS6CVlttbZskYWg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY99PVeKjRnihqqS6HfHQ5rlL74Y6oGKEnfv-APoYUfRVrHJBs89Cr1fviDbRQvsaH9Z0XJvMpeQVQMSSa0YfI7R_efR98",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZiLCAii25WUIzUb9cWqHPFC0fX6uK8EMOkjeO4ZjFqRVw8ritCFARPl9u_UBlNXKEcdUwIsglaFeWlDpFSP23DNWz308A",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaBCc9vOYmLYgKA36N2HpnLmSDduHH-WW-6bzoY9mxTh56IlCGrQGboWSkJOT8pTz7WTE_HtHjakvkGvBzXaIgzW74y1w"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.pinklnk.qk",
-      "title": "꾸란 한국어",
-      "released": "2026-12-10T13:35:10Z",
-      "icon": "https://play-lh.googleusercontent.com/mzDaJ9lWhUi9gONkgJ8ogBj95cUUmDZeKAF_lrHmQD5QbqODdBt9w-ZW7yc6kJinzxPWHrFnnWTrScVXV5XCI-E",
-      "developer": "PINKLINK",
-      "description": "이제 한국어 꾸란을 더 매끄럽고 편안하게 읽어보세요.\n\n파하드 국왕 꾸란 출판청의 공인 번역 데이터를 바탕으로 여러 웹사이트 등에 있는 한국어 띄어쓰기와 오타를 바로잡았으며, 다크 모드와 한국어 전용 모드로 언제 어디서든 나만의 읽기 환경을 설정할 수 있습니다. \n\n* 구절별 해설은 지속적으로 추가될 예정입니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb5gZYPYc5Y3gZLcirUtPc0wvchH4Jm6y6I_i0o3QkhStABFOhelCJv4QCtRekDdIfpKbRTTka63DZspOGUE1GAkYgGEwGB",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY8tUdLpn3vymGrbDHiwyNf4YVvW5bbNMe2CacSRCprRwGHd1id2ZpCLTTCYfhGnUp3GgiDJyr2mb9tLCHhVYf7YZo4-_8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb_IM22BzkzQ16yMjlHKd_-batEbIp72pm6iHca3k0yFg4qMX6iOF3GufwKvmPRSyafazqyAEsQL9WabUiiNopYGCtLCA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaqLZrbTa9gPOvMH4VAhyGae9EFBB_7yYRG7YGhDUoZ0Y6VlVe9LYK1TNp_sIiJDj_1sjLeSSRyybb3KwKpk7OTTcZMLdI",
-        "https://play-lh.googleusercontent.com/Hdl5jHQUorpyNPM5c8cWJ9-QUs_5OKCeNlwx8X8tgewStYEZvs4XkPZoAnDzeAfrpoN7umutHOei6CwhH3aRgvM",
-        "https://play-lh.googleusercontent.com/ePjUtjHJSBlO3GCAzwYx1rpuehbntFayOAv-5eM_gF_q-MXzRSCvixAtwk7U9q9p0wDYNEUYBcHiQ5sOA2BS"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.imagestory.barobible",
-      "title": "바로성경 - 큰글씨 성경과 1분 기도",
-      "released": "2026-12-10T07:26:29Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbB4JKTGpVRxneTp9rG0F8vQoEbuT6R2d_C01Aquhx9UojhEJGPuf06s196pwwd_xftyU2UgmIrqYTA0VlPSkEu6ampZjyM",
-      "developer": "곁에있는 개발자",
-      "description": "성경을 펴면 말씀이 먼저 보입니다. 바로성경은 읽고, 찾고, 복사하고, 기도하는 일을 가장 짧은 손길로 하도록 만든 성경 앱입니다.\n\n■ 말씀으로 드리는 1분 기도\n구절을 고르고 기도를 누르면, 낮고 차분한 목소리가 그 말씀으로 기도해 드립니다. 시편 23편, 고린도전서 13장, 로마서 8장, 주기도문, 팔복처럼 많이 찾는 말씀 485편에 녹음 기도를 담았습니다. 기도는 늘 \"기도하겠습니다\"로 시작해 \"예수님의 이름으로 기도드립니다. 아멘\"으로 마칩니다. 기도가 어렵게 느껴지는 분도 따라 하며 기도할 수 있습니다. 여러 절을 함께 골라 기도할 수도 있습니다.\n\n■ 오늘의 1절 필사\n하루 한 구절을 원고지에 손글씨로 써 내려갑니다. 오늘의 1절 필사는 그날의 말씀을 먼저 보여 주고, 원고지 칸에 한 글자씩 채워 갑니다. 손글씨가 어려운 날에는 '타자로 따라 치기'로 같은 구절을 한 글자씩 따라 칩니다. 시편·잠언 30일 코스처럼 순서를 정해 이어서 쓸 수 있고, 원고지 색을 골라 채우며 한 획 되돌리기로 고칠 수 있습니다.\n\n■ 위로 밀어 다음 장으로\n세로로 읽다가 끝에서 화면을 위로 밀면 다음 장으로 넘어갑니다. 옆으로 넘기는 번거로움이 없습니다.\n\n■ 읽기에 집중하는 화면\n성경을 읽고 찾는 화면은 본문에만 집중할 수 있게 구성했습니다. 로그인도 필요 없고, 성경 읽기와 기도 듣기는 인터넷 없이 됩니다.\n\n■ 누르면 바로 복사\n구절을 누르면 절 번호와 출처가 함께 붙어 복사됩니다. 구역방, 가족방에 그대로 붙여 넣으세요.\n\n■ 쉽게 찾기\n\"요 3:16\", \"시 23\", 책 이름 초성, \"사랑\" 같은 낱말로 바로 찾습니다. 한글을 입력하는 중에 글자가 깨지지 않습니다. 구약·신약과 장세기로 결과를 좁혀 볼 수 있습니다.\n\n■ 그 밖의 기능\n큰 글씨와 줄 간격 조절, 종이 화면과 어두운 화면\n개역한글과 KJV 나란히 보기\n노트, 형광펜, 책갈피 (휴대폰 안에만 저장)\n말씀 듣기와 잠들기 타이머\n카카오톡으로 보내는 말씀 카드\n\n■ 이용 안내\n성경 읽기, 찾기, 기도, 필사, 노트는 기본으로 제공됩니다. 말씀 카드에 쓰는 배경지 6종은 앱 안에서 한 번 구매하면 계속 사용할 수 있습니다. 결제하지 않아도 짧은 광고를 보면 배경지로 카드를 저장하거나 보낼 수 있습니다.\n\n본문: 성경전서 개역한글판, 재단법인 대한성서공회 (저작재산권 보호기간 만료). KJV (퍼블릭 도메인)\n글꼴: Pretendard (SIL 오픈 폰트 라이선스 1.1)\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZuANJ5lkjbpuNyC2i0O-MSE9r6rJcmWWtJSjeeVF-ii4ZwKeMkOVcKTfMgwzSdMm8YxPZmS2Ju22YLBmT-7JOHfKiAlp0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZJvZAgfeD6mh6Jom3jn6qApkXO3XysmCP5Al8E9Vt-DxT4MUGcZGCAQNYOqnrC0BbvItIiT3BVxHn9J6aMbjRjrNvfu0k",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY-NMXElT39swhi8vrdsm0mF5n5h0ZGz0ZYVvV8_e5UyQnJSVijkL-sLO8b1E21zGBB0qOzdS7G3Dhqhh1Wi2Db7tAAHh3W",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaWM4o6GEXtBKADhF0WpWoX14G2j4P-wodqWme6mhOL3PG1BSE5cN33iwaz3EN9_Xaot77X4-6F44TF6AF2WUU7ZbPlOkE",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYbCxFzSp1uBGESXKz-5JftNw1z88PvakjFLTHUI41pOTq488BjEv_tCpctYn4VUP1RC8q9aPqVFT6AMTLgkIJrYemoYgI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZFocZg5eJYcBhYPTA8crY2VlYKJ54mwRxE6kpgSoPDhzkdiWwezH5Z5mdqkXJrL963F07fxKdLCg2ybJq-iZarnnfQlYr3"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.apoemaday.app",
-      "title": "오늘한시 - 하루 한 편의 시",
-      "released": "2026-12-10T06:34:37Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaZRdAMfrG4tBTGF-mwATAEWYEzk-zN-iXo8FP0i5aidbGPIzxqZHAjSd-s8dV-VpoPmyGCoDN6qv1JODbYCaEL6q4AFY4",
-      "developer": "HOSHI STUDIO",
-      "description": "하루에 한 번, 마음에 시를 들이는 시간.\n\n바쁘게 흘러가는 일상 속에서 잠시 멈춰 한 편의 시를 읽어보세요.\n\n오늘한시는 하루 한 편의 시를 통해 문학의 아름다움을 발견하고, 일상 속 작은 여유를 만날 수 있는 시 감상 앱입니다.\n\n■ 하루 한 편, 새로운 감성\n\n매일 한 편의 시와 함께 하루를 시작하거나 마무리해 보세요. 짧은 문장 속에 담긴 깊은 울림이 평범한 하루를 조금은 특별하게 만들어 줍니다.\n\n■ 시에 집중하는 아름다운 디자인\n\n시의 여운을 온전히 느낄 수 있도록 감성적이고 섬세한 디자인을 담았습니다. 복잡한 일상에서 벗어나 오롯이 문학에 집중하는 시간을 경험해 보세요.\n\n■ 일상 속 나만의 문학 공간\n\n출근길, 잠들기 전, 커피 한 잔의 여유가 필요한 순간. 언제 어디서나 부담 없이 시를 만나보세요.\n\n■ 오늘한시 프리미엄\n\n기본 기능은 무료로 이용할 수 있으며, 일회성 인앱 구매를 통해 프리미엄 기능을 이용할 수 있습니다.\n\n이런 분들에게 추천합니다.\n\n- 시와 문학을 좋아하는 분\n- 하루 한 편의 시를 읽는 습관을 만들고 싶은 분\n- 아름다운 글귀와 감성적인 문장을 좋아하는 분\n- 바쁜 일상 속 짧은 여유를 찾고 싶은 분\n- 스마트폰으로 가볍게 문학을 즐기고 싶은 분\n\n하루 한 편의 시가 당신의 일상에 작은 여운으로 남기를.\n\n오늘, 한 시.\nA Poem a Day.\n\nDeveloped by HOSHI STUDIO\n\n문의: hoshi.developers@gmail.com\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha4X95sUpD4p5diKG_A-gKnCMxRzkGP0G9MJrK6zLxF6swThjY29bsZRvnpqBuvDsVYBCd6-mClgx5ifNH2iArQ5OrR9cA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZSZElyrz1x4lhyi1PdwD8JUrNSOQuVh_VueLWdV82BQ6x2P5yXr045MDsmvAXj2y3rx-6WcN1o48gT4g1Io_1GLJqbxQ27",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbgYTgx-buAOAb0Ae5L2wb7C_MqcyswCTJmneHAj_eZ0WOQXVOc3EvHlcyjtMmdEcNqRqyhikwKWMoBzmfrIA6QI7ZHccRn",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYv-tiKAeci1HsbmfAs5wuaRWnDhLVn2ytGdBjCBRevi4rqT_bY--e92EDmnbidI3WgOiX-XDGwZszJNoguYZHopv4G5Q"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "jpark.bro.subcal",
-      "title": "구독캘린더 - 구독료 · 결제일 관리",
-      "released": "2026-12-10T00:56:45Z",
-      "icon": "https://play-lh.googleusercontent.com/S9b8iKLuLtOAu3xpQMfjbDd4KxgbnpGrnjyO4-W3mTIclwofl6nu5g1uwuJSLjkL-tHFSqCPIUhW_LU2deGU",
-      "developer": "JParkBro",
-      "description": "구독캘린더는 정기결제를 한곳에 모아 관리하는 구독료 관리 앱입니다.\n\n■ 이번 달 구독료를 한눈에\n등록한 구독의 이번 달 합계와 다가오는 결제를 홈에서 바로 확인해요.\n\n■ 결제일 전에 알림\n결제 당일, 1일 · 3일 · 7일 전 중에 골라 알림을 받아요. 무료체험이 끝나기 전에도 알려드려요.\n\n■ 캘린더로 보는 결제일\n어느 날 무엇이 결제되는지 달력에서 확인해요.\n\n■ 통계와 아낀 돈\n카테고리별 지출, 해지해서 아낀 돈, 덜 쓰는 구독을 보여줘요.\n\n■ 파티 정산 · 연말 리포트\n함께 쓰는 구독의 내 몫과 정산을 관리하고, 한 해 구독 지출을 카드로 돌아봐요.\n\n■ 홈 화면 위젯\n앱을 열지 않아도 다음 결제를 확인해요.\n\n■ 내 데이터는 내 기기에만\n로그인이 없고 광고도 없어요. 입력한 내용은 기기에만 저장하며 서버로 보내지 않아요. 백업 파일로 직접 내보내고 불러올 수 있어요.\n\n은행 · 카드와 연동하지 않으며, 결제나 해지를 대신하지 않습니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/bwv74eDJncYQKzVE3A0PPonI258MIxwcTBOlbHWZCHgl8IVMGiKZ7rDDfgOLI6Q6NgF5Rb1aQTVVU0j-QBiz9A",
-        "https://play-lh.googleusercontent.com/z1CllL5VxeHbpMUxjkrZn_FD4oaDt1PgoIBlO8SAyhqm6NjpzUo6mgdENZwyl6YU-Fo2AYYYECh4vaHOAmexcA",
-        "https://play-lh.googleusercontent.com/1EdgKICVx9W5HGEIu_J7DiQr_qkcRoEBhn49YZnYfDDIf2LtZ4PEmXVggIC-1axSfVll6tNhynRt6IE-hiLR",
-        "https://play-lh.googleusercontent.com/Kp2O1p6syy1UaPYknb-lifU_yA1V36bv8gJvj0K9zrqBCP55EUsb32rl2yRrrGqmuXtjEMi317YafA0x0sTs8w",
-        "https://play-lh.googleusercontent.com/P4C0ze9hnl8bDy2kEurIYzN0Teh-LEuWMeDhPL3rtpNrrJ7VT-lAfiUaCQkszlq4xIYQiu6kNfsFbFH06-VWf6k",
-        "https://play-lh.googleusercontent.com/ALfbpu44h7iNpl2yMtGynEUg1Bb89iXVy2E9Dh7e7f3U7A8Z8MS6gRc5FfpYKYydAZikpFAp7oR2j-vN5qx0gw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.hwang.retroace",
-      "title": "레트로 에이스 - 도트 비행 슈팅",
-      "released": "2026-12-10T00:03:51Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYdmrFigpflVsfetmanH84LjKMCXxBAr4MhlmDqdaa0d7xGXAiadP0EHMuUncfP3hgypP26VEIkwlf8-qqOQ6h1KYdA0Vw",
-      "developer": "해피컴퍼니",
-      "description": "그 시절 오락실 감성 그대로, 도트 그래픽 세로 스크롤 비행 슈팅 게임!\n\n■ 한 손으로 쉬운 조작\n화면 어디든 드래그하면 전투기가 따라 움직이고, 사격은 자동이에요. 전투기 가운데 빨간 점만 맞지 않으면 돼요.\n\n■ 위기 탈출 폭탄\nB 버튼을 누르면 화면의 적 총알을 모두 지우고 적에게 큰 피해를 줘요.\n\n■ 5단계 무기 강화\nP 아이템을 모으면 쌍발 → 확산탄 → 레이저까지 무기가 점점 강해져요.\n\n■ 다양한 적과 보스전\n무리 지어 날아오는 정찰기, 돌진하는 급강하기, 탄을 뿌리는 폭격기. 스테이지 끝에는 거대한 공중 요새가 기다려요. 체력이 줄면 공격이 더 거세져요!\n\n■ 레트로 분위기\n픽셀이 또렷한 도트 그림, 브라운관 TV 같은 화면 효과, 칩튠 사운드. 스테이지가 진행될수록 바다가 낮 → 노을 → 밤으로 바뀌어요.\n\n■ 점수 도전\n3만 점에서 보너스 생명, 이후 5만 점마다 하나씩 더! 최고 점수에 도전해 보세요.\n\n· 광고 없음 · 인터넷 없이 플레이 · 개인정보 수집 없음",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYXt_yxfSBnspk4TTI6D0Nvx75aGtgH8uk5_SlQP2SgEBAvqNHldu0DjqLidb1b7o3WhmPufOqrz_2R4GJg7Xn-lP7rkiA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZHxx03BQXcqGPajOA3C-mXh3rU-oWAeaHUmyiyZaODJv09DxdULJHRbtXU9JqIReVui7jaaujAPsnATPSYko6ys5AfF7A",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY77Sd-Uk9abwzSoANtm0vzEf6urgCHDHQewjA-ICr_PxqD4X5x3RfkcEuweOO43I5EwG8PtyZfWjX5xj42nIHzSFmybjc"
       ],
       "details_version": 2
     }
