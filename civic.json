@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-18T01:02:17.747045+00:00",
+  "updated_at": "2026-12-19T00:55:26.061839+00:00",
   "sources": {
     "dobong": "ok"
   },
   "index_only": true,
   "items": [
+    {
+      "_kind": "pain",
+      "problem_category": "civic",
+      "source_kind": "municipal_complaint",
+      "source_id": "dobong:12748799",
+      "title": "버스정류장 스마트쉘터내 의자에 난방 히터좀 설치해주세요(추워요)",
+      "description": "버스정류장 스마트쉘터내 의자에 난방 히터좀 설치해주세요(추워요)",
+      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748799",
+      "source_name": "도봉구 · 공개 민원",
+      "municipality": "도봉구",
+      "processing_status": "처리중",
+      "created_at": "2026-12-18",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
+      "index_only": true
+    },
     {
       "_kind": "pain",
       "problem_category": "civic",
@@ -17,7 +32,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-18",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -32,7 +47,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-17",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -47,7 +62,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-17",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -60,9 +75,9 @@
       "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748720",
       "source_name": "도봉구 · 공개 민원",
       "municipality": "도봉구",
-      "processing_status": "처리중",
+      "processing_status": "완료",
       "created_at": "2026-12-16",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -77,7 +92,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-16",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -90,9 +105,9 @@
       "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748704",
       "source_name": "도봉구 · 공개 민원",
       "municipality": "도봉구",
-      "processing_status": "처리중",
+      "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -107,7 +122,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -122,7 +137,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -137,7 +152,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -152,7 +167,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -167,7 +182,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-14",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -182,7 +197,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-14",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -197,7 +212,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-14",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -212,7 +227,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-14",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -227,7 +242,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-13",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -242,7 +257,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-13",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -257,7 +272,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-13",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -272,7 +287,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-12",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -287,7 +302,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-11",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -300,9 +315,9 @@
       "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748589",
       "source_name": "도봉구 · 공개 민원",
       "municipality": "도봉구",
-      "processing_status": "처리중",
+      "processing_status": "완료",
       "created_at": "2026-12-10",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -317,7 +332,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-10",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -332,7 +347,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-10",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -347,7 +362,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-10",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -362,7 +377,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-09",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -377,7 +392,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-09",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -392,7 +407,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-08",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -407,7 +422,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-07",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -422,7 +437,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-07",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -437,7 +452,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-07",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     },
     {
@@ -452,52 +467,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-07",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748464",
-      "title": "불법주차",
-      "description": "불법주차",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748464",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-06",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748463",
-      "title": "도봉구 내 차선 개선이 시급합니다.",
-      "description": "도봉구 내 차선 개선이 시급합니다.",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748463",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-05",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748461",
-      "title": "창동역 2번 출구에서 주거지로 가는 길 개선이 필요합니다.",
-      "description": "창동역 2번 출구에서 주거지로 가는 길 개선이 필요합니다.",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748461",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-05",
-      "collected_at": "2026-12-18T01:02:17.747045+00:00",
+      "collected_at": "2026-12-19T00:55:26.061839+00:00",
       "index_only": true
     }
   ]
