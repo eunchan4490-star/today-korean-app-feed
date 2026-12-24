@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-23T04:22:24.720900+00:00",
+  "updated_at": "2026-12-24T04:29:57.094671+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "app.master.yonsei.yonsei2",
+      "title": "Y-ONE 연세대학교",
+      "released": "2026-12-23T03:09:18Z",
+      "icon": "https://play-lh.googleusercontent.com/tUNVXYhwGzomleIwX1RCgrHNGcCgQ3xUwv5JeUtt3MjE7TkfZD5Y34aFC7UjyPgKjjHgBHoZcRDyVv0vtboU",
+      "developer": "Yonsei University",
+      "description": "Y-ONE은 연세대학교 학생과 교직원을 위한 통합 모바일 앱입니다. \n전자출결, 학교 공지, 시간표, 학사 일정 등 학교생활에 필요한 다양한 서비스를 제공합니다.\n\n■ 홈\n- 학교 공지 및 주요 정보 확인\n- 오늘의 출결, 시간표, 출석정정 현황 확인\n- 홈 화면 카드 선택 및 순서 변경\n- 신분전환 기능\n\n■ 전자출결\n- 수업 출석 및 중도 체크\n- 강의 시간, 강의실, 담당 교수 확인\n- 출결 내역 조회 및 강의 공지사항 확인\n- 출결 기기 변경\n- 출석인정 기간신청 및 조기취업 출석인정 신청\n\n■ 공지사항\n- 일반, 학사, 장학, 모집 공지사항 확인\n\n■ 전체 메뉴\n- 전체 서비스 메뉴 조회 및 검색\n- 개인 수업시간표 및 학사 일정 확인\n- 교내 전화번호 및 학교식당 정보 조회\n- 학사 일정 휴대폰 캘린더 연동\n\n■ 알림\n- 학교 공지 및 수업 관련 알림 수신\n- 알림 수신 내역 조회\n- 알림과 관련된 서비스 화면 이동\n\n■ 모바일 학생증\n- 2027학년도 1학기부터 이용 가능\n\n■ 앱 접근 권한 안내\n- 위치: 강의실 비콘 탐색 및 전자출결\n- 블루투스·NFC: 모바일 학생증을 이용한 출입\n- 알림: 학교 공지 및 수업 관련 알림 수신\n- 카메라: QR코드 및 바코드 스캔, 사진 촬영\n- 사진: 이미지 첨부\n- 캘린더: 학사 일정 연동\n\n접근 권한을 허용하지 않아도 앱을 이용할 수 있으나, 해당 권한이 필요한 일부 기능은 이용이 제한될 수 있습니다. \n접근 권한은 휴대폰 설정에서 변경할 수 있습니다.\n\n연세대학교 포털 계정으로 로그인하여 이용할 수 있습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha4Zc8D3gyax8f2TKX6Zn5NlaKTj-a_V7fLLSUSkajwEcX5CbAxMx3g-GTFapsmTpsIXwRLMr8Z7vFjulerhHnBLJAlpzQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYNIkLym0cA9Afcsw7IudZRcYYgjrx41MBH0moXHOl7m8zQ05MBgv6T4AQF1ZkdSxvOIQWusepAFOfvYCGVSdqVaD2XIDw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZhrDnRx0-vKT2TCHRXJ214FsxclXbqKU_x68uc4XBJt_A6YVuShGGEjt21VoZtrOjmjhNAtS3lKtEhm4NnP1kpiYl8KLCi",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbGkwpwx243x6kvJS9Uwb3Iru0UWGbp-ytkMsv0iXRZPpxlIqmpaYUB3dLcquLbcyK99ipqjF0CIkXRjmDT1gf3rlKlVzE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYaZq7YYA0LS7W8M0LLEqdBs5SFfANTCnWzl4HM8g6fekXZZbatiw83AyPX45e1J8r8pj7qAHGb2XKAVOBBGF3jW5iU33xn",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphah1mIXnKCI7rWcFbtsjW5n7FWdCsR6aD-oo5R4MNHdD0TWwyrP-hFvQYJaiYWp9AnHWGnkwCr5bVqnSp9cXI30rzYxO-WP"
+      ],
+      "details_version": 2
+    },
     {
       "id": "com.dawoncontents.app",
       "title": "나의 경과",
@@ -66,6 +83,23 @@
         "https://play-lh.googleusercontent.com/afoaSwQ_Bt7h1PJyYn7Qvpx9L-gq4gugnZC2Dl1VPd2si2w3P1ROKJvzhJ3wT8hDFYAkZp4E55YqoAbeILJRnw",
         "https://play-lh.googleusercontent.com/W3B8lxA71I4fQ6To0MtZr-wq0wsYJSAthCVpepmkQwZjNkqjN6OlVu9ZaPturgP3TGOf_7epX2rYXnuiQ1IFKA",
         "https://play-lh.googleusercontent.com/nuHBXCv_fOosQLVxEQSY1P5QqEM0pv0a0xwqcWrZ4o0wO_GJc91CQfhKoD-C42W3WXNZ8OfIw7ddwsWOBV2q"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.lovelogbook.app",
+      "title": "우리의 계절 - 커플 앱, 커플 일기, 디데이 관리",
+      "released": "2026-12-20T01:23:38Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYkBKZwtZZ_7mGIiVa4hygEM4hGphyTGJhlW2lesq0yZA25lR0aukwta2xtemC084_dVNrjKkLj3zDuhe5b2D83R3C1TYs",
+      "developer": "SHDM",
+      "description": "🌱 혼자의 하루부터 연인·부부, 그리고 아기와 함께하는 육아까지\n귀여운 3D 친구 '계절이'와 함께 소중한 모든 순간을 한곳에 기록해 보세요.\n\n연애할 때 쓰던 커플 앱, 결혼하고 바뀐 일정, 아기가 태어난 뒤의 육아 앱까지\n이제 여기저기 옮겨 다닐 필요 없이 「우리의 계절」 하나로 이어갈 수 있어요.\n\n━━━━━━━━━━━━━━━━━━━━\n🌱 함께 자라는 3D AI 친구, '계절이'\n━━━━━━━━━━━━━━━━━━━━\n• 일기·일정·질문 기록이 쌓일수록 5단계로 진화해요 (씨앗 → 새싹 → 꽃봉오리 → 만개 → 영원의 계절이)\n• 계절이에게 둘만의 애칭을 지어주고, 쓰다듬으며 교감해 보세요\n• 다가오는 기념일·일정·우리의 흐름을 짚어주는 맞춤 AI 브리핑\n• 짝꿍에게 원탭 응원 메시지 보내기 & 과거 같은 날의 추억 자동 소환\n\n━━━━━━━━━━━━━━━━━━━━\n📅 한눈에 보는 공유 캘린더 & D-Day\n━━━━━━━━━━━━━━━━━━━━\n• 나와 짝꿍의 일정을 색깔별로 한 달력에, 며칠짜리 여행 일정도 한 줄 막대로 깔끔하게\n• 매일·매주·매월·매년 반복 일정과 일정별 맞춤 알림, 대한민국 공휴일 표시\n• 만난 날 D-Day 카운트다운은 물론, 어르신 생신·기념일을 위한 '음력 D-Day' 자동 양력 변환\n• 디데이·예정일·오늘의 질문을 원하는 시간에 한 번에 받아보는 스마트 아침 알림\n• 생리 주기 기록 및 배란일·예정일 예측 (짝꿍 공유 여부 직접 선택)\n\n━━━━━━━━━━━━━━━━━━━━\n💕 서로를 더 깊이 알아가는 커플 공간\n━━━━━━━━━━━━━━━━━━━━\n• 매일 1문 1답 365개: 하루 한 질문으로 서로의 생각과 가치관을 나눠요\n• 직접 질문 만들기 & AI 가치관·궁합 분석 리포트\n• 둘이서 놀기: 짝꿍 퀴즈 & 밸런스 게임 + 계절이 결과 리포트\n• 계절이 중재소 & 카톡 대화 캡처 분석: 다툼과 고민을 객관적으로 정리하고 화해 멘트까지 제안\n• 짝꿍과 연결 전에도 OK! 혼자 쓰는 분을 위한 '나에게 묻는 질문 120개' & 누적 AI 돌아보기\n\n━━━━━━━━━━━━━━━━━━━━\n📖 감성 사진 일기 & 추억 포토북 PDF\n━━━━━━━━━━━━━━━━━━━━\n• 사진과 기분 이모지로 남기는 교환 일기와 서로의 따뜻한 댓글\n• 추억 되돌아보기: 매달 AI가 정리해 주는 잡지형 폴라로이드 월간 요약\n• 추억 결산 포토북 PDF: 일기·사진·1문1답·방문지까지 한 권의 A4 매거진 PDF와 9:16 결산 카드로 소장\n\n━━━━━━━━━━━━━━━━━━━━\n🗺️ 우리만의 발자취, 여행 지도\n━━━━━━━━━━━━━━━━━━━━\n• 함께 다녀온 지역을 색칠하며 채워가는 전국 커플 여행 지도 & 사진 기록\n• 데이트 코스 고민 끝! 전국 지역 축제 정보 한눈에 확인\n\n━━━━━━━━━━━━━━━━━━━━\n🍼 연애에서 육아까지 자연스럽게, 육아 모드\n━━━━━━━━━━━━━━━━━━━━\n• 원터치 수유(모유·분유·유축)·수면·기저귀·체온·투약 기록 (유축 저장고 별명 관리 지원)\n• 24시간 원형 수면·수유 패턴 시계 & 7일/14일/30일 기간별 분석 + AI 육아 인사이트\n• 키·몸무게·머리둘레 WHO 성장 백분위 곡선, 예방접종·영유아 검진 체크리스트\n• 아기 사진만 개월별로 모아보는 성장 앨범\n• 소아과 진료 요약 PDF: 수유·수면 평균, 성장 백분위, 접종 이력을 A4 한 장으로 깔끔하게 정리\n• 엄마·아빠 실시간 동기화는 기본, 조부모·시터 돌봄이 초대와 다자녀 프로필 관리까지\n\n━━━━━━━━━━━━━━━━━━━━\n🎨 나만의 테마 & 🔒 안전한 프라이버시\n━━━━━━━━━━━━━━━━━━━━\n• 봄·여름·가을·겨울 사계절 시그니처 테마 & 커플 사진 배경 꾸미기 (짝꿍 테마 자동 동기화)\n• 4자리 비밀번호(PIN) 앱 잠금으로 소중한 일기와 개인 기록 보호\n• Google, 카카오, 이메일 간편 로그인 및 파트너 초대 코드 원터치 연결\n\n━━━━━━━━━━━━━━━━━━━━\n✨ 이런 분께 추천해요\n━━━━━━━━━━━━━━━━━━━━\n✓ 연인·부부의 일정, 기념일, 음력 생일까지 놓치지 않고 챙기고 싶은 분\n✓ 매일 1문 1답과 사진 일기로 오래 남을 추억을 쌓고 싶은 커플\n✓ 커플 기록부터 출산·육아 기록까지 앱 하나로 쭉 이어가고 싶은 예비/초보 부모님\n✓ 혼자서도 일정 관리와 자기 성찰 일기를 꾸준히 쓰고 싶은 분\n\n━━━━━━━━━━━━━━━━━━━━\n💎 통합 프리미엄 안내 (선택)\n━━━━━━━━━━━━━━━━━━━━\n핵심 기능은 모두 무료로 이용할 수 있습니다.\n더 깊은 기록을 원하신다면 '우리의 계절 프리미엄' 하나로 커플·육아 모든 프리미엄 혜택과 광고 제거를 짝꿍과 함께(1결제 2인 자동 공유) 누리실 수 있습니다. (연간 구독 7일 무료 체험 제공)\n\n계절이와 함께, 우리의 모든 계절을 더 따뜻하게 기록해 보세요.\n\n[문의 및 피드백]\n앱 내 프로필 > 문의하기\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYhNP0VH9g3PLlbMWwpTg2l2xI2mOmOPSelQ-5LQN9LdrPx7tHC0MMv7GerCcGrJW2CdBGCLmoR4LAPNBzyAk-Np8ZPIJU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZJk_KwiFF7xW8EKiWrOVRIBT4QgXdPCx_yYgDC7LDp5yEvq6v-JqxqfEJUiGz596R0yLAbB3GCkao_J9hNTyAGpCG1TJGu",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZHdP1Dk5jz1cZ9L9OFddf6obnT2Nb2Sj2Rlrey_KSPYYqn9OLNii4aSLZMqRIuc8Cu81FqDtlaghEPYeUnRwT1TFZDPyLT",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbHieQDWyD5xkJb5zatz8TQBjQZozhqjZ_qJpV4qkqhYaC67yRcl2_lryg_xO8j9ohT6dF4a1KmAj9gfAdkBkEV5LIjQM4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaFYy4TkX1d-XfFpYM-x1UC___b7_H2xTIpQD-SCwmH9SN8kI7Pv3l6g-_po_AFlZt5OI91UtTSBPIXRPcaYguO-1xIUfQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphblL_PwnNFkYGSLUWlWkK0J_KjqaWOKzkq_xz4Jyizq-9m5_s8WpA44pyrG9XkcgRKVI3vhineGsUjSMJu5XGikDylKnSw"
       ],
       "details_version": 2
     },
@@ -365,162 +399,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbSgy6jpC1fsSZgIFJgtFznjtibJAYAlIdtMRLT-j9w8_0etmerjxe2BNQLiRJmdIV7991CXQv7XVvAAfHOyBZpO4yl1E4",
         "https://play-lh.googleusercontent.com/pcsb/AEecphYRS3fCYbfKO4DXex08MZtSjqKD_0wM8IpGSNJwoifps91mLB3p4C-INoFlBw8qFqK9T1fRETOQKC0lxWcqeYQNujpgIsg",
         "https://play-lh.googleusercontent.com/pcsb/AEecpha0KGL7XuKDFX1UFS4fd9ogFzvv_XeWvyYRyG19fpsao-k0hG4xpD2oSPSUQ_PmJgei3L8cvUZuqILbvidu0LPVg0lBrg"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.yeonsoft.acousticwavemaze",
-      "title": "AcousticWaveMaze - 음파 반향 미로",
-      "released": "2026-12-16T16:09:55Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYpq6B3hcZwDNtx3GWcEghRRbAgFYiq8nNKAs9x-5eC9XECDEQh-2woPpEZuY3v0HwetQb4EhyyFGR39wa1m69jUJL_F9E",
-      "developer": "(주)연소프트",
-      "description": "[AcousticWaveMaze: 어둠 속 — 주식회사 연소프트] AcousticWaveMaze: 어둠 속은 [한국어 · 캠페인 시작 · 무한 심연 챌린지] 화면을 중심으로 주식회사 연소프트 흐름을 직관적으로 구현했습니다. 칠흑 같은 심연의 미로 속에서 음파 반향 정위와 지향성 공명 빔으로 탈출하는 프리미엄 오디오·비주얼 웹게임 ■ 이런 분들을 위해 설계되었습니다 - 짧은 휴식 시간에도 운에 맡기는 단순 클릭이 아니라 머리 쓰는 전략과 손맛 있는 콤보 성취감을 원하는 퍼즐·아케이드 게이머 ■ 기존 방식의 불편과 AcousticWaveMaze: 어둠 속의 해법 - 기존 불편: 지나친 과금 유도나 광고 팝업 때문에 정작 게임 본연의 수읽기와 몰입 리듬이 매 판 끊기는 경험이 반복됩니다. - 변화된 흐름: AcousticWaveMaze: 어둠 속는 명확한 규칙 판정, 매끄러운 60FPS 조작 반응, 단계별 난이도 곡선으로 순수한 풀이와 대결의 재미에만 집중하게 합니다. ■ 핵심 제공 기능 • 실시간 규칙·위협 하이라이트 피드백 (한국어 · 캠페인 시작): 플레이 흐름에 맞춰 유효한 수와 위기 포인트를 명확하게 시각화 (입문자도 규칙을 빠르게 체득하고 고수 전략으로 성장) • 단계별 적응형 난이도 설계: 가벼운 워밍업 스테이지부터 치열한 두뇌 싸움 모드까지 폭넓게 제공 (매일 조금씩 실력을 시험하고 기록을 경신하는 동기 부여) • 방해 없는 60FPS 몰입 조작감: 즉각적인 입력 반응과 깔끔한 보드·이펙트 연출 구현 (짧은 한 판에도 높은 집중력과 클리어 쾌감 제공) ■ 지원 화면 및 모듈 구성: 한국어 / 캠페인 시작 / 무한 심연 챌린지 / 음파 가이드 ■ 기대 효과 - 입문자도 규칙을 빠르게 체득하고 고수 전략으로 성장 ■ 공식 서비스 정보 및 기술 표준 • 공식 접속 주소: https://acousticwa.yeonsoft.kr • 기술 구성: React 18, Vite, TailwindCSS (Android API Level 36 호환) • 운영: 주식회사 연소프트 (support@yeonsoft.kr)\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb9ZwZtYr_ILt_etRF0waWKJz07NZgIMqwsMxNyUJFnQjk9jKdi2QsqZwipBYMJu4X6h2My8z8UNLNGavurwqiTqW0E5g",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphacyC7TKTCp_qb09bi0C32hEwGpFKWAOSgh2Z1ZNIO5o62z2qhWjeNHGl9b0NPF0tqBTcogjzelYU91kQw4AvXUf8qcD8Q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphajZwwuKt9Jy4_anM9gvacjmQlohA_gamTDJdo1sLUNKCnVvqsxOM8jCqMFwA4Bt7eIQoHC_T62LSllqDQQiYoFFcazPtE"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.yeonsoft.jellyfusion",
-      "title": "Jelly Fusion - 11단계 젤리 수박게임",
-      "released": "2026-12-16T15:47:32Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZgCxoXC64IQkeQAyJljWh01eAA8Je3q9lBRB5DT3iXg4uRHL93TOV9NHDulyt1eFyxmd6bIUcJHdSZOnlaDnsYfoXlNzo",
-      "developer": "(주)연소프트",
-      "description": "[Jelly Fusion - 과일 젤리 탄성 머지 퍼즐]\n말랑말랑한 2D 탄성 물리로 통통 튀는 과일 젤리들을 합쳐 11단계 자이언트 젤리로 진화시키는 중독성 만점 머지 퍼즐.\n공식 서비스 주소: https://jelly.yeonsoft.kr\n\n■ Jelly Fusion만의 3대 핵심 기능 (Live Service Features)\n1) 쫀득하게 출렁이는 2D 탄성 물리(Soft-Body) 과일 젤리 충돌 연출\n - 베리부터 자이언트 멜론까지 말랑말랑 탄성 충돌 합체 환경을 통해 복잡한 설정 없이 즉각적인 결과를 제공합니다.\n2) 같은 과일끼리 닿으면 11단계 거대 킹젤리로 진화하는 머지 쾌감\n - Matter.js Softbody, Canvas 아키텍처 기반으로 모바일·태블릿·데스크톱 어디서나 60FPS급 반응성을 보장합니다.\n3) 연쇄 합체 시 펜타토닉 음계가 올라가는 경쾌한 콤보 팝 사운드\n - 외부 서버 업로드나 개인정보 노출 위험 없이 안전하고 쾌적하게 활용할 수 있습니다.\n\n■ 주요 활용 시나리오 및 추천 대상\n• 11단계 수박게임 진화 & 말랑한 2D 소프트바디 기능이 현업이나 일상에서 즉시 필요하신 분\n• 무거운 프로그램 설치나 유료 구독 결제 없이 프로급 기능을 원하시는 분\n• 모바일(Android/iOS)과 PC 브라우저 간 완벽히 동일한 워크플로우를 원하시는 분\n\n■ 기술 규격 및 데이터 프라이버시\n• 기술 스택: Matter.js Softbody, Canvas (11-STAGE MERGE • SOFT BODY)\n• Android Google Play Target API Level 36 (Android 16) 및 iOS 최신 웹뷰 완벽 호환\n• 불필요한 기기 권한을 요구하지 않으며 클라이언트 중심 보안 아키텍처를 준수합니다.\n\n■ 개발사 및 고객 지원 안내\n• 공식 웹사이트: https://jelly.yeonsoft.kr\n• 개발 및 운영: 주식회사 연소프트 (YEONSOFT Co., Ltd.)\n• 기술 지원 문의: support@yeonsoft.kr\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb5HxmTiA_SlSPL8li3fuEx46Fa1l-zaYLVaeUo75j1CaBB8VEER8PzLU2Are8p3xquTEfoRTGf8LXHwu-M9y9XIS7hwgs",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaqKoBvpFKSzv-3s1snr0B3bTK5q5tFa-ms_0IdC8EW8bbDF9zA43fD1gIFkOtS8niSyFRZR1GKTziAVakMBOeYt0LUiVs",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZCjE1G-toz0rx2zT3eeyr_HOGBCkmi1wTGZZLsTfwMO_fJbjdjDVsRfY6Rc4rRvF17Lx4tBkXjAcendIdToMyxYxkELxY"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "zip.bungeoppang.installcheck",
-      "title": "붕어판 : 진짜로 굽는 붕어빵 타이쿤",
-      "released": "2026-12-16T14:23:34Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbZu-pkQRajMzX2MMWmXql1SbhkKGUIdX5MY1MV2RoxZvA7jktvj588ybPdSaLYkiTzA4mtFb_ImTv7GwUiGBQk4YPC-cM",
-      "developer": "yunabell",
-      "description": "“팥 두 개랑 슈크림 하나 주세요!”\n\n주전자를 기울여 붕어빵 틀에 반죽을 붓고, 손님이 고른 앙금을 넣어요. 반죽을 한 번 더 덮고 철판을 닫으면 이제부터는 타이밍이에요. 앞뒤로 뒤집어 노릇하게 익힌 붕어빵을 집게로 쏙! 식힘망에 올렸다가 주문대로 봉투에 담아 건네주세요.\n\n내 손으로 굽는 붕어빵\n팥, 슈크림, 초코 중 어떤 맛부터 구울까요? 강아지와 고양이, 꽃 모양 붕틀을 한 칸씩 골라 한 판에 여러 모양을 구워 보세요. 반죽 양이나 굽는 시간에 따라 달라지는 빵을 붕어빵 도감에 하나씩 모을 수 있어요.\n\n일반 스마트폰에서는 화면을 눌러 철판을 열고 닫아요. 힌지 연동을 지원하는 폴더블폰에서는 휴대폰을 접어 철판을 닫고 다시 펼쳐 얼마나 익었는지 확인할 수 있어요.\n\n포장마차에서 3층 가게까지\n장사 화면의 집 아이콘을 누르면 붕집과 붕가게, 마을 탐험 도장판이 보여요. 작은 포장마차에서 시작해 푸드트럭, 작은가게, 3층 가게로 키워 보세요. 처음엔 한 개에 1,000원이던 붕어빵이 3층 가게에서는 2,000원이에요. 예전 포장마차가 그리운 날엔 다시 꺼내도 올려 둔 판매가는 그대로예요.\n\n초록 문과 적갈색 문 너머\n왼쪽 초록 문을 누르면 붕꾸가 붕은행으로 걸어가요. 붕통장에 게임머니를 맡기면 저축한 시간에 따라 매주 월요일 이자가 정산돼요.\n오른쪽 적갈색 문은 황금붕어 상점이에요. 토요일과 일요일에 게임머니로 황금붕어를 사서 월요일부터 금요일까지 원하는 만큼 나눠 팔 수 있어요. 가격은 매일 바뀌고 산 값보다 낮아질 수도 있어요. 마음에 드는 날까지 수집함에 보관해도 돼요.\n\n장사가 끝나면 붕집에서 만나요\n딸기우유 컬렉션으로 꾸민 주방에서 라면 한 그릇을 끓이고, 귤향 목욕탕에서 목욕한 뒤 양머리 수건을 쓰고 바나나우유를 한 모금! 붕꾸네 다락극장에서는 팝콘을 먹거나 고양이 친구와 단편 만화 〈살까, 말까?〉를 볼 수 있어요.\n\n원룸과 2층집의 각 층에 서로 다른 벽지와 장판을 골라 보세요. 붕꾸에게 어울리는 옷을 입히고 액세서리를 골라 오늘의 모습을 사진으로 남길 수도 있어요.\n\n마을 탐험 도장판\n붕가게에 들르고 붕집에서 사진을 찍으며 도장 여섯 개를 모아요. 미션마다 게임머니를 받고 마지막 도장까지 모으면 곰도리 잠옷 세트가 기다려요.\n\n친구와 한 판\n대결 모드에서는 각자 정해진 시간 동안 붕어빵을 굽고 판매한 기록을 친구와 비교할 수 있어요. 실시간 온라인 대전은 지원하지 않아요.\n\n일부 가구와 붕틀은 유료로 구매할 수 있어요.\n\n붕어판 업데이트와 이벤트 소식은 공식 인스타그램(@bungeopan.zip)에서 확인할 수 있어요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb6Yg62BtDGjYoiYQYrdvpnmnh2YL_uFqPTAx_EhLoe-pRjEBE9DCQDOgToKoSnAKFel6opDijnUrt174hcs5KnLR2vczU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaWyiwjLWTC3osfxn6wWpv-72X-BMRQ0tcKPlitJg8D1Mp8kVNK-JbzgObnXIviYrzUVP6y3DzzZmlKVcwuWinXMRUQ0w",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbwnHVolC0Vv9MpdNB8uH1GgIFbTVWA2H9-7I58xOduqjwg9bnCIlnIxQWP4t6cb5JPpr1RXa-DkdU9XsnAsi60SF1D7mI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZkZmUSABmRRczXuickE0ucH_j_Co5Bg5CghU849uUukJDalfeA0uq0Res3p8ycHjVQLSmh8-5rCqyUgHGCikFJqF1qYEk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYslflvO-3594AerzPVY9WDcyxSep6nyNRJ4E3B7yCtPatDq4aUidn-Jud_ae7N4VJsIgImWcaybjZ5PMFCMPGF6uHt2A",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbCK2_XLwLvV0IUCl3-Vtm5YUY5Wy0LThqESu0RKxtF1O9VciTauNZs_0vFwUcNajqnfjIWQTf4YnICY-vMMeSQYT4sZA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.lemondkel.tonghakcard",
-      "title": "통학카드 - 아이 하루 아파트 비교",
-      "released": "2026-12-16T14:00:12Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZJEvfImRKdgJkQFqBdndn98RptcGT5b5HPUoKjARhOQ91cCroyMw6-o-RjJgZcjG2lCdPXZZ6dHdQ93Cbxo9JB8IQ33bg",
-      "developer": "LEMONFREE",
-      "description": "초등 입학·전세 만기를 앞둔 부모님을 위한 전국 255개 시·군·구 아파트 통학·생활 비교 카드입니다.\n\n가격 앱, 학교알리미, 에어코리아, 생활안전지도를 매번 따로 열지 않아도, 후보 아파트 최대 3곳의 공공데이터를 한 장의 세로 비교 카드로 정리해 부부 카카오톡·예비소집 방에 바로 공유할 수 있습니다.\n\n■ 4번만 눌러 끝나는 간편 비교\n1. 전국 255개 시·군·구 지역 선택 (주요 지역 즉시 확인, 미수집 지역은 자동 수집)\n2. 희망 평형대(전용면적 구간) 선택\n3. 동 선택 (또는 구 전체)\n4. K-apt 가입 단지 중 최대 3곳 선택\n\n■ 한눈에 보는 16종 공공데이터 (핵심 8종 + 상세 8종)\n• 전세·매매 실거래: 최근 6개월 같은 면적 구간 중앙값 및 거래 건수 (5건 미만은 건수만 표시)\n• 가장 가까운 초등학교: 단지에서 학교까지의 직선거리(m) — 도보 분으로 추정 변환하지 않습니다\n• 어린이보호구역 CCTV 대수 (해당 학교 기준)\n• 도시공원: 반경 800m 안 유희시설이 기록된 공원\n• 대기질 정보: 최근접 측정소·거리와 에어코리아 대기오염 등급 원문 (30일 나쁨 일수 별도 행)\n• 상세 8종: 주변 CCTV, 보안등, 어린이집·유치원 공시(공공누리 제3유형 원문 유지), 같은 법정동 학원·교습소 개수, 반경 500m 버스정류소, 토요일 진료 소아과\n\n■ 투명한 비교 원칙\n• 임의의 종합 점수나 \"1위/추천\" 배지를 만들지 않고, 부모님이 고른 한 행 기준으로만 정렬합니다.\n• 최근 3개월 전월세 실거래가 단지 목록과 80% 미만으로 연결되면 자동으로 법정동 단위 비교로 전환합니다.\n• 직선거리는 공식 배정 학구가 아닙니다. 실제 배정 학교는 교육부 학구도안내서비스(https://schoolzone.eduro.go.kr)에서 확인하세요.\n\n■ 카톡 공유 & 임장 체크리스트\n• 비교 결과를 세로형 이미지(PNG)로 저장하거나 카카오톡 등으로 바로 공유할 수 있습니다.\n• 단지별 임장 체크리스트와 메모는 기기 내부에만 저장되며, 별도 회원가입이나 로그인 없이 무료로 사용할 수 있습니다.\n\n■ 공공기관 비제휴 안내 및 데이터 출처\n통학카드는 개인·민간이 개발·운영하는 독립 정보 앱이며, 대한민국 정부, 국토교통부, 교육부, 각 시도교육청, 한국환경공단(에어코리아), 국립중앙의료원 등 어떠한 공공기관과도 제휴·대행·보증 관계가 없습니다.\n• 공공데이터포털: https://www.data.go.kr\n• 교육부 학구도안내서비스: https://schoolzone.eduro.go.kr\n• 에어코리아 대기환경정보: https://www.airkorea.or.kr\n• 개인정보처리방침: https://lemondkel.github.io/tonghakcard/privacy.html\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbzAQvSuBEnAqvUe3nin-z5DmrKRDfhi5CtUmL5nR2TTx11sd9aYGTVj5GbFy1Yx0EOvrE3ZTHq1djn6dz0xO3ksKBy1KpM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbI3aS-FXGMNG8lRCn67ueUbanQRUT7svF5GplJTYEXmq1pEtINupS90jFQtsroGvdFljFBdC490k_LdPNbuMNdPSWWGw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYzEmDJlpnnEZeU__VY-Vuc-N4QrjRayetUNRhcQ7obHrJHe3aFQklBRweeGjkUvBclOCugoYCnUWJ5A--lzFwDMPKtFg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYxFTxvIGMdrcQocg0-T7rE9F0rH49Y8SLMHBHCNf5PU4t_ACQbHEZ1QIqG_Uzb-SImHcgUmi0q9I_VC_k_E3PztIpKJEY",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZvXwX24YYzSYwEL6_z1Ly2sBYqBPUDD7sGTx4pECW-DB9wDP7R9qD6HY-8tTRbMvwftsxuvQEIw6h3vbUTvzNnjQqoGg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZAiOmbVXrza4U2idXazSc2qDORLJAL4nvar0h86-HgGZ-UVfjAs-fjCeEEiUgc-N70PqLLwGtqzMnFjH0NEsugvFLb-1A"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.secompany.gongbuddy",
-      "title": "공버디: 공부 타이머·타임랩스",
-      "released": "2026-12-16T09:32:41Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY7ooMhMNVPvRSBaPP_l0cHh534WIdQo5OXgXaZ4YxLuTmDVUNkyFAf28pupfaWj-RX1dmV15b5s7fl1kjkpOpIzo7lgRM",
-      "developer": "SECompany",
-      "description": "책상 위에 혼자 앉아 있어도, 화면 속에는 작은 공부 친구가 있어요.\n폰을 세워 두고 공부 타이머를 시작하면 귀여운 공버디가 자기 책상에 앉아 같이 공부해요. 목표를 채우면 폴짝 축하하고, 쉬는 시간에는 머그컵과 함께 쉬어요. 공버디에게 이름도 지어 줄 수 있어요.\n\n공부한 시간을 또렷하게\n공부 타이머로 시간을 기록하고 오늘 목표와 달성 정도를 확인하세요. 쌓인 공부 시간은 일, 주, 월, 년 통계와 달력에서 돌아볼 수 있어요. 결과 카드는 친구에게 공유할 수 있어요.\n\n노력을 눈으로 보는 공부 타임랩스\n카메라를 켜면 내 공부 모습을 빠르게 감은 공부 타임랩스로 남길 수 있어요. 완성한 타임랩스는 앱 안에서 언제든 다시 볼 수 있어요.\n\n내 폰 안에서만\n회원가입과 로그인이 필요 없어요. 공버디에는 서버가 없고 광고도 없어요. 영상과 기록은 폰 안에만 저장되며 밖으로 전송되지 않아요. 백업과 복원, 모든 기록 지우기도 직접 선택할 수 있어요.\n\n공부와 휴식을 함께\n집중 뒤 잠깐 눈을 붙이고 싶다면 낮잠 알람을 사용하세요. 공버디가 자명종으로 깨워 줘요.\n\n50시간까지 무료\n공부 시간 50시간까지 타이머와 공부 타임랩스를 무료로 사용할 수 있어요. 더 쓰고 싶다면 공버디 플러스로 공부 시간 제한 없이, 타임랩스와 모든 캐릭터를 함께 즐길 수 있어요. 무료 시간이 끝나도 자동으로 결제되지 않아요.\n\n이런 분께 잘 맞아요\n• 수능, 내신, 공무원 시험, 자격증, 어학 시험을 준비하는 분\n• 대학 공부나 직장인 공부 시간을 꾸준히 기록하고 싶은 분\n• 스터디윗미, 공스타그램 감성을 좋아하는 분\n• 귀여운 캐릭터와 조용히 같이 공부하고 싶은 분\n• 광고 없는 공부 앱, 회원가입 없는 공부 앱을 찾는 분\n\n물방울, 지우개, 몽당연필, 포스트잇, 모찌, 만두, 귤, 도토리, 구름, 키캡, 형광펜, 마스킹테이프, 계산기, 붕어빵, 삼각김밥, 식빵, 딸기우유, 선인장 등 문구와 간식에서 태어난 공버디를 만나 보세요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaoIG7CzfRhTed4jVcs9GYnyelIhm6HfLd3NXfJwjrZKiNXAa9epZatxowmFZVY_d1swDHvcqj1nv4z_qNYmrPilyXbMKs",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbDagsNVD0ndY55HUasxeDiIqJ8QLmp37_HEL2e8GuWWOaoMSht8ZpzD7jSYM6TgGqBxQep33gBmdMx1027DfeyazOt59E",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ4GdNf2QKA1F9K3BpQdDJx2hWUGCqzX18o-i1plqJNIwt2hC_NCJy2vw5P-xZaHcKqE6OTEPeAGaNxhJe3rd3_LLm6Qg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY9jeOG_PiceGqbB5fhU-lKIVKw9VvAddBqYNpMT3ZjobxfII6FpBJOphiCu3bqbHPci83j82Nu6d2en2StJVTeVSR9x3w",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3r8XTDBsJlRHuNlJ3OXuJ5er9vJ5Dkrv--5WxjCGwNI-35b4MHqlO5Q_92LFzfG4dNQ5yqyJIsaw5Q4_t6DmfhdEVeQw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "dev.cmore.solifelt",
-      "title": "솔리펠트 - 클래식 솔리테어·프리셀·스파이더",
-      "released": "2026-12-16T09:12:34Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY4Di_ZRG0GfQOcsmRJCNbDUj0PUeODqijcawquU_W7_HjspUMCU-4K0syqqaA_qsePpIFDJrNTyLqkyPmlIxpshHATBQ",
-      "developer": "CMORE",
-      "description": "몬테카를로 에메랄드 울 펠트와 한눈에 읽히는 리넨 카드 디자인으로 클래식 솔리테어 본연의 재미에 집중할 수 있는 100% 오프라인 카드 스위트입니다.\n\n• 해답 보장 클론다이크 (1장·3장 뽑기): 막힌 판 대신 검증된 해답 딜로 쾌적하게 플레이하고, 매일 새로운 데일리 챌린지 왕관을 모아 보세요.\n• 1탭 스마트 이동 & 원탭 자동 정리: 카드를 한 번 탭하면 가장 알맞은 파운데이션이나 열로 즉시 이동하며, 모든 카드가 열리면 원탭 자동 정리로 깔끔하게 마무리합니다.\n• 무제한 되돌리기 & 힌트: 언제든 수를 되돌리고 막힐 때는 추천 수 힌트를 확인할 수 있습니다.\n• 스파이더 & 프리셀 정통 룰: 104장 스파이더(1·2·4수트)와 52장 전체 공개 프리셀 클래식(정확한 슈퍼무브 공식 적용)까지 한 앱에 담았습니다.\n• 4종 큐레이션 테이블 테마: 몬테카를로 에메랄드(기본) 외에도 교토 화지 라이트, 옵시디언 브라스 클럽, 스위스 코발트 테마를 고를 수 있습니다.\n• 100% 기기 내 저장: 회원가입 없이 모드별 승리, 승률, 연승과 데일리 기록이 기기 안에 저장되며 JSON 백업·복원을 지원합니다.\n\n무료로 클론다이크(1·3장 뽑기), 데일리 챌린지, 무제한 되돌리기, 힌트, 자동 정리와 통계를 모두 즐길 수 있습니다. 보상형 광고 1편을 시청하면 10분간 스파이더·프리셀과 프리미엄 테마 3종이 열리며, 일회성 프로를 구매하면 모든 광고가 영구 제거되고 전체 모드와 테마가 평생 해제됩니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbYWi3zc4txASOZzGel3c3DqEEOGBnUOw_lUwX8HCFvfnS9XUXXLNkzX6VVnDm_yDzJP9EoDYyWJfbPDnPAUZ96A77rxdM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYa_opEGbEa0HrdTqV4LBjnW7qTNwRtlQfE8Wstf6I-Hv6wxCcKDy8IG8ONBC7sKNdzlISR1q68OZ--qPy7BI8L1TrBdQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaLXr6q-jfOptSYKV4bM4yUPztKFJfQl7Ut5Kmb8P7m-vs-BEqIQFuvGGIqhzIaeyER6gMANJ_1unHI689opTqa6pp-iQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYkfrmYYUJEhkOko72Db87MYYijgHIv7PHYn9vWFAFnLmrfFIwAmu3c8D1nY_P9gF_IlM0wJuBCPrhzaOJ5zaqM3gg-_OU"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.moavant.rematch",
-      "title": "한판더 - 넘기며 하는 미니 게임",
-      "released": "2026-12-16T06:46:57Z",
-      "icon": "https://play-lh.googleusercontent.com/iRy3KdJo8k8dBygYsbou-BDZh5bHsjpu143CemZ1lf_QgbAF4Lq_owxGczoovd2JuULnJQsI9RVzYy_NYMMM-wY",
-      "developer": "모아반트",
-      "description": "넘기면 바로 한 판.\n한판더는 10~30초면 끝나는 미니 게임이 한 장씩 이어지는 앱이에요. 고를 필요도, 배울 필요도 없이 화면을 넘기면 다음 게임이 나와요.\n\n■ 이렇게 해요\n1. 카드가 나오면 '시작'을 눌러요. 설명은 한 줄이에요.\n2. 게임하는 동안에는 화면이 넘어가지 않게 잠겨요. 다음으로 가고 싶으면 아래 '다음 게임' 버튼을 눌러요.\n3. 끝나면 내 점수와 최고 기록이 나와요. 다시 하거나, 기록을 올리거나, 친구에게 도전장을 보내요.\n4. 아래로 넘기면 새 게임, 위로 올리면 방금 한 게임이에요.\n\n■ 이런 게임이 있어요\n- 순발력: 딱 맞는 순간에 누르고, 빨리 누르고, 피하기 (예: 반응속도, 두더지)\n- 두뇌: 기억하고, 찾고, 순서대로 풀기 (예: 순서 기억, 색 글자)\n- 퍼즐: 맞추고, 합치고, 한 색으로 모으기 (예: 블록, 색 분류)\n- 액션: 쌓고, 막고, 달리며 쏘기 (예: 디펜스, 쏘며 달리기)\n\n지금 70가지가 넘는 게임이 있고, 새 게임이 계속 더해져요. 판마다 속도·개수·색·규칙이 조금씩 달라서 같은 게임도 매번 새로워요.\n\n■ 친구와, 모두와 겨뤄요\n- 판마다 번호가 있어서, 같은 번호면 누가 해도 똑같은 문제가 나와요.\n- 도전장 링크를 보내면 친구가 같은 판으로 바로 겨룰 수 있고, 친구가 내 기록을 넘으면 알림이 와요.\n- 장르마다 랭킹이 있어요. 그 장르에서 낸 가장 좋은 기록으로 TOP 10에 도전해 보세요.\n\n■ 마음에 든 게임은 모아 두세요\n- 좋아요를 누른 게임은 내 프로필에 모여서 언제든 다시 할 수 있어요.\n- 다른 사람을 팔로우하면 팔로잉 탭에서 그 사람이 올린 기록으로 바로 도전해요.\n- 판마다 댓글을 남길 수 있어요. 불편한 사람은 차단하고, 문제가 있는 댓글은 신고할 수 있어요.\n\n■ 이용 안내\n- 게임은 로그인 없이 바로 할 수 있어요.\n- 좋아요·댓글·팔로우·기록 올리기는 구글 또는 카카오 계정으로 가입한 뒤에 쓸 수 있어요. 구글·카카오 계정의 이메일이나 프로필 사진은 가져오지 않아요.\n- 만 14세 이상 가입할 수 있어요.\n- 설정에서 '다음 게임' 버튼 위치(왼쪽·가운데·오른쪽), 진동, 소리를 바꿀 수 있어요.\n- 궁금한 점이나 불편한 점은 설정 > 문의하기로 보내 주세요. 답변이 오면 알림으로 알려 드려요.\n\n문의: rematch@moavant.com\n운영: 모아반트\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha9bdJe_DOkpJILvVk5h5SPprIbtmpVEpkt5O0iQD_YREdscI85-zfkwjB4KcTnhjU3qg5gYvbbeTkPh-D7mabBIJazDmaW",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbC16n0t5Y25tsw2wiBsKr4lWzWcsBty3WRX9psLgrroPrxpG-ZhnEtYSCIxJLpy55AljXSl9vSsUdsIATcDJKbOouvumI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYTLR8SNCEFHCLBF9s4hEqvnNNTa4jzZP7z1Cm5TBlIbnZdIZ3nCr_HGaCDs-NEZ3H7WVms5rUZMSQyAVDhfyLqiGRVh4I",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphapbO0uW-jfi6sJwlJLTHH79_GFeQ1kE90JBSi1Hl6p0FPVFdHxQN1tMZaX-44cMWCThpu6VEW7Gi_p4MZ2AISrjaZySk3n",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb9Tf4qHWU_joJJnM08Z8JB4ak_-RQYc1OTu5fOTZzAdGBgZUPDewfCjmXRe3a37Z8L6ITDFGrQ17FejMThQtUZbr-O7w"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.ai.mybot.mijeongidiet",
-      "title": "미정이의 다이어트 식단표",
-      "released": "2026-12-16T03:02:17Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbpASwe_ZvAchRRa7SHZwHtxbJAe4AJseOGsxLNEwopqEF23GabNbcFjWe13pHPnEhUGBY7w3zPSp_BxJCkYfEZJw2fA2U3",
-      "developer": "ShyunSoft",
-      "description": "복잡한 다이어트 앱에 지치셨나요?\n미정이 식단표는 오늘 먹은 칼로리부터 운동, 몸무게, 투약, 생리주기까지\n첫 화면에서 한눈에 보이는 간단하고 예쁜 기록 앱입니다.\n\n■ 한눈에 보는 오늘\n- 오늘 섭취 칼로리와 목표, 남은 칼로리를 큰 숫자로 확인\n- 운동 소모 칼로리와 순 칼로리, 몸무게, 투약 체크, 생리주기 상태까지 한 화면에\n\n■ 간편한 식단 기록\n- 아침·점심·저녁·간식별로 기록\n- 편의점·가공식품 등 파는 제품은 이름과 칼로리를 그대로 입력\n- 밥은 그램만 입력하면 칼로리 자동 계산 (백미·현미·잡곡)\n- 자주 먹는 제품은 즐겨찾기로 저장해 한 번에 기록\n- 흔한 음식 칼로리 목록 제공\n\n■ 운동 칼로리 자동 계산\n- 걷기·러닝·자전거·수영·홈트 등 종류와 시간을 입력하면\n 몸무게 기준으로 소모 칼로리를 자동 계산\n\n■ 몸무게 변화 그래프\n- 날짜별 몸무게 기록과 변화 그래프, 목표 몸무게까지 남은 거리 표시\n\n■ 투약 체크\n- 약 이름·용량·시간을 등록하고 매일 복용 여부 체크\n\n■ 생리주기 달력\n- 시작일 기록, 다음 예정일과 가임기 추정 표시 (추정값입니다)\n\n■ 안심하고 기록하세요\n- 모든 기록은 내 기기에만 저장됩니다. 회원가입도, 광고도 없습니다.\n- 백업 파일로 내보내기/가져오기를 지원합니다.\n\n이 앱은 기록 도구이며 의료 조언을 제공하지 않습니다.\n생리주기·가임기 표시는 추정값으로, 피임·임신 판단에 사용할 수 없습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZUmVyXFMiCSK-FrSn_uAjJmqGnhybCCLgDW-jjSf2AICG4jNyW42v-DjDMDk00brhI9PXlWipUwkmtbEb-IyJIqMGi7Q4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ8NQN9oI-4r_o83abdzua-YbQ2nsyYzbYiQ6CXG4ZwEM7GjuQJMCm72JB6rM5Pa6ePcCwMPR0LRGL9QgWl2J_IlZg0vOLN",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbgScs-xez299r382kP1K9SMD1exVqzkmeMDTihSLtBRwyhExqSexIR1C0pIEad7elnZbd6rhrMbLIvobSs--jdUc6IT2QG",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphada32LZ-Yoe0rKbpyiAKAg_iHoMyAhwzWFw9MEk6aMAZoRZuxUXZjjgSXEL3q5fRfRt0FgaWxsyOXN7FvFRsQYsV7j8e3h",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZPn1pNG2SjZCkA5xax5I3RNj5OMJ0RRuSjTvMyE4GaQ1ubBEO7XDHa_9ZTCZK2K47f9F4TF0ptUJ1T_rvrFGRDYoAdJxc"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.lemondkel.garigo",
-      "title": "가리고 - 서류 사진 가림",
-      "released": "2026-12-16T02:01:20Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY4z8A5VvedL4ycnFcZz4bQKjyuQu8coGOro6CuppZOB72-Zy0xrRjqYYeL5PpDB-z5cBiq2w-irhDQ-P0b6MtlMgHtzOc",
-      "developer": "LEMONFREE",
-      "description": "가리고는 서류·영수증·증명서 사진에서 가릴 부분만 검은 상자로 덮어 메타데이터가 빠진 새 사진으로 저장하고, 그 파일만 공유하는 도구입니다.\n\n[핵심 특징]\n• 온디바이스 AI 가릴 곳 후보 제안\n 사진을 열면 기기 안에서 번호(주민·전화·계좌·카드·이메일), 이름·주소, QR·바코드, 얼굴 후보를 먼저 찾아 점선 박스로 제안합니다. 개별 탭 또는 [모두 가리기] 한 번으로 즉시 검은 상자로 덮을 수 있습니다.\n• 지울 수 없는 픽셀 덮기\n 화면에 칠해진 검은 상자를 포함해 새 사진 픽셀로 다시 그립니다. 나중에 지울 수 있는 별도 레이어가 아닙니다.\n• 메타데이터 자동 제거\n 위치(GPS), 촬영 기기 정보, EXIF 내장 미리보기(썸네일), 원본 파일명을 새 파일에 넣지 않습니다.\n• 원본 사진 유지 & 최소 권한\n 원본 사진은 수정하지 않습니다. 전체 저장소 읽기 권한을 요구하지 않고, 시스템 사진 선택기로 고른 사진 1장만 열며 새 파일만 저장합니다.\n• 다른 앱에서 바로 공유 열기\n 갤러리나 메신저에서 사진을 가리고로 넘겨 바로 가린 뒤 새 파일만 공유할 수 있습니다.\n• 기기 내 전용 · 무광고 · 무로그인\n 로그인, 결제, 광고, 외부 서버가 없습니다. AI 인식과 편집, 저장·공유가 모두 휴대폰 안에서만 즉시 처리됩니다.\n\n[안내]\n• 온디바이스 AI 후보는 참고용이며 모든 민감정보 탐지를 보장하지 않습니다. 가린 곳이 충분한지는 저장·공유 전에 직접 확인해 주세요.\n• 금액이나 숫자를 바꾸거나 서류를 변조·위조하는 기능은 없습니다.\n• 약봉투 등은 가릴 사진의 예시일 뿐 의료 조언이나 복약 안내가 아닙니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphboKgNowrj3pLkJSfJqz2su0ChRBg_4Q2qyosDhn6GvhCpxwRBZkc3dUuyrFcZdZ_WPZyB99hjm-C9vy3afYrpBEL2GziGn",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphadKzTHho10sLK_QaEt6E3TAq2WwJ4ii048FJ-eokCooghaS-_QsL0B6JXSB-HuQYB-K-7HhDnc1CW-in58eCx8zrfqVi8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphasdNvKH35Gu0gxuqUPHKRSNFQt47K5AraGzV-R1w30fcRvQMANUFS8bkzgrNtbPzqx5hdF3AflpEvJbi2KfCa62pWEhJw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaez-wuL1ugYyI-8y1yvsbgQJJBXvafZ66WqsIMot5SzSwCv6NOuzRw8zqGe6QNdzC__by8oHeoF555xl1UviuKrMEVrLI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbpoAVRoBWBlzcSATjFf6nTEuzHEVHLtFKGW0wlUkwcfki66yhP-lDTcC_V8zLGemdqMp4MevR1MQF8MC5bfGxHRAcvBTs"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.hangeulcloud.app",
-      "title": "한클라우드 - HWP 문서 편집",
-      "released": "2026-12-16T01:07:11Z",
-      "icon": "https://play-lh.googleusercontent.com/2EAlqQWoebE2K4_3oUyK_L2SMb6HCUVdawhbgnOI36AN-icQLeNdU8fWcJbVziRETSLHsdZxdnUdSbyyyiPpYbA",
-      "developer": "Moraebit Labs",
-      "description": "한클라우드는 HWP·HWPX 문서를 폰에서 바로 열고 고칠 수 있는 문서 앱입니다. 회원가입 없이 파일을 열어볼 수 있고, 로그인하면 클라우드에 문서를 저장해 두고 이어서 편집할 수 있습니다.\n\n■ 주요 기능\n• 로그인 없이 파일 열기 — 가입하지 않아도 HWP·HWPX 파일을 열어볼 수 있습니다. 이때 파일 내용은 서버로 전송되지 않고 내 기기 안에서만 열립니다.\n• 문서 편집 — 표, 그림, 글자·문단 서식 등을 다루는 편집 기능을 제공합니다.\n• 클라우드 저장 — 로그인하면 문서를 클라우드에 저장하고, 기기를 바꿔도 이어서 편집할 수 있습니다.\n• AI 편집 — 지시를 입력하면 체크박스, 서명, 날짜 등을 대신 채워 줍니다. 로그인한 회원만 사용할 수 있고 하루 사용 횟수에 제한이 있습니다. 이 기능을 쓰면 입력한 지시문과 문서 내용이 AI 서비스 제공사(Google, Mistral AI)로 전송됩니다.\n• 간편한 가입과 탈퇴 — 이메일 또는 구글 계정으로 앱 안에서 가입하고, 내 정보·설정에서 언제든 회원 탈퇴할 수 있습니다.\n\n■ 안내\n• 한클라우드는 주식회사 한글과컴퓨터와 제휴하거나 후원받는 관계가 아닌 독립된 서비스입니다.\n• 개인정보 처리방침: https://hangeulcloud.com/privacy\n• 웹사이트: https://hangeulcloud.com",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/tLoBDsgn62CC8D_BmvRAcCvT_Qj_-VmU_MRfo9pyT6Radfs247Y_I-0JdcgUX0AxFI_9d5rbUMmKp1e8vvLFyA",
-        "https://play-lh.googleusercontent.com/RmYTaCs9368yXiGT3U_P62uC0jp9tv1vc0sZihBTM729FxKV6KsmF_OK49Nxwc_4fmcWkyLHDzz0c3vSv6zc",
-        "https://play-lh.googleusercontent.com/VL3Mj027yNCAZQ44T8aLR4rKZyNtceW_QfpMmZp18V39OeX29fejopankaXbo8FN3kKR3tcqECBtMdvyfmOS",
-        "https://play-lh.googleusercontent.com/iIehbtB1Fz6zG9Ngw_YLkRSErgsoqx0RcGP9-uI141j3uBdS-vzy6WM7i2LFhnoJW7lI0f1RbFSIu_l3otrZ"
       ],
       "details_version": 2
     }
