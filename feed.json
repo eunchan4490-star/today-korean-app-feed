@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-25T04:08:32.148145+00:00",
+  "updated_at": "2026-12-26T04:06:36.116442+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.googsu.famoussaying",
+      "title": "오늘의 명언 - 마음에 남는 한 문장",
+      "released": "2026-12-25T15:17:40Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpharZtGpf_ZXlYNHQk0c2z3JnJLXKB_a7P194BLnoGJwIFfr9awVfRcRZYawRQHGAsKekZG_sCu7Na1JR9kLmUzq3mYOdBo",
+      "developer": "Dong-Ha Lee",
+      "description": "잠시 멈추고, 한 문장을 만나보세요.\n\n오늘의 명언은 마음에 남는 명언을 한 문장씩 보여주는 앱입니다. 다른 명언 보기를 눌러 새로운 문장을 만나고, 마음에 드는 문장은 즐겨찾기에 모아둘 수 있습니다.\n\n주요 기능\n- 명언 한 문장씩 보기, 다른 명언으로 넘기기\n- 즐겨찾기에 저장해 모아보기\n- 명언에 내 메모 남기기\n- 복사하기와 공유하기로 문장 나누기\n- 저자 정보 알아보기\n\n아침에 한 문장, 지칠 때 한 문장. 오늘 하루를 바꿀 문장을 만나보세요.\n\n개발자: Dong-Ha Lee (googsu.com)\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZRDwensd_KKss764WaKewhRwJtmcCxot-oMlda1EDq_hkCngzzZdpeCBV4FM87cil_-5Eqd8hBsCH5g42PoiYBsSFXdw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYg9gGgMmm9XT9DzwYzXsvoik6X2SPenniUOqRhUueQQ019kR9N_isNzdxDpuc2wWcrCNx3szcN4AW_yaq3WR_FDCP1Q2uF",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ1wYd6KwIOossmCFzo3IcvC08uTsJFAvUZZIt1lfA_ClSK2UL4nRjB8korQHqQ2s_nXwnMZsksO9u1_yYx93kxtlhqzEw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaAerOxTdkJJAo0_ER8guja8p9nQvd-tk6mA7UecV2wg475F6yyZhkgR6dPkqudpktRkvX1Cl9DezQt5Ds7nZOdHKWn-3o3",
+        "https://play-lh.googleusercontent.com/7Bjsda2iLT2ol9vjJfX27De-80nHKDEi3qyLU4oEWqgC4wKd8XC4xVZhxSlmWrbu4tXJKq_u1m4gzYq-NNeW",
+        "https://play-lh.googleusercontent.com/7Bjsda2iLT2ol9vjJfX27De-80nHKDEi3qyLU4oEWqgC4wKd8XC4xVZhxSlmWrbu4tXJKq_u1m4gzYq-NNeW"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.googsu.fishinglog",
+      "title": "낚시 조과 기록부",
+      "released": "2026-12-25T15:16:39Z",
+      "icon": "https://play-lh.googleusercontent.com/QxlhyhkFVlC5ocnATSj2GS3Pd0YjgdBIC6kSFR_gumQi5QhbgyzQ4WinQV7zbodFhrDveF1lY4IAJ1AoC-317HA",
+      "developer": "Dong-Ha Lee",
+      "description": "낚시 조과 기록부는 출조 정보와 낚은 물고기를 날짜별로 기록하는 개인용 낚시 일지입니다.\n\n출조 날짜와 낚시 포인트를 적고, 사용한 낚시 방식과 조과를 한곳에 정리하세요. 어종, 크기, 마릿수, 미끼와 메모를 기록하고 원하는 사진을 함께 남길 수 있습니다.\n\n주요 기능\n* 출조 날짜와 포인트 기록\n* 루어, 찌, 원투 등 낚시 방식 선택\n* 어종, 크기, 마릿수, 미끼와 메모 입력\n* 사진 선택 첨부\n* 날짜별 출조와 조과 확인\n* 기록 수정 및 삭제\n\n출조와 조과 기록은 기기에 저장됩니다. 자동 위치 확인, 물때·날씨 조회, 계정 로그인과 온라인 동기화는 제공하지 않는 방향으로 설계했습니다.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/s_2AsOowAtU0l_Zh5fT16TqYfFzshTJ8ACTGZDOjW1_bfo6KRJTYlqn8ChyvMwAze_WorT3EExzhoyFHoIQkcA",
+        "https://play-lh.googleusercontent.com/vmxu6__M0f5YDbDkRUNO5EYWPpwpJQBexE4EOk-15oue9GZg_B7lIN17jyccscrur1bcYYe_5yOAODi0B8DD1A",
+        "https://play-lh.googleusercontent.com/7di8CA5BG1wpLddxI2RVBfoBXPLg71yJewSWj66JpEBmlhnvR0SDp8rfbsiqdOehI8kJ6YXV94TvfjqsHwU8"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.flowsoftlabs.documentflow",
+      "title": "문서플로 한글뷰어 - HWP·PDF·오피스 문서뷰어",
+      "released": "2026-12-25T14:13:03Z",
+      "icon": "https://play-lh.googleusercontent.com/q9kH9IehC2k94sBgbtPzdz6Jwq_mwVL_EJzk4SuMxyfjK_AoUSTIWrs8RIpGZ_vQNhSrB98zhNG3-oergaH2",
+      "developer": "플로우소프트랩스(FlowSoftLabs)",
+      "description": "카톡이나 메일로 받은 한글파일(HWP·HWPX), 폰에서 바로 열고 고쳐서 다시 보내세요.\n\n문서플로는 한글(HWP), PDF, 오피스(워드·엑셀·PPT), 텍스트를 앱 하나로 여는 한글뷰어이자 문서뷰어입니다. 한글 뷰어, PDF 뷰어, 오피스 뷰어를 따로 깔지 않아도 되고, 글을 고치고 PDF로 바꿔 저장하는 것까지 됩니다. 회원가입이 없고, 문서를 서버로 보내지 않고 폰 안에서 처리합니다.\n\n■ 이럴 때 쓰세요\n\n학교 가정통신문이 한글파일로 와서 안 열릴 때\n신청서 빈칸을 채워 바로 보내야 할 때\n한글파일을 PDF로 바꿔 달라고 할 때\n밖에서 받은 엑셀·PPT를 바로 확인하고 고쳐야 할 때\n계약서 PDF에 서명이나 도장을 넣어야 할 때\n부모님 폰에서 문서가 안 열릴 때\n\n■ 열리는 문서\n\n한글: HWP, HWPX(암호가 걸린 HWPX도 열기)\nPDF\n오피스: 워드(DOCX), 엑셀(XLS·XLSX), 파워포인트(PPTX)\n텍스트: TXT, CSV\n문서 안에서 단어 찾기, 원하는 쪽으로 바로 이동\n두 손가락이나 두 번 누르기로 크게 보기\n\n■ 한글 문서 편집(HWP·HWPX)\n\n글과 표 칸을 눌러서 고치기, 체크 칸(□) 바꾸기\n굵게, 밑줄, 글자 크기와 색, 정렬\n표에 줄과 칸 넣기, 지우기\n실행 취소와 다시 하기\nHWPX를 HWP로 바꿔 저장\n\n■ 한글파일 PDF 변환\n\nHWP·HWPX를 글자가 살아 있는 PDF로 저장\n쪽 수와 가로 쪽을 그대로 유지\n\n■ 오피스 문서 편집(워드·엑셀·PPT)\n\n워드: 문단과 표의 글 고치기(40쪽까지)\n엑셀: 칸 값과 수식 고치기\nPPT: 글상자와 표의 글 고치기\n텍스트(TXT·CSV)도 고칠 수 있고, 원래 글자 방식(EUC-KR 등) 그대로 저장합니다. ※ PPT의 차트나 묶은 도형 안의 글처럼 고칠 수 없는 부분은 누르면 알려 드립니다.\n\n■ 원본은 그대로 남습니다\n\n고친 문서는 새 파일로 저장합니다. 원할 때만 원본에 덮어쓸 수 있습니다.\n한글·오피스 문서는 저장하기 전에 고친 곳 말고 달라진 것이 없는지 확인하고, 다르면 저장하지 않고 알려 드립니다.\n저장한 한글파일은 PC의 한글 프로그램에서도 열립니다.\n\n■ PDF 편집과 도구\n\n형광펜, 메모, 손그림, 글상자, 양식 채우기\n개인정보 가리기: 가린 글자를 파일에서 지웁니다.\n손글씨 서명, 도장 사진 넣기\n합치기, 나누기, 쪽 순서 바꾸기, 압축, 워터마크, 암호\n이미지를 PDF로, PDF를 이미지로\n\n■ 문서 스캔·문자 추출·번역\n\n종이 문서를 찍어 PDF로 저장\n사진과 PDF 속 글자 뽑기, 번역\n\n■ 문서 찾기\n\n폰에 있는 문서를 한곳에 모아 보기\n파일 이름이나 문서 속 글자로 찾기\n최근 문서, 즐겨찾기\n\n■ 알아 두세요\n\n문서를 보고 고치는 화면에는 광고가 없습니다. 홈 화면 아래에 배너 광고가 하나 있습니다.\n스캔과 번역은 처음 쓸 때 필요한 파일을 내려받느라 인터넷이 필요합니다.\n'모든 파일 접근' 권한은 폰에 있는 문서를 찾고 관리하는 데만 씁니다. 권한을 켜지 않아도 파일을 하나씩 열 수 있습니다.\n\n안 열리는 문서나 불편한 점은 앱 설정의 '의견 보내기'로 알려 주세요. 하나씩 고쳐 나가겠습니다.\n\n개발자: FlowSoftLabs\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaBprveKXi7BfgC20YAPfDsajoV_Mh1WmxXbCJ_oXhbkse_kcuG46E2FWDzR8SCmswgyn0czp610fyS7S77y6A_srqEFXU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY5oQ63dz6Sk8-cytRQ3idYrP2LE-BpuWa2U4FjK1TtUDEIcrXUgOFROBzHXONn_abUdwtKiWwNmvkrsfMsxfv-VerjqQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYwWdmDXDugs5gYOpAjYjYw7H81qB0GXj_mxNgG2lY_V_6DpmNAGweBagNGoDZVaHOPi6-EGjxT16yl_t34MVBwe6JOFbHT",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbp1bMqMFbg1tAcl-vjGQJX561GL6BSInR5Q4QPdEhaC6vsrl0oivuaCIh4G0RuRXM2CKJxwg6ofUWIEi0mfQEivbn9B8A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphby6ugwOQ8SJDa7nqSZePGzsdiH5PtT3EO38g_XHEvbZZCdSBW4zknTMZrpoIMc_ixWbBYowvB6bccyFKFgJscxjrC9FQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZBKOIuzFVBoln4S1pcdCnUYCCyEeec2oSLDkHtPcbznj7CKjEYVpyuRhyPRpA3cTMQaRLsU2mlc7zZoTWttHls_rU8oxY"
+      ],
+      "details_version": 2
+    },
     {
       "id": "app.master.yonsei.yonsei2",
       "title": "Y-ONE 연세대학교",
@@ -121,23 +169,6 @@
       "details_version": 2
     },
     {
-      "id": "com.videoforsoftware.strikercareer",
-      "title": "스트라이커 키우기 - 축구 시뮬레이션 게임",
-      "released": "2026-12-19T16:25:17Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb7dPU-ZFQBtIJvVT4rRJ_aVebituU-56lq7YjI7Yq4smqHV9mYTGHZWfnw04dMwIfWVNfioNvUp3oapTCt954u1Wk1bp3z",
-      "developer": "비디오포소프트",
-      "description": "골만 생각하는 공격수 한 명을 유스부터 은퇴까지 키우는 게임이에요.\n찬스가 오면 어떻게 마무리할지 직접 골라요.\n\n✦ 찬스는 내 발로\n골키퍼와 일대일, 크로스 헤딩, 역습, 중거리, 페널티, 프리킥까지 아홉 가지 장면이 나와요.\n슛 종류와 노릴 곳을 고르고, 세기를 맞춰 차요.\n\n✦ 확률을 보고 차는 슛\n차기 전에 성공 확률이 보여요.\n거리와 각도, 수비 압박, 내 능력이 얼마나 영향을 주는지도 펼쳐 볼 수 있어요.\n\n✦ 나만의 공격수\n침투형, 타깃형, 골 사냥꾼처럼 내 유형을 정하고 피니시 기술을 익혀요.\n끝까지 키운 기술에는 이름을 붙이고, 골 세리머니도 직접 만들어요.\n\n✦ 골로 쓰는 커리어\n훈련하고, 주전을 다투고, 더 큰 리그로 옮겨요.\n경기 뒤에는 기사 제목과 평점이 나오고, 골 기록과 수상이 차곡차곡 쌓여요.\n\n이런 분께 맞아요\n· 축구에서 골 넣는 순간이 제일 좋은 분\n· 선수 한 명을 오래 키우고 싶은 분\n· 짧게 한 주씩 넘기며 하고 싶은 분\n\n나오는 선수와 구단은 모두 지어낸 이름이에요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYYZOchTuUlStnSuUQTB0Rdgu7R6NnF9rdc8G7f71NsUVxDYKq9ceKogJzKpSf7WL30fqZZ1JI6nvA8tt7Uw6dJvClRFb4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZy2ZiSD5-HU3Rz6fjuAxXRdSa30XgBdtvJa0CtS4hkman6dXdgv1l9f6eJ6nmZyxPEYbgcBLkMXy8yq8wFIr8ofHiSdz0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZL6suJaAycToQgoVbIXVvppINyNlcnIN3aBrZwX5QqTo2tjn_m7NsnZ9TWLxA_zMvvtRZHHWYLL_YAYJKxPwGZHqEdeVY",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb_FossKlppwCdN5vFJdt7djxQM80f0dguIN2zi3fPQdhNb8EAZAsj2M21F6A7jpvtsqS_u1j6GKKEFrMRaz8uExaWTwZ1E",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZiRefGFlAU2sJ3Ri3eJq_efJbihpZyFk8TKAJdUvEBC5DBAf7eYtZFMcw73K1LvLEFxKp2pJijcoq_SfJ7HvfAqB0YFQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbHjv98pbxfWuSMFvAtIU-X9CoGXb7ANOH7mYkmBa4kqtzdqLM45hf76_1wtumHa2n-PgJdW1Eicgc7w9Yn0PFf5Hq5cw"
-      ],
-      "details_version": 2
-    },
-    {
       "id": "com.yellowappteam.nohostmafia",
       "title": "마피아게임 사회자 - 폰 하나로 하는 오프라인 마피아",
       "released": "2026-12-19T13:59:10Z",
@@ -168,154 +199,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphb43_-3xrH1LWQo5lqbj97ZTrJPzFX5ieBEwj7y_Ke43HOqzAAaVpDUQBn1YrRCbSj4lsoEJ-ss0Wtjh5MudJudGeR89Cht",
         "https://play-lh.googleusercontent.com/pcsb/AEecphZCpmOi33fVX8XGK97USX-lZnfVCSfD5otyvWNcE2F_WZp10O5up-wWz11GZgIjyPXMpgj6q0vL5z1sA84rGk0Z2-B_NRg",
         "https://play-lh.googleusercontent.com/pcsb/AEecphbD73_dxFibVAvuryul5iF0q7UwhP-CrTCywI_YFcTK7kfCA328GdFshbmSvsHzn1jnfAim2np0Ij2mBOzTVxE41x2XBcpr"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.souliff.speedometer",
-      "title": "스포츠 트래커 - 속도계, 만보기, 사이클, 트레킹",
-      "released": "2026-12-18T12:52:22Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY72uiYHYfDBMD7Nj20AcWd-1FEoKUddzkUSdd_4EtcTYDgFO_5EtqQdXsPEhba31kWw_l5I42SuDlQSvkkxwuqjyUzkw",
-      "developer": "Ciel Line",
-      "description": "GPS 속도계, 만보기, 보폭 분석, 고도계, 여행·운동 타임라인 영상까지 하나로!\n스포츠 트래커는 걷기, 달리기(마라톤), 사이클링, 스키·스노보드, 일반 주행까지 모든 이동을 정확하게 기록하고 시각화하는 올인원 아웃도어 트래커입니다.\n\n[주요 기능]\n\n■ 화이트 리퀴드 글래스 UI & 라이브 지도 계기판\n- 야외에서도 선명한 고대비 스포츠 숫자와 실시간 이동 지도\n- 아날로그 속도계 게이지 전환 및 야간 차량/거치대용 HUD 미러 모드\n\n■ 종목별 정밀 측정 엔진\n- 걷기 / 달리기(마라톤): 실시간 페이스(min/km), 경사 보정 페이스(GAP), 1km 자동 랩, 만보기(걸음수), 케이던스(SPM), 평균/실시간 보폭(cm), 소모 칼로리(kcal)\n- 사이클링: 오토 포즈, 이동 평균 속도, 기압계 융합 경사도(%), 수직 상승 속도(VAM)\n- 스키 / 스노보드: 리프트 탑승 자동 제외, 활강 횟수(Runs) 및 수직 하강 고도\n\n■ 종목별 컬러 경로 지도 & GPX 내비게이션\n- 걷기(그린), 달리기(블루), 사이클(앰버), 스키(아이스 블루), 일반(바이올렛) 경로 색상 자동 구분\n- GPX 코스 불러오기, 경로 이탈 알림, 고스트 페이서 실시간 비교\n\n■ PDF 공식 리포트 & 타임랩스 MP4 영상 생성\n- 원하는 기간(7일 / 30일 / 90일 / 1년 / 직접 선택)의 이동 경로를 1080×1920 세로형 MP4 타임랩스 영상으로 제작·저장·공유\n- A4 규격 PDF 활동 리포트 및 GPX / CSV / JSON 내보내기\n\n■ 14개국어 완벽 지원\n- 기기 언어 자동 감지 및 앱 내 즉시 전환 (한국어, 영어, 일본어, 중국어, 스페인어, 프랑스어, 독일어 등 14개국어 + TTS 음성 코치)\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY5cbU9_ZIng0_eU3AQyfYgFcmV_kJfwRvU-ACnXkm08kvgFNf9oaBEAYBEBlmK8l8b8PWOFNxNhRlubKHlHLsg33JBdyk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYyXD6NAAE_gn9Um7a7siA48SQmY5b89NZNYSDEsnqLab8pIBiSeabNjGYv6GLTWqv2J-RuHNJPvmcVIFA7Prwtui1j4J4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYo1C2d6yfPNnp9eDKYGjTnvaZu20KndvKrNlcbQSCD3IkVML6qVhx8D2c5kJ0seROzl8P1jod0fermafqpJDPACqYFQ4k",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYX_6BifAFj9tumcDFuj4xn_7nwqdJW4_v8peGAgkFfNaN2aVN-EuJNF6Nm1WarVbmTVKPLME-1zPHSncW-pkVYJw4Fbc4N"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.strikelog.app",
-      "title": "스트라이크 로그: 볼링점수, 기록, 통계",
-      "released": "2026-12-18T07:17:54Z",
-      "icon": "https://play-lh.googleusercontent.com/DcdwjEG-QLAqlVx0U4xsA0DsPijovrBYf4m9e2nnQig1sjTyVX0Il9azRz53iagFWiy0r-fqm7jCdFtu2c4POIU",
-      "developer": "dev.hojung",
-      "description": "🎳 스트라이크 로그 — 가장 정확한 볼링 점수 기록 앱\n\n 볼링을 칠 때마다 종이 스코어카드를 들고 다니거나, 직접 계산하느라 머리 아프셨나요?\n 스트라이크 로그는 한 번의 터치로 정확한 점수를 자동 계산하고, 모든 게임 기록을 영구 보관합니다.\n\n ■ 핵심 기능\n\n ▷ 정확한 볼링 점수 자동 계산\n • 스트라이크·스페어 보너스 자동 반영\n • 10프레임 특수 규칙(최대 3투구) 완벽 지원\n • 프레임별 누적 점수 실시간 표시\n • 한 게임 또는 시리즈(여러 게임) 모두 입력 가능\n\n ▷ 게임 기록 영구 보관\n • 모든 프레임 데이터가 클라우드에 저장\n • 평균 점수·최고 점수·게임 수 통계 자동 집계\n • 날짜별·레인별로 정렬해서 다시 보기\n\n ▷ 클럽 기능으로 함께 즐기기\n • 동호회·친구 그룹을 클럽으로 만들고 멤버 초대\n • 클럽 게임 모드에서 멤버끼리 실시간 점수 공유\n • 같은 클럽 멤버들의 랭킹과 통계 비교\n • 클럽 가입 신청·승인 시스템\n\n ▷ 동기부여 시스템\n • 출석 streak — 연속 게임일 추적\n • 배지 시스템 — 첫 퍼펙트, 연속 스트라이크 등 달성 기록\n • 푸시 알림으로 친구의 신기록 소식 받기\n\n ■ 이런 분들께 추천합니다\n\n ✓ 볼링 동호회·친목 모임에서 점수 관리가 필요한 분\n ✓ 매번 종이에 적기 귀찮은 볼링 애호가\n ✓ 자신의 볼링 실력 변화를 데이터로 보고 싶은 분\n ✓ 친구·가족과 점수 경쟁을 즐기고 싶은 분\n ✓ 볼링 레슨·연습 기록을 체계적으로 남기고 싶은 분\n\n ■ 왜 스트라이크 로그인가요?\n\n • 한국어 100% 지원 — 한국 사용자를 위한 UI/UX 설계\n • 다크 모드 — 볼링장의 어두운 조명에서도 눈부심 없이 입력\n • 다음 투구 자동 포커스 — 빠른 입력 최적화\n\n ■ 개인정보 보호\n\n 이메일·닉네임·게임 기록만 안전하게 저장합니다.\n 앱 내에서 언제든지 회원 탈퇴 및 데이터 삭제가 가능합니다.\n\n 개인정보처리방침: https://dev-hojung.github.io/strike_log_app/privacy.html\n 이용약관: https://dev-hojung.github.io/strike_log_app/terms.html\n\n ■ 문의\n\n 개발자 이메일: dev.hojung@gmail.com\n 버그 신고·기능 제안 환영합니다.\n 🎳 지금 다운로드하고, 오늘의 게임부터 기록을 시작하세요!\n\n [키워드: 볼링, 볼링점수, 볼링스코어, 볼링기록, 볼링앱, 볼링 동호회, 볼링 클럽, 스트라이크, 스페어, 점수계산기,\n bowling score, bowling tracker]\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/59L20lBzhb_87TiDqTGoFw1_FtEwz3xdWe6TQy5oTyZvmsbd48honPkGltX_CabLOQkb1mVWXZ_rfDcv0CsR",
-        "https://play-lh.googleusercontent.com/3u6hHpo2I0RM6da99xAXGjt2P9C5ffX6kFrIAUPJdvo8qOcXcXWWxvyeiA6_umDksr68a7YKj4egBFMjxgpeGw",
-        "https://play-lh.googleusercontent.com/1k2OJZG70i65J6YZaKlV8UI-whSVui9ZKxhImPnbFSk320upzVQ6UtBANsOZ8Gj6tGLzJVv6tuMJpWFR5RXvfQ",
-        "https://play-lh.googleusercontent.com/QOyL-6yG-RISZDE2BEmvogrrwnE9EZiT59vqvoSNR4vz_t5OeGu9ws_XLXZMsJpHNWEvGt5eOiC0G24XhPmxMFQ",
-        "https://play-lh.googleusercontent.com/L0sJKwQ3l9Ro_2R1TywtBrzrmZCPc7ElgPubh56H0fsBsNITWF6oWvXYwfCtinNMzs-DB4diAn3esrnBtTZa",
-        "https://play-lh.googleusercontent.com/gJk1lJQFRjPqGIrmoDmQKuxb66L28XPn_Zc8oHZ4BI71R6njGDmlPhASK0tdrKD9oW7ma_86FCOrRj7iP58vzQ"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.kekestudio.app.darkmirror",
-      "title": "다크 미러 - 소시오패스 · 사이코패스 성향 테스트",
-      "released": "2026-12-18T05:00:31Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpham_fTsECcqDD95wWOjWVRAOe-woAVnmZgSMVOyVATWTxE17oGd6VCP1wPRu9gYrLdW7IHp3dY2p-oh-lG84h-26jYK",
-      "developer": "Keke Studio",
-      "description": "내 안의 냉정함과 충동, 나는 어떤 심리 프로파일일까?\n다크 미러(Dark Mirror)는 심리학 3요인 특성 모델(대담성·냉정성·충동성)과 마키아벨리즘 기반 24문항을 통해 나의 사이코패스·소시오패스 성향 확률을 시각화하는 100% 오프라인 심리 성향 테스트 앱입니다.\n\n[핵심 기능]\n1. 듀얼 성향 확률 분석 (사이코패스 % vs 소시오패스 %)\n- 냉정함·대담성·전략성 기반 '사이코패스 성향 지수'와 충동성·규칙 이탈 기반 '소시오패스 성향 지수'를 아크 게이지로 동시에 비교합니다.\n\n2. 5축 심리 특성 레이더 차트 & 실시간 폴리그래프\n- 냉정함 · 대담성 · 충동성 · 전략성 · 규칙 이탈 5가지 축을 정밀 레이더 차트로 시각화하며, 문항 응답 시 실시간 폴리그래프 파형이 반응합니다.\n\n3. 응답 속도 생체 분석 & 8가지 심리 아키타입\n- 문항별 평균 응답 속도를 밀리초 단위로 측정해 '즉답 직관형 / 균형 판단형 / 신중 계산형'을 판별하고, '따뜻한 공감가'부터 '전략적 체스마스터', '다크 엠패스' 등 8가지 유형별 강점과 주의점을 제공합니다.\n\n4. 로컬 기록 보관함 & 친구와 2인 비교 (VS 모드)\n- 나와 친구·연인의 테스트 결과를 기기 안에 저장하고 7개 항목을 나란히 비교할 수 있습니다.\n\n5. 100% 오프라인 · 개인정보 수집 0% · 광고 없음\n- 인터넷 권한 없이 기기 내부에서만 동작하며 모든 응답은 외부로 전송되지 않습니다.\n\n※ 본 앱은 심리학 성격 특성 모델을 바탕으로 한 자기탐구·엔터테인먼트용 지표이며, 의학적·임상적 진단이 아닙니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha0qUDAR0zkhNs98F5vDwe3GiaTI9DCUSqxdagXxWE7Nw0v3qJe6ZmrTSFB8sMqX9yKb4crECSGXrXaAk71A5rJAHJYlhk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpham_fTsECcqDD95wWOjWVRAOe-woAVnmZgSMVOyVATWTxE17oGd6VCP1wPRu9gYrLdW7IHp3dY2p-oh-lG84h-26jYK",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbPPlzrQ7luqYQqe3Aeswg6X0ga5_Gf_I7U7mu6TpMAHIVNTktfqTN6lPEL9OfFCfp-8ThqUEuLG_gvEYcu6dIVGu3zyCc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZxoOEvOVIolTr8utQF-NqT_uUpGlUqf4h2nJP2t1JZw1ttT7n8-Y9OrlPAQbuLIFZ38U9KoGmC1kXPhwr2j9PPLPcAJpc9",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha6yZkjxIEW4PgayBcVMaV_3j_QdYg-kFmsRKbZIm3mAJFWK7lXr9tdvSRjvlPUP4oIRqbu29wzKCGpnwv5xNQcOLA9apU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbgVKSsRNnzAJnxSJcVIreNUX1eEi8gBNPBWV_94nIqlVhwobtJJDFGNhn02TXN5fGbMdxnAN2D53qRwIDmJZ6P3KYdRA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "net.hanulsoft.pub1004",
-      "title": "아주대학교 공공정책대학원",
-      "released": "2026-12-18T04:12:02Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYwSFeZlP9J2IxdLnR5cyk7onllWDKBBYyM2JwqMbX5ZBby_GeMngjG8zmfvE7KdrdhWEXSkfEj9Gnhetg81bMzbF46BYs",
-      "developer": "hanulsoft",
-      "description": "아주대학교 공공정책대학원의 소식과 정보를 열람할 수 있는 모바일 수첩 어플리케이션입니다.\n본 어플리케이션과 관련하여 문의사항이 있으시면 아주대학교 공공정책대학원으로 연락주시기 바랍니다. 감사합니다",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-7WWnkl-Qp-COSahSY7nEDLfi7DE46SSse2Ndl7x1ohF0XTJ8QKEZCwQMAF2WpZogc9M43cn4C82MSvZjEl63E3TjYw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZIEVCZJNRMCWhsm0-1DGnXaaZIDYarFteYVwAw3qDY4WLDjBc67StnXTCctVA7Oo1SbsnuGipO2GzNKZHbclXKNmi0S_0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha2L1uknZ-1AZUUIl776ds4ZJoFENKLBgG7ckUJqlZdDJQdHG7fSYEYr3OLOux-V82dh2UidCRCkj5_x4qPhageX3NAH4k"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.samlab.ClassUp",
-      "title": "클래스업 학생",
-      "released": "2026-12-18T00:13:13Z",
-      "icon": "https://play-lh.googleusercontent.com/MXZPCjuaF9DFdtNfGpO0-XYsCg8UpKP18QNtMUmWZKibI8VSz2AXxh4YdeqqzAiUu7Ov5XdwrqLltoz5DSaJIg",
-      "developer": "샘랩(주)",
-      "description": "클래스업은 학원 운영을 혁신적으로 개선하기 위해 설계된 스마트 관리 플랫폼입니다. \n\n클래스업은 학원의 운영 효율성을 극대화하고, 학부모와 학생들에게 보다 안전하고 편리한 환경을 제공합니다. \n\n클래스업 주요 기능은 다음과 같습니다:",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/zBEV_Rn3GegHgDnY8wYRu_SCzSi4vh671wi2zqXzTRqr_D8_y_vKc7pyftShsuAlM1u_vPxdKXzZjTR3jTCJzj4",
-        "https://play-lh.googleusercontent.com/6c2oaBktjNbxQt44glDS6xJd9zDDrWPdunNAtrgOuc4FMckp4pugCuu8sLmR62vrN_JIFCl6g9ddJy-xFTCC83Y",
-        "https://play-lh.googleusercontent.com/5jTgBee_ubfD61NIRM-0vHuaL5KYx6y2-ZknfUNnpZo0XZ6VFRID2MmCj1aueAEkQk8q4tHjq89r06ZBrJVrGZc",
-        "https://play-lh.googleusercontent.com/ghheVzg2WCVO0m-jY63SPHOzqyb-38nGUuKp6zKkhKfMbXzHMLLasQfdQ5wVbmhbNY_c4oRZ0m7_yhEOCoJ27g",
-        "https://play-lh.googleusercontent.com/z9JmUJZGrml9aGZEiGuT4LwTW_FaWz9yffBGM0AWzH7fiPCyz3jdvnVj4SzqM1fvjQgpxEP3x0Hcq7wYYOFG",
-        "https://play-lh.googleusercontent.com/76Qd0P5iU3DEpPmBtP3vCftApe0WT7akkFqVCtNRbBKxrI8w13jGS-ea9EPul1CIXzR6QIFZucDk0zM1KRlWGA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.samlab.classupadmin",
-      "title": "클래스업 - 간편한 학원 관리 앱",
-      "released": "2026-12-18T00:12:57Z",
-      "icon": "https://play-lh.googleusercontent.com/NvN1Hau5N-1W0z6Eg9F7HaznDUFKVHOUnqm8k70ypPjmvy3lgrxReTo85_RtBDDdbq-C6rVO5-RMnzavNb3Bzg",
-      "developer": "샘랩(주)",
-      "description": "클래스업 학원 운영을 혁신적으로 개선하기 위해 설계된 스마트 관리 플랫폼입니다. \n\n클래스업은 학원의 운영 효율성을 극대화하고, 학부모와 학생들에게 보다 안전하고 편리한 환경을 제공합니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/4FZ5UDuWDSVTOngzySxGHwxY7L5PKG8-FQpkH5nmSxJzg6JoY8iuUqL8nTHNBV0oHWA4GyQyIkTbpggC8WF9vB4",
-        "https://play-lh.googleusercontent.com/G5f53QjB8nRCubG9Tst-Q113fM7imC5V6WSby0Ofcxpr-DKdB9FELmllI81jjW24Qlq3GvdLV8_Bic70ygVy7A",
-        "https://play-lh.googleusercontent.com/hQO9YprsGRMGTDlbR_iWV8nfRTsUX1Mef9m2HbfeqGpxoqvmj7DSa-RgPc0pBBCd6xQc1r-NR2RW1r6p4wiU_g",
-        "https://play-lh.googleusercontent.com/TcdBmft49O2ejL8xiFop7FJ70h_N0eCOp4boX_cbLlJEGAWov8jGNfnVqfHEISE7MTT4J8_vn_89t7-givnsRQ",
-        "https://play-lh.googleusercontent.com/wexxPOWvNylRWtzGQIuiw6b5b1VKpui1HfMf4MBk99lnR1ja49pe_cq0KHU_LUhScrWL2G06LkpGRv5kA6lPGh0",
-        "https://play-lh.googleusercontent.com/0LydzrLMCdcNQRNy__46L4MH8GYG96YN56aa_GnegYoiMaYMXLJJCarWWZa4MiZdl9Z3u2v9Ud3D2yT26eGs"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.classupappkiosk",
-      "title": "클래스업 키오스크 - 학원 출결 관리 앱",
-      "released": "2026-12-18T00:12:36Z",
-      "icon": "https://play-lh.googleusercontent.com/cY39oCOqksXq5N1lm6JgrmxaOh2zzNIZ9pvVdH74BtrdWM6rj_byfLPp_B-Z75GvV9PxhHOdFrbKtZXlDuYB",
-      "developer": "샘랩(주)",
-      "description": "클래스업 키오스크는 학원 운영을 혁신적으로 개선하기 위해 설계된 스마트 관리 플랫폼입니다. \n\n클래스업은 학원의 운영 효율성을 극대화하고, 학부모와 학생들에게 보다 안전하고 편리한 환경을 제공합니다. \n\n클래스업 키오스크의 주요 기능은 다음과 같습니다:\n\n주요 기능:\n\n- 입퇴장 관리\n학생들의 입퇴장 시간을 정확하게 기록하고 관리할 수 있습니다. 학생들은 간편하게 입퇴장 정보를 입력하여 출석을 체크할 수 있습니다.\n\n- 모바일 청구서 관리\n학원비 청구와 수납을 모바일 청구서를 통해 간편하게 처리할 수 있습니다. 더 이상 종이 청구서를 사용할 필요 없이, 학부모들은 손쉽게 학원비를 확인하고 납부할 수 있습니다.\n\n- 간편한 입장 시스템\n학생들은 본인의 학생 번호 4자리를 입력하여 간편하게 입장할 수 있습니다. 복잡한 절차 없이 빠르고 쉽게 입장을 확인할 수 있습니다.\n\n- 방문자 관리 기능\n학원 방문자들을 체계적으로 관리할 수 있습니다. 방문자 정보를 기록하고, 필요 시 방문 기록을 쉽게 조회할 수 있습니다.\n\n- 안전한 입퇴장 관리\n학생들의 안전을 위해 입퇴장 시 아이의 사진을 학부모에게 전송합니다. 이를 통해 학부모는 아이의 입퇴장 상황을 실시간으로 확인할 수 있습니다.\n\n-관리자 근태 관리\n학원 관리자와 직원들의 근태를 체계적으로 관리할 수 있습니다. 출근 및 퇴근 시간을 정확하게 기록하고, 이를 기반으로 근무 시간을 효율적으로 관리할 수 있습니다.\n\n클래스업 키오스크는 학원의 운영 효율성을 높이고, 학부모와 학생들에게 안심을 제공합니다. 지금 바로 다운로드 받아보세요!\n\n문의전화: 1544-9437\n홈페이지: https://classup.io",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/CPh-o2pOnPFpA-owYL4E4mtnfkcpoRdVraHQwlWyX86gHqhqf5NWzagd38Xa-ENLWJ1i_lbSlvUkSrGQMoZs5iY",
-        "https://play-lh.googleusercontent.com/ouooyeKh3r6hgquUsNhqBJLdnd0Lt3On6czh0je0HVKyXOav2l20at2OwOeJ6UVJu4-uYprcfylJOEinYAiUuw",
-        "https://play-lh.googleusercontent.com/jx1O_yjzqyc1cF6C8tLvu7MbkpvPCNjzzl_wW4xNb5di0vO3mW5D56_Kg6Prg6J-SrkkX5s1YhfWJCQ0k6ED",
-        "https://play-lh.googleusercontent.com/qpWiuP1o_U7Vj9Yr_5OHTxoFTHPWv4Ls9l1JpdFG_JeWHeaqQkVn_IQiIv2ysAvkOOWb5Mr9gZK340RGQZ3kzQ",
-        "https://play-lh.googleusercontent.com/9AOtZ1_DRZQzzHMNW0YjHrpRRISpgS-aHZOIg3PcUPpHlE1gvtlu73aLvHunvmsZVmTd-6GB-mMQsmIhJzUdMw",
-        "https://play-lh.googleusercontent.com/UQjhWo1Elooc013Nb3vcbGVmZXgSxODiew08-dFvHFQjlfWLywlRwpcCr1aOmkWVo7rV8LMW9evrZ17j29o3mA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.samlab.letmeupappkiosk",
-      "title": "렛미업 키오스크 - 스터디카페 키오스크",
-      "released": "2026-12-18T00:08:45Z",
-      "icon": "https://play-lh.googleusercontent.com/B-RDJA5iaIzme6Jbg_88BrScvQBRMUfYPrMYVlq192vqvd13FEMBMT9LQ5VwIsotruo-W6lrrlfzJtuQ5L7-",
-      "developer": "샘랩(주)",
-      "description": "태블릿으로 싸고 편리하게 이용하는 스터디카페 키오스크",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/O0otIxcJIo8z9uDG6_WsEdVKuuefVKXtRkn1SdDG0R-R7nIeewgdihdYKvewZuwHcuhngTaF7FIEySEVvvyAGBc",
-        "https://play-lh.googleusercontent.com/L4K6YlXIRC1akf3kih_97vkz_-gxdEOoIsqUJOuYha7iwjtW1NILz0khS_QKcUAkJnyX6n0uCyqoqn68yhd2Nw",
-        "https://play-lh.googleusercontent.com/r3cz3D3Y-BJ4PQIWFgnmYKh_zaeZfutzyPpIje7H6jCJanGBiuZ900hqo4p9nlvpTCnMEmRWXYYsQ7XfZ5dkMg",
-        "https://play-lh.googleusercontent.com/Q5YRqpXIhCzTaE3N4SQPrJvZN-sLX6UMhbsxmDnXNR3Uw9V62eg9ioFgQNmUyDIp6e-KKrNvyaTPqKR1Q3PL3A",
-        "https://play-lh.googleusercontent.com/MZMOUKt8Y7qeo5RwvOh3SgtT-xmlJOLdy1f_JxBZUro3PYNCON1E6Nsc41w97CHz58l50zIi-XGxmSgEaGbVTg",
-        "https://play-lh.googleusercontent.com/KJr3EZGKf3JMaSXgu5_U7ekUiw74jXdVNqRSgCRVQm7z7ZyXcf8IyIA_h2XSbpzfmZKJg7rAhhpskEeDGll1f_A"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.samlab.letmeupapp",
-      "title": "렛미업 스터디카페 - 스터디카페 예약 앱",
-      "released": "2026-12-18T00:07:47Z",
-      "icon": "https://play-lh.googleusercontent.com/QYtV3dvcVShPpNFhAvOmebskx4ghs_EnQT4HWzwI0WfeKmyAjYE19j9QxjcR8IkUi-6CRn_9LogONhD-AL9Gdg",
-      "developer": "샘랩(주)",
-      "description": "• 맞춤형 스터디카페 큐레이션\n내 취향에 딱 맞는 스터디카페를 추천해 드려요.\n\n• 모든 지점을 한눈에 관리\n자주 이용하는 지점을 모아 편리하게 관리할 수 있어요.\n\n• 내 위치 기반 추천\n현재 위치에서 가장 가까운 스터디카페를 보여드려요.\n\n• 좌석·사물함 현황 실시간 확인\n좌석과 사물함 현황을 실시간으로 확인하여 혼잡한 시간도 피할 수 있어요.\n\n• 빠르고 쉬운 이용권 구매\n원하는 지점의 이용권을 간편하게 구매하고 바로 이용할 수 있어요\n\n• 세미나실 예약 기능\n세미나실 예약으로 회의나 스터디모임으로도 이용할 수 있어요.\n\n• 이용권 연장도 간편하게\n현재 이용 중인 이용권을 바로 연장 구매할 수 있어요.\n\n* 렛미업에 대한 더 자세한 내용은 https://www.letmeup.co.kr/을 방문해 주세요.\n\n----\n전화 문의 : 1688-4264",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/3IUlf0Ay9tZ9ESYlZ-N-Z69gQZ3NGz2ligV4vb_Ls4cMqJNNFnAgna8yyEFCgZa4v0pJQCahz708MXXFJHYn",
-        "https://play-lh.googleusercontent.com/zmw6yi-vStKGqwVo9ftwmzYi4ZhCA5PbVWWMVqXGNUJo7eYhreuyOAkPmTXRBDkQVsXau1UHdqXhhVddD39I7Q",
-        "https://play-lh.googleusercontent.com/_zgEXfZC6CrkuEMS9QFuJ4bnN42XIhDwsjfmNhsmpDfIM9aEh5gCH59vpS_6dwhhpIR00GbDPlhkNg04md4P",
-        "https://play-lh.googleusercontent.com/Ua-wO5pXq-ycBWF5lmSOd7tybPNB_VvCKEE-26Un6NCI_CEtaMZmU5EVwVdB6bpoLyZl-KtrglkyIWci0lZp8Q",
-        "https://play-lh.googleusercontent.com/guci-qK9fFrqUSfBCk6ZRvAKZfxWTvVKW2_e-3UumXaIQ6OtjfY3Xtm6arK_veudbyzpNIfZIh9X2kcWXDZMuQ",
-        "https://play-lh.googleusercontent.com/m65zX86L26-D1BmUvdLLTjjXDnWRl3l_mopuiY63NLS9ZdFcnt2eY1KfJQVAD1QdxZJdzcdxMrqhtivCboarYA"
       ],
       "details_version": 2
     }
