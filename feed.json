@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:06:36.116442+00:00",
+  "updated_at": "2026-12-27T03:49:03.317157+00:00",
   "source": "Play API",
   "apps": [
     {
@@ -148,57 +148,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbHieQDWyD5xkJb5zatz8TQBjQZozhqjZ_qJpV4qkqhYaC67yRcl2_lryg_xO8j9ohT6dF4a1KmAj9gfAdkBkEV5LIjQM4",
         "https://play-lh.googleusercontent.com/pcsb/AEecphaFYy4TkX1d-XfFpYM-x1UC___b7_H2xTIpQD-SCwmH9SN8kI7Pv3l6g-_po_AFlZt5OI91UtTSBPIXRPcaYguO-1xIUfQ",
         "https://play-lh.googleusercontent.com/pcsb/AEecphblL_PwnNFkYGSLUWlWkK0J_KjqaWOKzkq_xz4Jyizq-9m5_s8WpA44pyrG9XkcgRKVI3vhineGsUjSMJu5XGikDylKnSw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.devloach.smarttimer",
-      "title": "만능 타이머 - 운동·공부·요리 타이머",
-      "released": "2026-12-19T16:29:35Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbBty1C_6swpM1-ymhdhc434lEB0xyDl3HmlKs-xj-Qe2VB-K3l9B9r13T5osru4bYZIQbx5sLKyA0fW8t6nc4gu9k5zv0",
-      "developer": "Dev Loach",
-      "description": "라면, 빨래, 운동, 공부 — 동시에 재야 할 것이 여럿일 때 쓰는 타이머입니다. 앱을 열고 두 번 누르면 타이머가 돌아갑니다.\n\n■ 여러 개를 동시에\n• 타이머와 스톱워치를 몇 개든 함께 돌립니다. 홈에 도는 것이 모두 보이고, 남은 만큼 카드에 색이 차 있습니다\n• 자주 쓰는 것은 별을 눌러 홈의 즐겨찾기에 둡니다\n• 빠른 시작 — 1·3·5·10분이나 숫자판으로 바로 시작합니다\n\n■ 제시간에 울리는 알람\n• 처음에 알람·배터리 권한을 허용해 두면, 앱을 닫아도 화면이 꺼져 있어도 끝나는 시각에 울립니다\n• 휴대폰을 다시 켜도 돌던 타이머가 이어집니다. 꺼져 있는 동안 끝난 것은 켠 뒤 알림으로 알려 드립니다\n• 잠금 화면 위에 큰 알람 화면(정지·+1분·+5분·처음부터 다시), 다른 앱을 쓰는 중이면 알림(끄기·+1분·다시 시작)으로\n• 무음·진동 모드에서도 알람 음량으로 울립니다\n• 알람음은 기기 알람음, 내 음악 파일, 짧은 신호음 가운데 고릅니다. 진동, 알람 길이도 타이머마다\n• 음성 안내 — 「계란 끝났어요」처럼 어느 타이머인지 읽어 줍니다\n• 자동 반복 — 끝나면 짧은 신호만 내고 바로 다음 회를 돕니다\n\n■ 순서 타이머\n• 운동 20초 · 휴식 10초 × 8회처럼 구간을 순서대로 잇고 반복합니다\n• 구간마다 이름과 색, 바뀔 때 신호음과 구간 이름 읽기, 끝나기 3·2·1 신호음\n• 실행 화면에 지금 구간과 다음 구간, 남은 횟수가 크게 보입니다. 폰을 눕혀도 됩니다\n\n■ 묶음\n• 순서 타이머 여럿을 차례로 돌립니다 — 스쿼트 → 푸시업 → 런지\n• 종목 사이에는 정한 시간만큼 쉬거나, 멈춰서 내가 누를 때까지 기다립니다\n\n■ 스톱워치\n• 여러 개를 함께 재고, 랩을 남깁니다\n• 큰 화면 보기 — 멀리서도 읽히는 큰 숫자, 가로로도\n\n■ 기록과 통계\n• 3초 넘게 돌린 타이머와 스톱워치가 기록에 남습니다. 줄을 누르면 구간·랩마다 얼마나 걸렸는지 보입니다\n• 일·월·년 통계와 날마다 쓴 만큼을 칠한 잔디\n\n■ 그 밖에\n• 홈 화면 위젯 둘 — 타이머 하나, 빠른 시작\n• 프리셋 셋 — 라면(타이머), 플랭크(순서 타이머), 헬스 전신(묶음)\n• 색 일곱과 직접 고른 색, 아이콘 서른여섯\n• 백업 — 파일 하나로 내보내고, 다른 폰에서 가져오면 지금 것에 더합니다\n• 다크 테마\n\n■ 갤럭시 워치 (Wear OS)\n• Wear OS 워치에서도 타이머·순서 타이머·묶음·스톱워치를 씁니다. 폰 없이 워치만으로도 돕니다\n• 타일과 시계 화면 표시 — 앱을 열지 않고 도는 타이머의 남은 시간을 보고, 즐겨찾기 타이머를 바로 시작합니다\n• 「심박수 재기」를 켠 타이머는 도는 동안 워치가 심박수를 재고, 구간·종목마다 평균과 최고를 기록에 보여 줍니다. 심박 센서가 있는 Wear OS 워치(갤럭시 워치4 이후)와 워치 앱이 필요합니다\n• 심박수는 운동 참고용입니다. 이 앱은 의료기기가 아니며 질병을 진단·치료·예방하지 않습니다. 건강이 걱정되면 의료 전문가와 상담하세요\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaNXStEEHG8C4WKEX8UjDQ_DF320bKO7vaxlN6ynoTNrCkFUvH_xIfgD6057TG7Hv5yL1oTwGfMgeFd20On5zbgSePD0D0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYImLbIiuEpVuf2rZea__Ov2QZk2Ml5M9TV2eRXGrNkdrET6KLCLigZq96Dbrng0NYGuBBeUFGOe4PfLS3r-4r_CrurmH8R",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha0Lyaju6Vn5jA1YiHzkWLpIG80c2nPjmjH06jkre6cr1wdXmauzMBEnSTM-x9Na1YY_5THHYR_j_ayauJTxmR-V0IAoPI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha1sBsec-h1TEY7y1Avy0SKsNvHAKfZlQSQAkGrx_yFp8Ct8dKIm17sr-e5eRpQZs7j99lx1DgmYORbNXjM7A6Xak7HQEQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaYG6uKd4ht18ETK2LHdiErk51dNTZ8Nv0kxLWdC0tagZcEj-EqrDL5NWCy3DHgk50OZ11Yqt0jWblHeBcHtt0s3Jn5WrM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZZIaQh7HaRT0qs2TiAn7XuOs2Zh5C12ukcxoCpZt-HrfF1dHcDeKCDpCH1se84mM0ypknct7CpcHgV1L0Da6P6n9e__oj3"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.yellowappteam.nohostmafia",
-      "title": "마피아게임 사회자 - 폰 하나로 하는 오프라인 마피아",
-      "released": "2026-12-19T13:59:10Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZOcpafEkH3bOQ4FkFp9JixZG4uVWZK5J2sJjjfNzV42N4XWXef0Gemh7WNhmrncM2LNHFbotBMGFU_IIlXnJqlv8Vld7TJ",
-      "developer": "옐로우팀",
-      "description": "사회자를 뽑지 않아도 모두가 같이 노는 마피아게임이에요.\n폰 하나가 역할 나누기부터 밤 진행, 투표, 결과까지 대신해요.\n\n✦ 바로 시작하는 한 판\n4명부터 16명까지 할 수 있어요.\n이름을 앉은 순서대로 넣으면 인원에 맞는 규칙을 추천해 줘요.\n모임을 저장해 두면 다음에는 빠진 사람만 체크하면 돼요.\n\n✦ 나만 보는 역할 카드\n폰을 건네받은 사람이 꾹 누르는 동안만 역할이 보여요.\n\n✦ 두 가지 밤 진행\n폰을 돌려 가며 조용히 고르거나, 모두 눈을 감고 목소리 안내를 따라 해요.\n\n✦ 더 넣는 역할\n마피아 · 시민 · 의사 · 경찰에 군인 · 정치인 · 영매 · 기자를 더할 수 있어요.\n\n✦ 결과와 기록\n모두의 역할과 이 판의 이야기, MVP를 보여 줘요.\n모임별 기록도 남아요. 중간에 꺼져도 그 자리부터 이어 할 수 있어요.\n\n이런 때 해 보세요\n· 친구들과 여행 간 밤\n· 동아리 · 회사 모임\n· 사회자를 하겠다는 사람이 없을 때\n\n한자리에 모여서 하는 게임이라 인터넷으로 다른 사람과 만나지는 않아요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphauYPFjikXHrR8aWiGdw5OfX-e9b2Q1d3niYIrt011RrGE1vrDXkQxRjrLNNnD6zgEYGPwk7t7sy5_Mt___jd8fw-NONwVX",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbSxorXWJ0Jmi-i1Kv9y3FMWV9R6yrSPhtS4MeVte5QKTyilTvrasI3-mTH3DMyZxErZ2-sJMdR1AzZKfdLSNXlCCXW0gU5",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYKrCNd5RmGZ8zLHs4_RITDUBCgXcFDNIPEpYISFr8mkoCic4hp_haOD913oBxlm6nmqwjFHqYO_xiwmF5HxqCtNNs6P1k",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZl7hf7NbboK0IbsHtFV9wn9YXs3bXS1U71Uqa9MeziLzFReAFaPbuxQcDdKYZSNZChDZXplCz-2wmbjpcmZuEM8uBtPi0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbW4JhUBBt0SNfmctKlNmatYFbhXuPxJmNcrkw_Ar2OcmC5y5UW4cs8e976jGno_rrqCzNGQSLCjxNkb89wB_DymRF18TUm",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphal1x7y1cfJwy3vIsWWkAwbiLjQ9XVLtjlgicGvG0E25jewWjm25y58fsoVsJhQJYMGtUGmlC6Vr5LvxLEAvhVGis9H-w"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.hongdroid.dailytarot",
-      "title": "데일리 타로 - 오늘의 카드 한 장",
-      "released": "2026-12-19T01:34:55Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaTqAw0qlmTPNT5Xv3_E7grVQ6L15a8Xe3bgUH9ps6KtPW_pQRRNf5LrNjXHa_c4h-q6ka-WVtTaOMpu2zf6MH5YAer_Eut",
-      "developer": "홍드로이드",
-      "description": "매일 아침, 오늘의 타로 카드 한 장을 뒤집어 보세요.\n메이저 아르카나 22장의 키워드와 오늘의 한 줄, 가벼운 조언을 기록으로 남깁니다.\n재미로 즐기는 오락용 콘텐츠예요. 중요한 결정은 스스로 내려 주세요.\n\n■ 하루 한 장\n오늘의 카드는 날짜로 정해져요. 같은 날엔 몇 번을 열어도 같은 카드, 자정이 지나면 새 카드예요.\n카드를 누르면 뒤집히고, 정방향·역방향도 함께 나와요. 동작 줄이기를 켜 두면 바로 열려요.\n\n■ 키워드 세 가지와 한 줄\n카드마다 키워드 세 가지, 오늘의 한 줄, 가벼운 조언을 읽어요.\n22장의 카드는 숫자와 기하 문양으로 새로 그린 이 앱만의 카드예요.\n\n■ 뽑은 날이 캘린더에 남아요\n기록 탭에서 한 달 캘린더에 그날의 카드 문양이 찍혀요. 날짜를 누르면 그날 카드를 다시 볼 수 있어요.\n연속 기록, 이번 달, 전체 장수를 한눈에 봐요.\n\n■ 궁금하면 한 장 더\n오늘의 카드를 뒤집은 뒤, 마음에 걸리는 질문 하나를 떠올리고 질문 카드를 한 장 더 뽑을 수 있어요.\n오늘의 카드와 겹치지 않고 하루에 한 장이에요. 짧은 광고를 끝까지 보면 열려요.\n\n■ 로그인 없이\n계정도 서버도 없어요. 뽑은 기록은 이 기기에만 저장돼요.\n\n■ 광고 안내\n카드를 뒤집는 동안과 해석을 읽는 동안엔 전면 광고가 나오지 않아요.\n카드를 뒤집은 날 기록 탭으로 넘어갈 때 가끔 전면 광고가 나올 수 있어요.\n한 번 구매로 배너와 전면 광고를 없앨 수 있고, 질문 카드도 광고 없이 열려요.\n\n다크 모드를 지원해요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYqHu3y9b0u-N85-75Pw6AJX_fYA_2Sjt76iynSlTFe405zCh48qx6xRPtM-5iK78Yi3me9kxTizHnew7ILAkh6XyZZnbI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYrEAivkLfCQ0GTeQBuLQxAMHib8juble79v3xoKCfAjPnzFGaOV0Rc1o-2eFLWhbtRQjtxvkOq0vPBO8PT8Ayr4-kWbGo",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha2KBHSa6l-rVjWSnxrItkXQrnXNaSewY48sOH32o8MlQ9CIH5ttXWnlVNgp_QVCM0ssAdYRgnmqjpMKFwLYWsX3g8m9uag",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb43_-3xrH1LWQo5lqbj97ZTrJPzFX5ieBEwj7y_Ke43HOqzAAaVpDUQBn1YrRCbSj4lsoEJ-ss0Wtjh5MudJudGeR89Cht",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZCpmOi33fVX8XGK97USX-lZnfVCSfD5otyvWNcE2F_WZp10O5up-wWz11GZgIjyPXMpgj6q0vL5z1sA84rGk0Z2-B_NRg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbD73_dxFibVAvuryul5iF0q7UwhP-CrTCywI_YFcTK7kfCA328GdFshbmSvsHzn1jnfAim2np0Ij2mBOzTVxE41x2XBcpr"
       ],
       "details_version": 2
     }
