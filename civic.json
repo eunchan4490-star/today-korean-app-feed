@@ -1,10 +1,70 @@
 {
-  "updated_at": "2026-12-28T01:44:18.331186+00:00",
+  "updated_at": "2026-12-29T04:02:25.472287+00:00",
   "sources": {
     "dobong": "ok"
   },
   "index_only": true,
   "items": [
+    {
+      "_kind": "pain",
+      "problem_category": "civic",
+      "source_kind": "municipal_complaint",
+      "source_id": "dobong:12748990",
+      "title": "창동 신도브래뉴1차아파트의 지구단위계획 편입 및 특별계획구역 지정 검토 요청",
+      "description": "창동 신도브래뉴1차아파트의 지구단위계획 편입 및 특별계획구역 지정 검토 요청",
+      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748990",
+      "source_name": "도봉구 · 공개 민원",
+      "municipality": "도봉구",
+      "processing_status": "접수",
+      "created_at": "2026-12-29",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
+      "index_only": true
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "civic",
+      "source_kind": "municipal_complaint",
+      "source_id": "dobong:12748977",
+      "title": "화장실 손건조기 고장 수리 재요청",
+      "description": "화장실 손건조기 고장 수리 재요청",
+      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748977",
+      "source_name": "도봉구 · 공개 민원",
+      "municipality": "도봉구",
+      "processing_status": "처리중",
+      "created_at": "2026-12-29",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
+      "index_only": true
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "civic",
+      "source_kind": "municipal_complaint",
+      "source_id": "dobong:12748976",
+      "title": "방학동 모아타운 현재 동의율을 알고 싶습니다",
+      "description": "방학동 모아타운 현재 동의율을 알고 싶습니다",
+      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748976",
+      "source_name": "도봉구 · 공개 민원",
+      "municipality": "도봉구",
+      "processing_status": "처리중",
+      "created_at": "2026-12-28",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
+      "index_only": true
+    },
+    {
+      "_kind": "pain",
+      "problem_category": "civic",
+      "source_kind": "municipal_complaint",
+      "source_id": "dobong:12748963",
+      "title": "상아2차아파트 옆 우리은행365코너 앞 주차관련",
+      "description": "상아2차아파트 옆 우리은행365코너 앞 주차관련",
+      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748963",
+      "source_name": "도봉구 · 공개 민원",
+      "municipality": "도봉구",
+      "processing_status": "처리중",
+      "created_at": "2026-12-28",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
+      "index_only": true
+    },
     {
       "_kind": "pain",
       "problem_category": "civic",
@@ -17,7 +77,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-25",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -32,7 +92,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-24",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -45,9 +105,9 @@
       "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748928",
       "source_name": "도봉구 · 공개 민원",
       "municipality": "도봉구",
-      "processing_status": "처리중",
+      "processing_status": "완료",
       "created_at": "2026-12-24",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -62,7 +122,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-24",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -77,7 +137,7 @@
       "municipality": "도봉구",
       "processing_status": "처리중",
       "created_at": "2026-12-24",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -92,7 +152,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-22",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -107,7 +167,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-21",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -122,7 +182,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-21",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -137,7 +197,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-20",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -152,7 +212,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-19",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -167,7 +227,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-19",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -182,7 +242,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-18",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -197,7 +257,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-18",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -212,7 +272,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-17",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -227,7 +287,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-17",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -242,7 +302,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-16",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -257,7 +317,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-16",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -272,7 +332,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     },
     {
@@ -287,82 +347,7 @@
       "municipality": "도봉구",
       "processing_status": "완료",
       "created_at": "2026-12-15",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748683",
-      "title": "방학1·2구역 재개발 공람도서 일부 공개에 대한 시정 및 전체 공람도서 공개 요청",
-      "description": "방학1·2구역 재개발 공람도서 일부 공개에 대한 시정 및 전체 공람도서 공개 요청",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748683",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-15",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748678",
-      "title": "창동역 동측 공영주차장 앞 쓰레기 청소 관련",
-      "description": "창동역 동측 공영주차장 앞 쓰레기 청소 관련",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748678",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-15",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748677",
-      "title": "신호등,가로등 민원",
-      "description": "신호등,가로등 민원",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748677",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-15",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748666",
-      "title": "창동역 횡단보도 설치",
-      "description": "창동역 횡단보도 설치",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748666",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-14",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
-      "index_only": true
-    },
-    {
-      "_kind": "pain",
-      "problem_category": "civic",
-      "source_kind": "municipal_complaint",
-      "source_id": "dobong:12748655",
-      "title": "우이천 미관 개선 요청",
-      "description": "우이천 미관 개선 요청",
-      "url": "https://ceo.dobong.go.kr/bbs.asp?bmode=D&code=10000662&pcode=12748655",
-      "source_name": "도봉구 · 공개 민원",
-      "municipality": "도봉구",
-      "processing_status": "완료",
-      "created_at": "2026-12-14",
-      "collected_at": "2026-12-28T01:44:18.331186+00:00",
+      "collected_at": "2026-12-29T04:02:25.472287+00:00",
       "index_only": true
     }
   ]
