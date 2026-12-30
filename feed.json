@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-29T05:32:10.725725+00:00",
+  "updated_at": "2026-12-30T04:31:39.123271+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.neossamo.ai_trot_radio",
+      "title": "Ai 트롯 라디오 - 트로트 연속듣기",
+      "released": "2026-12-29T05:46:30Z",
+      "icon": "https://play-lh.googleusercontent.com/7VnBCFVm5DVHrkjt5ZfwAuZfD4I5ENfWak_dI4WbKpaRh1X9O7cvtGeH7t1pZqUeEHmWzKRDHAZQ_Lm9uZUVaBk",
+      "developer": "Factory 235",
+      "description": "흥겨운 음악과 함께하는 즐거운 일상!\n스마트한 대한민국 트롯 팬들을 위한 프리미엄 음악 서비스, 'Ai 트롯 라디오'입니다.\n\n신나는 정통 트롯부터 애절한 감성 트롯, 국악 트롯까지 언제 어디서나 끊김 없이 고음질로 감상하세요!\n\n★ 차량 안드로이드 오토(Android Auto) 완벽 지원\n- 차량에 연결하기만 하면 시동과 동시에 자동으로 신나는 트롯이 재생됩니다.\n- 운전 중에도 안전하고 편리하게 핸들 리모컨과 차량 화면으로 곡을 넘겨보세요.\n\n★ 취향저격 맞춤형 플레이리스트\n- 주간 인기 차트 : 지금 가장 사랑받는 인기 트롯 TOP 5\n- 신나는 트롯 : 졸음 운전 방지, 드라이브에 딱 맞는 신나는 트롯\n- 테마별 앨범 : 계절과 분위기에 맞춰 엄선한 트롯 컬렉션\n- 나만의 보관함 : 마음에 쏙 드는 곡은 '좋아요'를 눌러 나만의 재생목록으로 보관\n\n★ 매일 채워지는 무료 배터리와 출석 혜택\n- 매일 자정, 부담 없이 즐길 수 있는 무료 청취 배터리가 자동 충전됩니다.\n- 매일매일 출석 도장을 찍으면 보너스 완충 쿠폰을 100% 지급합니다!\n\n★ 어르신도 누구나 쉽게 쓰는 큰 글씨 & 직관적인 화면\n- 복잡한 회원가입이나 개인정보 입력 없이 즉시 사용 가능합니다.\n- 큰 버튼과 시원시원한 화면 구성으로 눈이 편안합니다.\n\n지금 바로 'Ai 트롯 라디오'와 함께 신명 나는 하루를 시작해 보세요!\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/nWmwYESEf_DVCqgb7o23ddHDJLtuKgcdJfDJAD5jbrILYqks896lzLfJGPn1OuVLtr19Dbzq3iD6EOFY_gEt",
+        "https://play-lh.googleusercontent.com/VSGSFmcnRyrrQL2CcD6fqIffbkdh8Koo57FDeM9taieDeySU0vM6riLexKJAN4Zf3EHAYq8lxm_lkKsVxWP1TIA",
+        "https://play-lh.googleusercontent.com/drZoNAT2c5J2iDGqrMi0hValDxNGJ5-9TXP7G20f32ZnEurXoz_x15vj8xCI7sfOo-1V9uWS3IUy_cMu-fAIDg",
+        "https://play-lh.googleusercontent.com/V1qC4pA3lI3Vl3Z3MwkPfMGE88eRF40jdbhoX1qKf4YOP4KOZeaUWVWwadfHq2gobIORq0J1dNy_uP17Ei_qaQ",
+        "https://play-lh.googleusercontent.com/d8rl3VZOAoHSexxHCOQhywUvPLw1LBgLsKVeO6VUm6mSm-0DJJ6CaMgIyh5_O033CrfDOZdktFhWRclWHLIt",
+        "https://play-lh.googleusercontent.com/9Su8Amum-XRucY2bGzpGNkkMiEVrFynOqqUXMzfcbcXnCS86IHCryrRGHMTPIMElH5SSx4jPYLDZBV5ICRUi"
+      ],
+      "details_version": 2
+    },
     {
       "id": "com.genieseoul.mansecalendar",
       "title": "만세력 음력달력 - 사주팔자 간지",
@@ -56,7 +73,7 @@
       "id": "io.oneulunse.tiger",
       "title": "하나 주면 안 잡아먹지: 호랑이 공포 게임",
       "released": "2026-12-26T02:22:58Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZrQzQNBosYtwtA4B-T1WY_RaWKCjFozv96zN6SpC8WeTkRFFSnj9nvABNtYY2Oz91GqHlr9YvlhiLEc3nywLn_DG-a0Q",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY5_d9oklR8oE59PriG7NNTCyhp8R-I_mCeRFJ5gvzdD7S_W3_gB9C_MacqZV9eG2C-vbpx_mZG4sHh22sh5PuS7KTGoA",
       "developer": "디프데이",
       "description": "\"하나 주면 안 잡아먹지!\"\n\n밤 산에서 캔 보물을 지게에 잔뜩 지고 내려오는데, 호랑이가 길을 막아요. 비싼 청자, 무거운 장독, 떡 하나. 무엇을 던질래요?\n\n던진 것은 호랑이가 펄쩍 뛰어 입으로 받아 물어요. 씹는 동안 뛰세요. 다 먹으면 또 와요.\n\n이렇게 해요\n- 한 손가락으로 끌어서 걸어요. 약초와 옛 물건 곁에 서면 저절로 캐서 지게에 쌓아요.\n- 짐이 무거울수록 느려져요. 초가 꺼지기 전에 산 아래 장승까지 내려와야 해요.\n- 호랑이가 막아서면 셋 가운데 하나를 골라 던져요. 싼 것은 금방 먹고 또 오고, 비싼 것은 오래 씹어요. 몇 초나 씹는지 카드에 적혀 있어요.\n- 산 아래 내려놓은 것은 안전해요. 한 번 더 올라갈지, 오늘은 그만할지는 내가 정해요.\n\n하룻밤은 3분 안팎이에요\n- 초는 세 자루. 깊은 밤일수록 값도 오르고 요괴도 늘어요.\n- 무사히 다녀올 때마다 덤이 커지고, 잡히면 덤이 날아가요. \"하나만 더\"가 제일 무서워요.\n- 사흘 안에 사또의 진상을 채워요. 다 내면 부적을 한 장 고르고, 새 고갯길도 하나씩 열려요.\n\n산이 다섯, 산마다 규칙이 달라요\n- 멧돼지는 땅을 긁으면 옆으로 비켜요.\n- 달걀귀신은 내가 멈추면 같이 멈춰요.\n- 어둑시니는 쳐다보면 커져요. 등지고 걸어요.\n- 도깨비는 셈이 거꾸로예요. 짚신을 주면 보물을 줘요.\n- 장산범은 까치 흉내를 내요. 말끝에 \"까악\"이 없으면 가짜예요.\n\n혼자 해도 심심하지 않아요\n- 까치가 옆에서 날며 위험을 알려 주고 놀려요.\n- 지게, 짚신, 초, 호미, 떡을 장터에서 키우고 부적 열두 장을 모아요. 한 번 산 것은 잡혀도 남아요.\n- 산마다 엄마가 남긴 물건이 하나씩 있어요. 다섯 개를 모으면 엄마가 어디로 갔는지 알게 돼요.\n- 하루 한 번 「오늘의 산」. 모두 같은 산, 같은 장비로 올라 몇 냥을 지고 왔는지 자랑해요.\n\n알아 두세요\n- 가입이 없고 인터넷 없이도 할 수 있어요. 게임 기록은 휴대폰 안에만 있어서 앱을 지우면 함께 지워져요.\n- 광고는 두 곳에서만 나와요. 셋째 밤부터 밤과 밤 사이에 가끔 나오고, 잡혔을 때 광고를 보면 잃은 짐의 절반을 하루 한 번 찾을 수 있어요. 산을 오르는 중에는 나오지 않아요.\n- 파는 것은 두 가지이고 한 번 사면 계속이에요. 광고 제거, 그리고 모습만 바뀌는 달래 설빔. 뽑기 상품은 없고 힘을 파는 상품도 없어요.\n- 어두운 산, 갑자기 나타나는 호랑이, 꿀꺽 삼키는 장면이 나와요. 피나 잔인한 장면은 없어요.\n----",
       "screenshots": [
@@ -520,87 +537,6 @@
         "https://play-lh.googleusercontent.com/emBmYYov7mcW-fsW32-fYGiNbBNWSGU1q7rNrJPc9f-guXconyXEvSuCYX-R4KDohwdrRne39lUxPgmr5CHB",
         "https://play-lh.googleusercontent.com/MU9JO9nvBxdXFzTTECERHCfRciVrWbQFifYbK257aooy4QXOcPbcFyZXmzQl6_n9qJ13HnhtA9kLsKJyqU-k6w8",
         "https://play-lh.googleusercontent.com/4k_fLn7gJuxaT8fi0qCQBS-N_fgTyu1QMfttH7Qw7b8Yhd-Yc-OR0RVLBcljoNOvssRcAHeyRG9hqr0sVEDN6WI"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.finwise.moneywise",
-      "title": "머니와이즈 - 대출 이자 계산기",
-      "released": "2026-12-22T15:02:38Z",
-      "icon": "https://play-lh.googleusercontent.com/tpQlN1Q9d5OOPd_U0prase8iEe-yEaNhaIVzXPJtVyh9PNe8b5oB5jdyHYRBJgHcC3AEdbFdI6Avl6bbzYyz",
-      "developer": "FinWise Labs",
-      "description": "안전하고 현명한 금융 생활의 파트너, 머니와이즈!\n급하게 필요한 자금 계획을 세울 때, 가장 중요한 것은 ‘내가 매달 부담 없이 갚을 수 있는가?’를 정확히 파악하는 것입니다.\n\n머니와이즈는 복잡한 대출 이자와 상환 계획을 간편하게 시뮬레이션하고, DSR(총부채원리금상환비율) 진단으로 무리한 대출을 예방할 수 있도록 돕는 필수 금융 시뮬레이터 앱입니다.\n\n[주요 기능]\n- 대출 이자 계산기: 원리금균등, 원금균등, 만기일시상환 등 다양한 조건별 월 상환금 및 총 이자 계산\n- DSR 상환능력 진단: 나의 소득과 부채를 바탕으로 한 객관적인 상환 여력 분석\n- 맞춤형 금융 가이드: 안전한 금융 생활을 위한 유용한 상식 및 정보 제공\n\n[이용자 보호 및 금융 정책 준수 안내]\n- 머니와이즈는 직접 대출을 판매, 알선 또는 중개하지 않습니다. 본 앱은 순수한 금융 계산, 시뮬레이션 및 교육 정보를 제공하는 금융 유틸리티 도구입니다.\n- 대출 기간: 최소 91일(3개월) ~ 최대 60개월(5년)\n- 최고 연이자율 (APR): 법정 최고금리 기준 연 20% 이내 (시뮬레이션 예시 계산 기준)\n- 수수료 및 부대비용: 대출 실행 시 금융기관별 조건 적용",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/rN9OpjUyjA8YRDeTMbuE4xQnssrnTCrKTEzoVjKiZcxXLxCwEpfvqOnvNTGQ2NqbeQ6_O0WpcSWOugSV0SUQ",
-        "https://play-lh.googleusercontent.com/d1HzXnMbLwal5VZ_LfrHKWXMJUFiAL8baAMrQoNIVVHMJMtXTNl8JKhxcvKZP_bungsohUUQy-w-xkFh5c8w",
-        "https://play-lh.googleusercontent.com/it41xccSWGSHUBNas0GeaT64-N3sWXir_0ER6r0bxBYCY3I_Z2MTPnAhRgkTKaJiAx-ZmF9XHkbqmz5ylf-yYA",
-        "https://play-lh.googleusercontent.com/ZG-QMsf_zjrN_UxIrY_pab9Fd3jnIKpepOK6h22_6vgWlUk5YGZ1QrVBLXQO5AMZqV9W-K5RfAezSgJSPbCm",
-        "https://play-lh.googleusercontent.com/rN9OpjUyjA8YRDeTMbuE4xQnssrnTCrKTEzoVjKiZcxXLxCwEpfvqOnvNTGQ2NqbeQ6_O0WpcSWOugSV0SUQ",
-        "https://play-lh.googleusercontent.com/d1HzXnMbLwal5VZ_LfrHKWXMJUFiAL8baAMrQoNIVVHMJMtXTNl8JKhxcvKZP_bungsohUUQy-w-xkFh5c8w"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.gsylab.bujobook",
-      "title": "경조사 장부 - 축의금, 조의금 기록",
-      "released": "2026-12-22T13:30:17Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYk3KeQkBe5-lLT_V15tbxAWNlm37M4-PFrJXA8gBxO-MxUeZ7vh9ypdwlSuWipHh_-nPDhVyzCbTQaOo-DOUrLwt8Nivgd",
-      "developer": "jhj10160221",
-      "description": "경조사 장부는 축의금과 조의금 등 경조사에서 주고받은 내역을 기록하는 앱입니다.\n\n주요 기능\n• 이름, 관계, 금액, 날짜, 메모를 입력해 경조사 기록을 남길 수 있습니다.\n• 연락처에서 이름을 골라 기록에 사용할 수 있습니다.\n• 기록은 기기 안에만 저장됩니다.\n• 입력한 기록은 서버로 전송되지 않습니다.\n\n앱에는 광고가 포함되어 있습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaqgi95RYZfoM1jzaz8qWtLDKouk28eWp4hyDUCit1zA0BzHIghJEZ7fr2FNOkclhQYWqD8gbptssltuCLl-FpnghoMSNGD",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb7wLawikjQkCboW6W9AmF7FEO7whrCUqyQGQ8nD7e3zsPdzpat0JKW0zp6TxKRsXidDI80xRYPfTQfMpOkQ6eMOX8flj4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZCJD2-CUqX5pjNpqK_8AXrbnh7v7urJPTzBnkWa1pG8vyt2A5xyfh4-W8iOXvAIzHoIuMmGKfE9_pCR2kQABYv_DlK1Vw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.lumanlab.kidscheck",
-      "title": "위키 - 위닛 키즈체크",
-      "released": "2026-12-22T06:01:02Z",
-      "icon": "https://play-lh.googleusercontent.com/gjkDUf8HKwus1MYB3SpVeq6I1bsR4yNTWH3vxPof0UyPgzcgv7qjFGw1la8gOqdvm0ltBpcPveQYYF75uSGgRw",
-      "developer": "LumanLab",
-      "description": "위키는 보호자가 집에서 우리 아이의 발달 모습을 쉽게 살펴볼 수 있도록 돕는 영유아 발달 체크 앱입니다.\n\n“우리 아이, 지금 잘 크고 있을까?”\n월령에 맞는 문항과 과제로 아이의 일상 속 발달 신호를 함께 찾아드려요.\n\n■ 이런 분들께 추천해요\n• 아이의 발달이 궁금한 보호자\n• 영유아 건강검진 전에 미리 살펴보고 싶은 분\n• 설문, 대화, 사진 중 편한 방식으로 시작하고 싶은 분\n• 검사 진행 상황과 결과를 한곳에서 보고 싶은 분\n\n■ 세 가지 방법으로 시작할 수 있어요\n\n1) 설문으로 간편하게\n보호자가 아이의 모습을 보며 문항을 체크합니다.\n대근육, 소근육, 인지, 표현언어, 수용언어, 사회성 등 발달 영역을 월령에 맞게 살펴볼 수 있어요.\n\n2) 챗봇으로 대화하듯\n사회성 검사는 챗봇과 대화하며 진행합니다.\n18~23개월, 24~35개월, 36~41개월처럼 추천 월령에 맞춰 아이의 사회성 모습을 함께 살펴봐요.\n\n3) 사진으로 과제 제출\n가로선 그리기 같은 소근육 과제를 사진으로 제출하면, 안내에 따라 분석을 진행하고 결과를 확인할 수 있어요.\n\n■ 위키에서 할 수 있는 일\n• 아이 월령에 맞는 발달검사 신청\n• 진행 중인 검사와 완료한 검사 한눈에 확인\n• 발달검사 결과 리포트 확인 및 공유\n• 사회성 검사 결과와 대화 내용 저장\n• Google 계정 연결로 구매·검사 내역 안전하게 보관\n• 문의하기와 약관·개인정보 안내 확인\n\n■ 이렇게 이용해요\n1. Google 계정으로 로그인해요\n2. 아이 정보를 입력하고 월령에 맞는 검사를 골라요\n3. 설문, 챗봇, 사진 중 원하는 방식으로 진행해요\n4. 검사가 끝나면 결과와 리포트를 확인해요\n\n■ 꼭 알아두세요\n위키의 검사는 아이의 발달 모습을 보호자와 함께 살펴보기 위한 체크 서비스입니다.\n\n이 앱은 질병의 진단·치료·예방 등 의료 목적이 아니며, 의료기기가 아닙니다.\n결과는 특정 질환이나 발달 지연을 진단·선별·판정하지 않습니다.\n\n아이마다 발달 속도와 모습은 매우 다릅니다.\n한 번의 응답이나 한 장의 사진만으로 아이를 판단하지 않으셔도 됩니다.\n\n아이의 발달이 궁금하거나 걱정되시면 영유아 건강검진 또는 소아청소년과 전문의와 상담해 주세요.\n\n■ 계정과 개인정보\n검사 신청, 결과 보관, 구매 내역 확인을 위해 Google 로그인이 필요합니다.\n개인정보와 민감정보는 서비스 제공에 필요한 범위에서만 처리하며, 자세한 내용은 앱 내 개인정보 처리방침과 민감정보 처리방침에서 확인할 수 있습니다.\n\n우리 아이 발달, 위키와 함께 차근차근 살펴보세요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/5PDUm9aHIlugoPro474V-fow9o4zkSmd6ZjnOqoR375wFG-qjt7l7F29Gvp9pXjksat1bmyLz2MOQdf1zlmLKvc",
-        "https://play-lh.googleusercontent.com/pX26GkO_f6HMAzwAd5GqmD2yCsWDI2NloYi76zhN1ExkpM1Z147nbUgSEqb9woiwNlZCvMMKIdO15gblaSczY0A",
-        "https://play-lh.googleusercontent.com/CfCbDCzkBEsbEkd_L6hJwWaYZFekYm2UBIxnqOm8hyBudhxFssdZMyJo49t-VeyZPiZpN3eyav7Dgz2hRet2pQE",
-        "https://play-lh.googleusercontent.com/Dv0ZSp-Bx40LAwlcwzJF3l2kvov543EYMHc9z5ccHGmkGBJED7RnLso96q4dMKrMhexnpB1xaEmC5IeZaVDbCA",
-        "https://play-lh.googleusercontent.com/BFdH5NY-XjFHsMHXHVuGhpAScN2NI9f642nWE3rVBTp-9o1relIgSQ_bHHVYPBRCAq37AeULbtPjMHOzXvJjE6U",
-        "https://play-lh.googleusercontent.com/GT0Vd6VyrV5Xkbu2eqdRTVafhyabr_xojOzYY2Gj7W-iFNj4h59ARkTr2NTLIpQUEHPA_yzP_4rvlxxGQptVvuE"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.moonrise.oltv",
-      "title": "실시간 TV - 올티비 전국 TV 방송·편성표 알림",
-      "released": "2026-12-22T05:14:48Z",
-      "icon": "https://play-lh.googleusercontent.com/Q0TOnBRsJdEAucniDD7hHtqM0yvnXLrRZmMC-WHGoYzmjItPgk01UJnL8EQHLcbPTCqs2XCV1Hooi9wqxzJ_",
-      "developer": "moonrise",
-      "description": "📺 올티비 - 전국 TV 라이브 방송과 편성표를 한 곳에서\nKBS, MBC, SBS, EBS 등 지상파부터 종편, 뉴스·경제 채널까지,\n지금 하는 방송과 오늘 편성표를 무료로 확인하세요.\n━━━━━━━━━━━━━━━━━━\n🎬 주요 기능\n• 전국 TV 편성표 한 곳에 — 지상파, 종편, 뉴스·경제 주요 채널을 한 화면에서\n• 지금 방송 — 채널별로 지금 하는 프로그램과 다음 프로그램이 한눈에 보여요\n• 바로 시청 — 방송 중인 프로그램을 누르면 방송사 공식 라이브 페이지로 이동\n• 방송 알림 — 정각, 5분·10분·30분 전에 알려드려요\n• 즐겨찾기 — 자주 보는 채널을 모아 빠르게 접근\n• 홈 화면 위젯 — 즐겨찾기 채널의 지금 방송을 홈 화면에서 바로\n• 프로그램 검색 — 보고 싶은 프로그램이 언제 하는지 찾기\n• 다크 모드 — 어두운 환경에서도 눈이 편해요\n━━━━━━━━━━━━━━━━━━\n📡 지원 채널\n▸ 지상파: KBS, MBC, SBS, EBS 등\n▸ 지상파 계열: KBS라이프, MBC드라마, SBS Plus, EBS PLUS1 등\n▸ 종합편성: JTBC, TV조선, 채널A, MBN 등\n▸ 뉴스·경제: YTN, 연합뉴스TV, 한국경제TV, 매일경제TV 등\n━━━━━━━━━━━━━━━━━━\n👴 시니어 친화 디자인\n• 큰 글꼴과 직관적인 버튼 배치\n• 간결한 화면 구성으로 누구나 쉽게 사용\n• 글꼴 크기 조절 가능\n━━━━━━━━━━━━━━━━━━\n💡 이런 분께 추천해요\n• \"지금 TV 뭐 하지?\" 궁금한 분\n• 좋아하는 프로그램 시작 시간을 놓치기 싫은 분\n• TV 없이 휴대폰으로 방송을 보고 싶은 분\n• 부모님께 간단한 편성표 앱을 추천하고 싶은 분\n\n편성 정보는 각 방송사가 공개한 편성표를 바탕으로 하며 실제 방송과 다를 수 있습니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/73goyBNfpeSRYDiwVpYvJaqBoFdz6ywxNAzDnVCaRr4E7KYtxHoGa4jIH7ywSuBqCkggrPdLuBhV-aGy4Mx0G8g",
-        "https://play-lh.googleusercontent.com/n9CE_OOOr5Lzr3FSsTNZfXNh5CfQIIfhXzWfuVsbiWNft2hTfeg5HV7Nn697Lx39qASoYC-H4XX7HLq-5k5FJA",
-        "https://play-lh.googleusercontent.com/Rn3YqGuFBKfKNFg8sfbrwfeMKSl_k6Wdq3IOm6IcbJqSifs8qpfwJCOtBbC_5LRV1fnf5ltOFC0pPrlJMtk5",
-        "https://play-lh.googleusercontent.com/rJnsP4I9Pm9vYaXVGalY1_pwlozQB2n_5r6uSEEbacUa-rrB8xthmcQj4LrC_FfXWdO-Syt0m8wH255cZx1jHg",
-        "https://play-lh.googleusercontent.com/3KWLh4Vcpc-qZL9QR2EjlTV--LCWvnZLwik5FS-JEf0_yawsKPLHeWzE_4FGibFyXwzWruX7VK83OBOImPR7"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "net.daydreamfactory.veil",
-      "title": "Veil - 감성 필름 카메라 & 필터",
-      "released": "2026-12-22T03:31:34Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ3huIUZjBaUeXvCc16mOZAEyZBhoKbREALyI0InV3WeQVgmO3DRDsBpHvqM7s03mDl5nTB3L7hjy5yhl9aDorZw3DeyBI",
-      "developer": "Daydream Factory",
-      "description": "Veil은 평범한 사진에 부드러운 빛과 빈티지 색감을 입히는 감성 필름 카메라예요.\n필름 필터를 보면서 바로 찍거나, 갖고 있는 사진을 불러와 사진 편집과 보정으로 천천히 다듬어 보세요.\n\n■ 분위기를 보며 찍는 카메라\n장면을 고르면 색과 빛, 질감이 화면에 바로 입혀져요. 렌즈 느낌과 밝기, 색온도도 찍기 전에 조절할 수 있어요.\n\n■ 19가지 필터와 세밀한 보정\n필터 강도, 밝기, 대비, 따뜻함, 채도, 빛 번짐, 그레인을 조절하고 원본과 바로 비교해요. 실행 취소와 다시 실행도 돼요.\n\n■ 자르기와 구도\n드래그로 위치를 옮기고 확대하고, 회전과 수평을 맞춰요.\n\n■ 나만의 프리셋\n마음에 든 보정값을 저장해 두고 다른 사진에 같은 분위기를 입혀요.\n\n■ 프레임 스튜디오\n인화지, 여백, 갤러리 스타일의 종이 프레임에 제목과 문구를 더해 한 장으로 완성해요.\n\n■ 12컷 기억 롤\n필름 한 롤처럼 열두 장을 채우고, 한 장의 콘택트 시트로 모아 봐요.\n\n■ 히스토리\n저장한 작업을 다시 열어 원본에서부터 이어서 편집해요.\n\n■ 사진은 기기 안에서만\n로그인이 없어요. 사진은 기기 안에서 처리되고 서버로 올라가지 않아요. 원본은 그대로 두고 새 사진으로 저장하며, 저장한 사진에는 촬영 위치 정보를 넣지 않아요.\n\n■ Veil Pro (선택)\n기본 촬영과 편집, 저장은 무료이고 워터마크가 없어요. 추가 장면 팩과 일부 기능은 한 번 결제하는 일회성 구매로 열 수 있어요. 구독이 아니에요.\n\n앱에 들어 있는 샘플 사진은 AI로 만든 이미지예요.\n\n이용약관: https://daydreamfactory.net/veil/terms\n개인정보처리방침: https://daydreamfactory.net/veil/privacy\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaO39efeMCxXk6SQOGPpOmRGLTxQrgmbDLMF0nXEyH59EzL8cukKUOqxu07docfj3zfgxfwcp6vyyMPLqZxcvvzwqbYgQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbMnUgncb2nlF8LDcLN0zXQ2B-knFU6nJSlK8Qcqlk1O4zGY0GD6HSbs6FDIY6KKU4WX47bfBaW_bWYkGl11-t2yHQZWA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaSq4qa0BeTog2L-pzAgBRNu-_ruEhyAaMFfpBzCJ1A5Eu-MskC8VBvlWoRdfoMINmTNd4AngYnzf1ecuVZWw4_E5D3Pl1-",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZVPoRkO3J2AKUmIdPrd7n1H1qJnZ0qOQoYMyhTc1aTQ3Wx1LoUJcaTTWUKM1wssYHv3L2peGAQW2vbtHzgB1DSSFiERw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbdZyUZOsMfWMB5IqanHdmK1pBUiuqQ4NSL7LmcZxQWfx110I19PhWB3ZJ5o4mevv01nDT0dpmJnDBkiYbq_tIrQ9vhZg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYxRj8VMzgbQzY9hx6Lsnk4yjraxf3JNCIVpaHh54K5ZM6JggWEwANzqums9tc8O5zqFxXLFg07XW1CaTbEItjvpyYdQA"
       ],
       "details_version": 2
     }
