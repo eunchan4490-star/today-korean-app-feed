@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T04:31:39.123271+00:00",
+  "updated_at": "2026-12-31T04:40:06.755250+00:00",
   "source": "Play API",
   "apps": [
+    {
+      "id": "com.tutti.classic",
+      "title": "꿀래식 | 클래식 공연 일정 티켓 오픈 알림",
+      "released": "2026-12-29T16:49:48Z",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha2O1oq4Mxg_eEg1oVGHHmuGS7zetGFlrPSjErW_7dbt80OmoCaiv4yRaV56sclN7JOQMcrqjTjOYunT6uh9UIuzFZJSw",
+      "developer": "꿀래식",
+      "description": "이번 주 예매가 열리는 클래식 공연을 달력에서 한눈에. 관심 공연에 꿀을 바르면 선예매·일반예매가 열리기 전에 알려 드려요.\n\n클래식 공연 일정과 티켓 오픈을 한곳에서. 꿀래식은 전국 공연장의 클래식 공연을 매일 모아 달력으로 보여 드립니다.\n\n■ AI 꿀비에게 물어보세요\n· \"이번 주말 서울 피아노 공연\"처럼 말하듯 물어보면 공연을 찾아 드립니다.\n· 찜과 알림, 티켓북 기록도 말로 부탁할 수 있습니다.\n\n■ 공연 일정과 예매 오픈, 두 가지 달력\n· 예술의전당, 롯데콘서트홀, 세종문화회관을 비롯한 전국 공연장의 오케스트라, 실내악, 리사이틀, 오페라, 발레 공연을 날짜별로 봅니다.\n· '예매 오픈' 달력에서는 선예매와 일반예매가 열리는 날을 미리 확인할 수 있습니다.\n· 장르, 지역, 공연장으로 원하는 공연만 골라 볼 수 있습니다.\n\n■ 곡목과 캐스팅까지 자세하게\n· 연주곡, 연주자와 단체, 지휘자를 공연마다 정리했습니다.\n· 오페라와 발레는 배역별 캐스팅을 확인할 수 있습니다.\n· 예매처 바로가기로 예매 페이지까지 한 번에 이동합니다.\n\n■ 놓치지 않는 티켓 오픈 알림\n· 관심 공연에 꿀을 바르고 알림을 켜면 예매가 열리기 전에 알려 드립니다.\n· 작곡가나 연주자 이름으로 키워드 알림을 걸어 두면 새 공연이 올라올 때 알려 드립니다.\n\n■ 나에게 맞는 공연 추천\n· 간단한 취향 검사로 좋아할 만한 공연을 골라 드립니다.\n· 할인 프로필을 설정하면 내가 받을 수 있는 할인과 선예매를 공연마다 보여 줍니다.\n\n■ 나만의 관람 기록, 벌집\n· 티켓을 촬영하면 관람 기록이 벌집에 쌓입니다.\n· 월별·연간 관람 횟수와 지출을 한눈에 볼 수 있습니다.\n\n■ 로그인은 선택\n· 로그인 없이 모든 기본 기능을 쓸 수 있습니다.\n· 카카오나 Google로 로그인하면 앱과 웹(kkulassic.com)에서 기록이 이어집니다.\n\n※ 공연 정보는 공연장과 주최 측 사정으로 바뀔 수 있습니다. 예매 전 예매처 공지를 확인해 주세요.",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYVZhdXv0yFFA3jRfxR5AaWDlNrRcDRn-VGZ2IJKC8rQ4mDkuKcYdUWSnBtlk0Puw6coaCOCbhQGb8Rb_NEyz9EZHEaUQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaT7C7P4hJt5Y3MDzdWQgFAOuhOQa2_r1Wh1bP9_dNLWIyl0jkwJLqRiBb4jNAlWIElCbJ0neX6OPjgsDieD72pC3uKLzY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY17X7beoXzLSTKHMYZ_BkvjNCr_lKMw_SpPj8-jJinLMUWO1Xm6VxTIxxVaU08zfC099k4trnlQZuHvtuVocof5K5m0g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYyaXQpDi1p721AvHofWFVu_SMV23em1mcKwRUzbLYn1CMp0SUTyaA9UIKs9YtixrlCu-h9OHmT66DY20VPn43HJ4lG094",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ9Ga3uNhirVSwmmopT87Su7pHx0BnzRYHU7cT5ksQRLgcATOqyqPnog_FDQ1DlmcHCEf0jY19ztSeWIYhOm7NL8SEgEF8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb87nKX0ekIYoCZBtwXMvsFLUFRb4yYS-my6LnTN993H6MGi0W0a3xZe1Rd3xA2FRMUSRsSsX88_0AB20iMPvsqi8wvVjK-"
+      ],
+      "details_version": 2
+    },
     {
       "id": "com.neossamo.ai_trot_radio",
       "title": "Ai 트롯 라디오 - 트로트 연속듣기",
@@ -16,6 +33,23 @@
         "https://play-lh.googleusercontent.com/V1qC4pA3lI3Vl3Z3MwkPfMGE88eRF40jdbhoX1qKf4YOP4KOZeaUWVWwadfHq2gobIORq0J1dNy_uP17Ei_qaQ",
         "https://play-lh.googleusercontent.com/d8rl3VZOAoHSexxHCOQhywUvPLw1LBgLsKVeO6VUm6mSm-0DJJ6CaMgIyh5_O033CrfDOZdktFhWRclWHLIt",
         "https://play-lh.googleusercontent.com/9Su8Amum-XRucY2bGzpGNkkMiEVrFynOqqUXMzfcbcXnCS86IHCryrRGHMTPIMElH5SSx4jPYLDZBV5ICRUi"
+      ],
+      "details_version": 2
+    },
+    {
+      "id": "com.mybin.lifecalc",
+      "title": "다담은계산기 - 모든 필수 계산기 (팁, 환율, 대출)",
+      "released": "2026-12-28T15:00:04Z",
+      "icon": "https://play-lh.googleusercontent.com/piYcODml2Xph9K1yFayUZa7_b-ikE0W4GHQXWL6EWge3iGRVZqte9KnOT7vi94grCR9INS-cINrZDs4u0AJp",
+      "developer": "온하루웍스",
+      "description": "단 하나의 앱으로 일상의 모든 계산을 해결하세요. 다담은계산기는 단순한 계산기를 넘어 당신의 삶을 더 스마트하게 만드는 필수 도구 모음입니다.\n\n💰 금융 및 경제\n* 대출 계산기: 원리금 균등, 원금 균등 상환 방식 완벽 지원.\n* 예적금 계산기: 과세/비과세 선택, 만기 수령액 확인.\n* 급여 계산기: 실수령액, 4대 보험료 자동 계산.\n* 수익률 계산기: 주식, 코인 매매 수익률 및 목표가 설정.\n\n🛍️ 스마트한 쇼핑\n* 할인 계산기: 할인가, 원래 가격, 할인율을 한눈에.\n* 단가 비교: 대용량 vs 소량, 어떤 것이 더 저렴한지 즉시 비교.\n* 팁 계산기: 인원수별 팁 분할 및 깔끔한 정산.\n\n✈️ 여행 및 해외 활동\n* 실시간 환율: 전 세계 환율 정보를 실시간으로 업데이트.\n* 세계 시간: 주요 도시의 시차와 현재 시간 확인.\n* 단위 변환기: 길이, 무게, 넓이, 부피 등 모든 단위 지원.\n\n🚗 드라이빙 및 이동\n* 유류비 계산기: 주행 거리와 연비에 따른 유류비 예측.\n* 자동차 연비: 주유량과 주행 거리로 측정하는 실제 연비.\n\n🏥 건강 및 여성 건강\n* 비만도(BMI) 계산기: 체질량 지수를 통한 건강 상태 체크.\n* 배란일 계산기: 임신 가능일과 생기 주기를 관리하는 스마트 캘린더.\n\n📅 일상 및 기념일\n* 나이 계산기: 만나이, 한국식 나이, 띠별 특징까지.\n* 디데이/날짜 계산기: 소중한 기념일, 전역일, 출산 예정일 관리.\n* 양음력 변환: 전통적인 기념일을 위한 완벽한 변환.\n* 더치페이: 복잡한 정산도 깔끔하게 공유.\n----",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/WSaKZN_EPu-1oW3L4iDTGzz429pYxq167ePGz5wgChjlLF7XDDLcwmFoPXDrDt5jdBihXa99MLdLL3O3giGnjg",
+        "https://play-lh.googleusercontent.com/HZQOZBhOPU48lKGYPwqTtL3NftgeIw3lQqvvllPqXQ3ejtlI4qs0r5AJhfgbUVjG6KbiZehy4Zm78sbcYe2Wuw",
+        "https://play-lh.googleusercontent.com/95JvYX_OV455d5jFGFzHl44fUsWUP13nJfFk37OTOa0X-IIF7fL7VSDqpf8ZEApgeS53FF1Sg65oZkEcJfljC9k",
+        "https://play-lh.googleusercontent.com/U2h4ir54k8XsEd-TiiO1he8S9q9jKSg2Iec9d57oSx_-WOq8KllVTMVCVynku6TxciG3n_cUoA-69cXZswrXPA",
+        "https://play-lh.googleusercontent.com/fDkgujYFrcPwiGj0MEXq_RBukd9O8pJRnoxKLKYKoXzQFVsP1uNAKaluRNaswpHZUZrocXH8FrpRhjnLaBuwag",
+        "https://play-lh.googleusercontent.com/t9RdF29FLTEItuh8FCdBQPtiV6-n4znGxoY_QKsIswbm0luftPzPfCkinc8w7RL5JysXCKw3Hz_wKqHzQW2EvA"
       ],
       "details_version": 2
     },
@@ -233,22 +267,6 @@
       "details_version": 2
     },
     {
-      "id": "kr.younglae.mythdefense",
-      "title": "세계 의인 수호대",
-      "released": "2026-12-25T06:02:25Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha3cxjQGWm7pk0wX8jDpKn7IdCQ-Nh8ZwfJSWLZpSOdjHjSnTav3al6zVMY2wSg4rVJw1KaN7ZB0YF-6oxu3PSpkm8Ma_k",
-      "developer": "제이와이팩토리",
-      "description": "하늘이 갈라지고 외계인이 쏟아집니다.\n세종대왕, 이순신, 유관순부터 세계의 영웅까지 — 의인들이 다시 일어납니다!\n\n■ 5줄 라인 디펜스\n기운 방울을 눌러 모으고, 의인을 배치해 외계인을 막으세요.\n\n■ 12개국 의인 120명\n의인마다 다른 역할, 속성, 필살기. 한 판에 최대 12명을 데려갑니다.\n\n■ 신중한 선택\n의인은 한 판에 한 번만 나섭니다. 쓰러지면 '부활 물약' 없이는 돌아오지 않습니다.\n\n■ 26장 260판\n세계지도를 따라 77종의 외계인과 맞서세요. 판마다 다른 규칙이 기다립니다.\n\n■ 성장\n레벨업, 각성, 진화, 장비 25종, 출석 보상.\n\n※ 광고와 인앱 구매가 있으며, 골드로 여는 상자에는 확률형 보상이 있습니다(확률은 게임 안에 표시).\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYCa3mtgeNASMVi4Irr-GUzBLspjG9x7IvlUpwpUXI66Q8oNL8U6pWQlrLkCLJmycfgU4rLvnA7y4vfy26cr0JxZli-hkc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYy3P0GxnCUKIp3pqqbDGA_5Zn8Ta5umeQmE9xRzyRUteZylOf2_UftFEYpTdreKQBjjlVE6TDpaOxwvT99hMBvhjgwYH8Q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbvz11Hh2WqbehgrAnpHS_3a7OWeCRInAolpxQMsvb2cVNtaiBYdGnO2zKXkE4OhPz0TzpCTG0YnNDVeLVYgrAMDJXQWlQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYTDoA-WWRyB6e4-aHRbSt2Nmp-u1YqWXiaGkYSAZzqGPnkyOeao8dRTsS1l-Y5DInEJxnNxoflI3IGx8Ywdg2a7Kwp3Azc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaz6gG8p3fYMaTM_O96OZBAnDj8KE487nrsLjsOr2JbkftdDa7-dD9-ysT2Rj7Em3m4-EBf65_RAnCKGNHjrSA-BE-DNJo-"
-      ],
-      "details_version": 2
-    },
-    {
       "id": "com.parkgolf.app",
       "title": "마이파크골프 - 스코어, 조 편성, 골프장 찾기",
       "released": "2026-12-25T04:02:01Z",
@@ -313,230 +331,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphbb-jQuUr_9bd98VQekbRHJ4QNIH1hQVr-F5TCPolGq6Tj-6zGcNJuu9jCwOabmR76frV7OcYUSIcpvDMF6v7d--88NKRNq",
         "https://play-lh.googleusercontent.com/pcsb/AEecphYd1ZDP3xophZ3YybZSJvXjgiG1qa-lTgiiHKd6hagz7hzZ2xsddlxJ_FQZZeTjCa9f-5T1ez3rltV-dLynVNgZ6lngQF48",
         "https://play-lh.googleusercontent.com/pcsb/AEecphb8Bmkdt1k2k_XsAWlZHXcpAv2nMeMZX4oCjAaFwoqe3A1H5tTGc0NC2B20wALXt0ZonHmeGUEdwU4uXDLMMUGMU4jacA"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.clipbab.app",
-      "title": "ClipBaB - 요리 영상 레시피 노트",
-      "released": "2026-12-23T22:09:09Z",
-      "icon": "https://play-lh.googleusercontent.com/kBsDkOg5G_nqEUzw0OWMpmz39VaWj4h2bl28291KlK4Mw1LW-sjYsW4U1WqyeRbxDAQXY3M9sxcy_hBD2jQd_w",
-      "developer": "whitelhg",
-      "description": "유튜브에서 보고 맛있게 해먹은 그 요리, 다시 찾으려면 영상을 처음부터 돌려봐야 했나요?\nClipBaB는 유튜브 요리 영상을 재료와 조리 순서가 정리된 레시피 카드로 바꿔 드립니다.\n\n■ 링크 하나로 레시피 정리\n유튜브 앱에서 [공유] → ClipBaB만 누르면 끝. AI가 영상을 보고 재료, 분량, 조리 순서를 정리해 드려요.\n한 영상에 여러 요리가 나오는 모음 영상도 요리별로 나눠 줍니다.\n\n■ 영상의 그 장면으로 바로\n조리 단계마다 영상 시간이 붙어 있어서, 누르면 유튜브의 해당 장면으로 바로 이동해요.\n\n■ 나만의 요리 기록장\n\"해먹었어요\"를 눌러 날짜, 별점, 메모를 남기세요. \"간장은 반만 넣었더니 딱 좋았음\" 같은 내 경험이 쌓입니다.\n\n■ 다시 찾기 쉽게\n요리 이름, 재료, 채널, 메모로 검색하세요. \"두부 들어간 거 뭐였지?\"도 바로 찾을 수 있어요.\n\n■ 내 입맛대로 수정\nAI가 정리한 레시피를 직접 고칠 수 있고, 언제든 원래대로 되돌릴 수 있어요.\n\n■ 가입 없이 바로\n회원가입이 필요 없고, 저장한 레시피와 기록은 내 폰에만 저장됩니다.\n\n※ 레시피 정리는 영상 내용을 AI가 분석한 결과라 실제와 다를 수 있어요. 요리 전에 영상으로 한 번 확인해 주세요.\n※ 원본 영상의 저작권은 각 크리에이터에게 있으며, ClipBaB는 항상 원본 영상으로 연결합니다.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/1G4P64nlTysJhORKS1ew275nJp_ezoRBF2CzEEpE5kM8FV1gYw6yWF9E5KUoXJTxzdXwIdZhHMSWJeXh3tc9TEo",
-        "https://play-lh.googleusercontent.com/mOwRFqeCcsA-3I_WVmNNSSPZEHpqNyMLdNv8CZ_qOUtzTTE9BUVNwNX71nC6HYN0-ughOEc9P2RoMctLbl5hc1M",
-        "https://play-lh.googleusercontent.com/H1cCs3BzEvnKNBRWe0cQf0Ozi3LHsnf6RQMM8isY5d_-K3bByQvbyyKSt_AqDxuVkQRyrzzIz6_wIEbpIuWvdw",
-        "https://play-lh.googleusercontent.com/zDG5KYcZxX6tgPGSHS0CoxJShlv5J75GzFCGHOMBz07eRSQid31Gytq9Xt-L0qmfsb8kahQhVgdOy4i_oyV4"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "app.manager90",
-      "title": "감독의 한 수 - 축구 구단 운영 게임",
-      "released": "2026-12-23T10:55:52Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZxy7xz0IqW9NZLvuNheCzJ5TwZdINgUltE5QRZSV-z2dc-HaIsvv-WGAICCT9rEM7zVj049nQhr4QW4AlBJ5Sf1SHYosAQ",
-      "developer": "Sanglim Soft",
-      "description": "축구 구단의 감독이 되어 선수단을 꾸리고 경기를 지휘하는 싱글 플레이 시뮬레이션입니다. 전술을 정하면 스물두 명이 그대로 움직이고, 그 90분을 중계 화면으로 지켜보며 지시를 바꿉니다.\n\n■ 경기 중에 내리는 판단\n대형과 압박 강도, 공격 방향을 경기 전에 정합니다. 시작한 뒤에도 교체하고, 전술을 바꾸고, 벤치에서 외칠 수 있습니다. 앞서고 있을 때 물러설지 더 밀어붙일지, 지친 측면 수비수를 언제 뺄지가 결과를 바꿉니다.\n\n■ 여덟 가지 축구\n점유 축구, 전방 압박, 선수비 역습, 측면 공략처럼 결이 다른 여덟 가지 전술에서 시작해 선수마다 자리와 역할을 고칩니다. 새 대형은 바로 몸에 배지 않으니 시즌을 보며 익혀야 합니다.\n\n■ 선수를 고르는 눈\n선수마다 능력치가 스물아홉 가지입니다. 속도, 판단력, 오프더볼, 골키퍼의 킥까지 모두 경기 계산에 쓰입니다. 유망주를 키울지, 이적시장에서 완성된 선수를 데려올지는 구단 사정에 맞춰 정합니다.\n\n■ 구단 운영\n연봉과 이적료, 관중석, 이사회의 목표를 함께 봅니다. 라커룸과 언론에서 벌어지는 일에 답하고, 한 번 한 약속은 뒤에 다시 돌아옵니다.\n\n■ 이어지는 기록\n1부와 2부 리그, 컵 대회, 해외 구단을 만나는 대륙컵을 치릅니다. 라이벌전 전적과 우승, 맡았던 구단이 감독 기록에 남습니다. 성적이 나쁘면 자리를 잃고, 다른 구단의 제안을 받아 다시 시작할 수도 있습니다.\n\n인터넷 없이도 혼자 즐길 수 있습니다. 회원가입이 없고 진행 기록은 기기에 저장됩니다. 경기 사이에 광고가 나올 수 있고, 스카우트 보고나 재활을 앞당기는 광고는 원할 때만 봅니다.\n\n게임에 나오는 구단, 선수, 대회는 모두 지어낸 것입니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZS_pmCdPLqeHNFfpGXsEP648owZUSsZLVth9IcxyoWSV-6Ttco5ysqMAKJ4sQ9ycWdMm7-9-VCmM8cVabPnQU1KQRln36A",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYbfeJjtuBpRYsp2SOghx9H-a1wr0XOkZBh-Dbsk026LEv5j4LgTtVQ36ve6LyrrEr8bG2Tf2IrgNkS9GnmQvin_TyE61s",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaaMaKaiF6kav2B6S7WlCHOScOlzWuraOWgYb2rpQZ9E-c3VFvB7eB3VvuoXN7v1Jp-2FQSoHbh5glezDBl0wRZ00K33Es",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYALSRinU_rYbI4svj0HQby_BRV-bqtgYTIpUcTZBDpyBghFO_lZjXZyvWrhqG92SOyuNvRuXP5xIQ_12XcsB_l_McFbw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY7eVVvLoj4w_zTM-Ah80FEv3-IYk8-IY3nr5t1_svl51-aeJ-ctgCjPg7cTOAPG6qe9xRg2TFvsQAgxwbUIxot7SSEBjhO",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZVWQOieTErV6yMjd8A9KRmhNTSzWU_Hk7udAcUzrdtdMOwfVm1qcAZB_g5RieJrkTjUW7GTms7MjivHh9arLHOvpO6L2o"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "net.gamebitapp.crossmathkr",
-      "title": "켜자마자 수학 크로스워드 - 잠금화면 사칙연산 퍼즐",
-      "released": "2026-12-23T10:20:31Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8y0qJrE7GjPHmgDeWj8Zhpq9ntE5QR8v5nVXxjsMUOpQxkrI2m26kMxQMaW3sNHgFw58Fno2Lafupyqrhfs5Z6jRcbA",
-      "developer": "GameBit Apps",
-      "description": "켜자마자 수학 크로스워드는 잠금화면에서 즐기는 숫자 퍼즐 게임이에요. 폰을 켜면 풀던 판이 그대로 기다리고 있어요. 빈칸 몇 개 채우고, 잠금해제 버튼을 눌러 평소처럼 폰을 쓰면 돼요.\n\n하루에도 수십 번 무심코 켜는 폰. 그 짧은 틈에 머리 쓰는 재미를 채워 보세요.\n\n■ 이렇게 즐겨요\n• 화면을 켜면 퍼즐이 이미 떠 있어요.\n• 빈칸을 누르고 알맞은 숫자를 누르면 채워져요. 숫자를 빈칸으로 끌어다 놓아도 돼요.\n• 가로 식과 세로 식을 모두 맞히면 한 판 완성!\n• 바쁠 땐 잠금해제 버튼을 눌러 바로 폰을 쓰고, 다음에 켰을 때 이어서 풀어요.\n\n■ 더하기, 빼기, 곱하기, 나누기\n• 판마다 계산이 다르게 섞여 나와서 풀 때마다 새로워요.\n• 가로 식과 세로 식이 서로 만나요. 한 칸을 채우면 다음 칸의 실마리가 보여요.\n• 모든 퍼즐은 답이 딱 하나! 숫자가 착 맞아떨어지는 순간이 짜릿해요.\n\n■ 10,000개가 넘는 퍼즐\n• 난이도는 쉬움, 보통, 어려움, 전문가, 마스터 다섯 가지예요.\n• 언제든 바꿀 수 있고, 풀던 판은 그대로 남아 있어요.\n• 힌트 없이 술술 풀면 한 단계 올려 볼지 물어봐요. 올릴지 말지는 내 마음!\n• 마스터에는 안 쓰는 숫자가 섞여 있고, 다 채워야 채점해요.\n\n■ 맞히는 재미\n• 식을 맞히면 초록색으로 바뀌어 한눈에 보여요.\n• 이어서 맞히면 콤보가 쌓여요.\n• 한 판을 다 풀면 걸린 시간과 실수, 화면을 몇 번 켜는 동안 풀었는지 보여 줘요.\n\n■ 막혀도 괜찮아요\n• 힌트를 누르면 빈칸 하나를 채워 줘요. 힌트는 매일 처음 켤 때 3개까지 다시 차요.\n• 잘못 놓았을 땐 되돌리기. 판마다 3번 쓸 수 있어요.\n\n■ 처음이어도 쉬워요\n• 처음 켜면 작은 판에서 규칙을 하나씩 따라 해 볼 수 있어요.\n\n■ 낮에도 밤에도 편하게\n• 폰의 화면 모드에 맞춰 밝은 모눈종이 화면과 어두운 화면으로 저절로 바뀌어요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbJgmP2_mRctJpcPNYXhZkqFzRGRKJjmBLogHh0IWVv3eVnHekU1NN40UvrEMJsaKlgg5XKn1vE3ncdwNfSympje3UvJ8bT",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbMKJ12C-cqd6zoJBTR1nkfTORo5eiQsAIH3aD9eSJjX3R0JfUbAydsb1o21KyWaliRgllFeB0CAyCQ5FxkMjui7BCicA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb0ap1WRth4-hIQuO9Wvho6bwfu9zKK93HuSfbeEEJ4kSSwUJnLr1bW6_GT2XTTn3vhvVE7V5WeyizVXM2hv20A7fkq52-K",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ3JX34egAe3t7BWdltocl0pVnMIsm868wcKUgtrly_R_x3vOih4VYdROUvF0eq-f9mMv-oz7QyO6T-jPNAxZtX0J_90zw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY0GZyPhvPmoDTkDtIQt5aCfk2_cfBksaO3COkKh98PZcEVxxThJxUS1mQpW55CUeSj5u7ErvuKzYejFOWWgd70B8js9Q",
-        "https://play-lh.googleusercontent.com/pcsb/AEecpha5ozMly6dMw7UNev3sOSLPPC9kkrpJ9QW4YZsC5qKxnEm9fosziFrFu8cG1cAtz1pm8UdAskkFynOrxjR_xEyFNs8L74Y"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.jsoh.rugged.field",
-      "title": "러기드 필드 - 야광 아날로그 워치페이스",
-      "released": "2026-12-23T08:14:57Z",
-      "icon": "https://play-lh.googleusercontent.com/OaQnQPrsn8lY7HqBHvYsR_Z7tvPVQz-YTD0hT7mA0zOwwthyQQTQxWVB9AoUqmOII8pD30U77Y4Tvvs-6ckL7bw",
-      "developer": "SSABSE",
-      "description": "러기드 필드는 야외 활동복처럼 거친 느낌의 아날로그 워치페이스입니다. 야광 바늘과 굵은 숫자 위로 오렌지 초침이 또렷하게 돌고, 3시 날짜창과 6시 걸음창이 필요한 정보를 한눈에 보여 줍니다.\n\n[이런 점이 좋아요]\n- 야광 바늘: 어두운 곳에서도 눈에 잘 띄는 시·분침\n- 오렌지 초침: 짙은 다이얼 위에서 선명한 포인트\n- 3시 날짜창: 오늘 날짜를 한눈에\n- 6시 걸음창: 오늘 걸음 수를 숫자로 표시\n- 상시 표시(AOD) 지원: 화면이 꺼진 상태에서는 외곽선 바늘과 눈금만 표시합니다\n\n[사용 방법]\n1. 워치에서 이 워치페이스를 설치합니다.\n2. 현재 워치페이스 화면을 길게 눌러 러기드 필드를 선택합니다.\n3. 걸음창을 보려면 신체 활동 권한을 허용해 주세요.\n\n[알아두세요]\n- Wear OS 4 이상 스마트워치에서 사용할 수 있습니다. 폰 앱 없이 워치에서 단독으로 동작합니다.\n- 걸음 수는 기기 안에서만 읽어 화면에 표시하며 저장하거나 전송하지 않습니다. 심박 데이터는 사용하지 않습니다.\n- 다이얼 배경 일러스트는 AI로 생성한 이미지를 바탕으로 만들었습니다.\n- 이 앱은 개인 정보를 수집하지 않습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/dWWf7M2skopAIkF0dLC3sY8sK5xNAF3vEPiRA1YkI-JAIpwCsSrDWKpiFXvb8hMCFBqqMltPyu1K8tvyIBI",
-        "https://play-lh.googleusercontent.com/NCh0srbdOsX8Orz4SaE94gdPwCs1S4VZ2L5jHTx4mWqa4L6eIQ5mHr7NvRaxRM8WndaSNVJV4emSUL0sWmqRXFs"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.jsoh.classic.rose",
-      "title": "로즈골드 드레스 - 크림 다이얼 워치페이스",
-      "released": "2026-12-23T08:08:58Z",
-      "icon": "https://play-lh.googleusercontent.com/lQ1USlqJgt2PSO8ao7L17cBr2rVC6mI-D9bOGCATa717YUPEdV7IuRDtfdEh8kj_wQFm28ATYqj-6WSq36H22w",
-      "developer": "SSABSE",
-      "description": "로즈골드 드레스는 부드러운 크림 샴페인 다이얼 위에 로즈골드 바늘을 올린 단정한 아날로그 워치페이스입니다. 서브다이얼 없이 시·분·초침과 날짜창만 남겨 어떤 옷차림에도 조용히 어울려요.\n\n[이런 점이 좋아요]\n- 크림 샴페인 다이얼: 은은한 질감의 따뜻한 배경\n- 로즈골드 면분할 바늘: 빛을 받아 입체감이 살아나는 시·분·초침\n- 가는 바 인덱스: 군더더기 없는 깔끔한 시간 표시\n- 3시 날짜창: 오늘 날짜를 한눈에\n- 상시 표시(AOD) 지원: 화면이 꺼진 상태에서는 외곽선 바늘과 눈금만 표시합니다\n\n[사용 방법]\n1. 워치에서 이 워치페이스를 설치합니다.\n2. 현재 워치페이스 화면을 길게 눌러 로즈골드 드레스를 선택합니다.\n\n[알아두세요]\n- Wear OS 4 이상 스마트워치에서 사용할 수 있습니다. 폰 앱 없이 워치에서 단독으로 동작합니다.\n- 다이얼 배경 일러스트는 AI로 생성한 이미지를 바탕으로 만들었습니다.\n- 이 앱은 개인 정보를 수집하지 않습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/m43QHsXTbqz3wMTm6mE77Pvw7HQ2MpJkgDYhcsXE02npxxeoG4R45W2BZkYAvu7K6RGEkOeRcR7Za2OtsA5qUw",
-        "https://play-lh.googleusercontent.com/dVPsRCZF350m8PpzYQR1wouKLoHW7FI5VnCu9D_pMRw37W7AoA1jdH7QhuRWQGmugQXBGbu1bylFNUL9Dym0"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.jsoh.hybrid.wine",
-      "title": "와인 하이브리드 - 버건디 실버 워치페이스",
-      "released": "2026-12-23T07:23:10Z",
-      "icon": "https://play-lh.googleusercontent.com/ce2vWYviP-hSMy0oMsfsJOmB-27AUDxioo_BIXnxrrL2MjxJyDCdAL_5UvSj67kzGSI6e4ZJkKhC6gvn9rn0Pns",
-      "developer": "SSABSE",
-      "description": "와인 하이브리드는 깊은 버건디 다이얼 위에 은빛 바늘을 올린 아날로그 워치페이스입니다. 작은 서브 게이지 세 개가 배터리, 걸음 수, 요일을 보여 주고 12시 날짜창이 날짜를 알려 줍니다.\n\n[이런 점이 좋아요]\n- 버건디 다이얼과 실버 바늘: 차분하고 고급스러운 와인빛 대비\n- 9시 배터리 게이지: 남은 배터리를 바늘로 확인\n- 3시 걸음 게이지: 하루 목표 10,000걸음 대비 진행 상황\n- 6시 요일 게이지: 7단계로 오늘 요일을 표시\n- 12시 날짜창: 오늘 날짜를 한눈에\n- 상시 표시(AOD) 지원: 화면이 꺼진 상태에서는 외곽선 바늘과 눈금만 표시합니다\n\n[사용 방법]\n1. 워치에서 이 워치페이스를 설치합니다.\n2. 현재 워치페이스 화면을 길게 눌러 와인 하이브리드를 선택합니다.\n3. 걸음 게이지를 보려면 신체 활동 권한을 허용해 주세요.\n\n[알아두세요]\n- Wear OS 4 이상 스마트워치에서 사용할 수 있습니다. 폰 앱 없이 워치에서 단독으로 동작합니다.\n- 걸음 수는 기기 안에서만 읽어 화면에 표시하며 저장하거나 전송하지 않습니다. 심박 데이터는 사용하지 않습니다.\n- 다이얼 배경 일러스트는 AI로 생성한 이미지를 바탕으로 만들었습니다.\n- 이 앱은 개인 정보를 수집하지 않습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/gQ-M1KLxs-9MBFgUzs0tsw7dtZCZxjsRUZwfU3uo0J843kL_xIMqabtaduYB8iSVE8GGz6BaYyhD7UHyQ0rnpw",
-        "https://play-lh.googleusercontent.com/y8RJQAfUXZf0-A_fDBxR7uA1eLRui-rUPRmMQaTpTlyPQ8CyHVvXERk0NvQmwCq0zSKh1r4gpR6UHrzw7SULlg"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.abledoplan.busanbus",
-      "title": "부산버스 - 도착시간 실시간 노선 마을버스 지하철",
-      "released": "2026-12-23T07:15:06Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaMAIkh8zPMRVTOUMpA6BxFKpiLidng_qzy5yfvWi_khapjhkyKqapxZZuOcDpOpIrGChMZ37oNuPpib78gF7wI4EvwG5M",
-      "developer": "에이블",
-      "description": "부산 버스가 몇 분 뒤에, 몇 정류장 앞에 있는지 큰 글씨로 보여 드려요.\n마을버스 139개와 김해 · 양산 버스까지 한 목록으로 봐요.\n\n✦ 마을버스도 번호만 치면\n「10」만 쳐도 사하구10, 해운대구10처럼 구마다 다른 마을버스가 나와요.\n첫차와 막차, 지금 버스가 있는 곳도 함께 봐요.\n\n✦ 자주 타는 정류장은 홈에\n별을 누르면 곧 오는 버스가 앱을 켜자마자 보여요.\n홈 화면 위젯으로도 붙여 둘 수 있어요.\n\n✦ 버스와 지하철을 함께\n출발과 도착을 고르면 버스로 가는 길과 지하철로 가는 길을 같이 찾아요.\n부산 1~4호선과 동해선, 부산김해경전철 노선도도 들어 있어요.\n\n글씨 크기는 3단계로 바꿀 수 있고, 날씨와 미세먼지도 함께 보여요.\n\n이 앱은 개인 개발자가 만든 앱으로, 부산시 공식 앱이 아닙니다.\n자료 출처\n· 부산 버스: https://www.data.go.kr/data/15092750/openapi.do\n· 정류장 · 김해 · 양산 버스: https://www.data.go.kr/data/15098529/openapi.do\n· 날씨: https://www.weather.go.kr\n· 미세먼지: https://www.data.go.kr/data/15073861/openapi.do",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphadMDaXHRRsXdCexjljV1pA5jp6CIMmUwPYt6osLKe6-yg4QXwonvaWN9HyBRfVIi0BgqX1jJ8Y8yx2asMiC0Mrywhv5fM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaZa_YhPUZYnw1qE1n8cRwS1ANiJ3GUzI4EP6sgXDCAxHsK2-sBJKKyc1Uc7eNNMvJh4WT7RMFPxBcfuqOqLks4jrP_CxU",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZjV5XxvsCkaWItXUwOr4xei6ULqc7oKfHRR52boM0WzL_1SyiF07aEsSLnm61wrQSePHjqaImxnCqIv26qUpnAUk6POtw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaibNNkyhi-faq2q81BpifQUGYqBx2D1V8xfbQOf0t4g_5NvKAUxdlXw2rCJv3tAvInNFICG3GcVpsjOhqqh7zqfi4uRQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphavhQk4nZ7bt-Xc6IuDPnK9dMWSQZMmOSqGJwWvCv-pFw2-s4-FDolZUVoc8PV7AEXTPtMihzSGtd49pBxWs9h2zoeUFEo",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaMWzgzoOJr9gydrfggJ5R0LSuXs8CtAxqJjsr2U3EE4Gg_aDkPPPYQAe6SWw2ua0F9x215x4el3_0KWl7tpPdWZkiwC8jP"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.triggers.boostbuckit",
-      "title": "부스트버킷 - 게임만 해도 쌓이는 리워드 앱테크",
-      "released": "2026-12-23T05:37:37Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYpP__XjUkQ5ExPCQ3XwqeVxXd3erDqa9Ew6dkdXHuum2T84BYzwldKb7BMcoEKJCjAaAqJlawmgM1mjf3fIk44rJ3seOQ",
-      "developer": "트리거스",
-      "description": "쓱 넘기고, 바로 플레이! 게임도 즐기고 리워드도 받으세요.\n\n심심할 때 가볍게 즐길 게임을 찾고 있나요?\n게임을 하면서 포인트까지 모을 수 있다면 어떨까요?\n\n부스트버킷은 다양한 미니게임을 한곳에서 즐기고, 모은 포인트를 기프티콘과 현금으로 교환할 수 있는 게임 리워드 앱테크입니다.\n\n숏폼을 넘기듯 화면을 쓱쓱 넘기며 내 취향에 맞는 게임을 찾아보세요. 게임마다 따로 설치할 필요 없이 마음에 드는 순간 바로 시작할 수 있어요.\n\n■ 앱 하나에 담긴 다양한 미니게임 모음\n\n새로운 게임을 할 때마다 다운로드하고 기다리는 게 번거로우셨나요?\n\n부스트버킷 하나로 다양한 캐주얼 게임과 미니게임을 만나보세요.\n\n• 게임마다 추가 설치 없이 바로 플레이\n• 화면을 위로 밀면 새로운 게임 등장\n• 회원가입 없이도 간편하게 게임 시작\n• 잠깐의 자투리 시간에도 부담 없이 한 판\n\n출퇴근길에도, 점심시간에도, 잠들기 전에도!\n심심할 때 즐길 킬링타임 게임이 필요하다면 부스트버킷을 열어보세요.\n\n■ 게임하면서 포인트 모으는 즐거운 앱테크\n\n매일 똑같은 포인트 적립이 지루하셨나요?\n\n부스트버킷에서는 좋아하는 게임을 즐기면서 게임 리워드를 받을 수 있어요.\n\n• 새로운 게임에 도전하고 첫 판 보상 받기\n• 플레이 시간 미션을 달성하고 포인트 적립하기\n• 매일 새롭게 열리는 일일 미션에 참여하기\n• 친구를 추가하고 함께 보상받기\n\n재미있는 게임에 빠져 있는 동안 오늘의 미션에도 도전해 보세요.\n\n■ 모은 포인트로 기프티콘 교환부터 현금 출금까지\n\n오늘 즐긴 게임이 내일의 커피 한 잔이 될 수도 있어요.\n\n게임을 하며 차곡차곡 모은 포인트를 원하는 리워드로 바꿔보세요.\n\n• 카페 기프티콘 교환\n• 편의점 기프티콘 교환\n• 현금 출금 신청\n• 쿠폰함에서 교환한 기프티콘 확인\n• 포인트 적립 및 사용 내역 확인\n\n게임을 즐기는 시간이 일상 속 쏠쏠한 혜택으로 이어져요.\n\n■ 친구랑 함께하면 더 재미있는 게임\n\n친구야, 내 기록 깰 수 있어?\n\n친구들이 어떤 게임을 즐기는지 확인하고 같은 게임에서 최고 기록에 도전해 보세요.\n\n• 친구들이 플레이하는 게임 둘러보기\n• 친구 랭킹에서 서로의 기록 비교하기\n• 친구를 역전하고 새로운 기록 자랑하기\n• 전체 랭킹에서 내 순위 확인하기\n\n한 점 차이로 친구에게 졌다면?\n이번에는 내가 이길 차례! 한 판 더 도전해 보세요.\n\n■ 게임마다 달라지는 나만의 티어\n\n내가 가장 잘하는 게임은 무엇일까요?\n\n게임별 최고 기록과 전체 순위, 상위 퍼센트를 확인해 보세요. 기록을 경신하고 다음 티어까지 얼마나 남았는지도 확인할 수 있어요.\n\n다양한 게임에 도전하고 나만의 티어 진열장을 채워가는 재미를 느껴보세요.\n\n■ 내 취향에 맞는 게임 추천과 즐겨찾기\n\n오늘은 어떤 게임을 해볼까요?\n\n• 인기 게임을 한눈에 확인해요.\n• 최근에 플레이한 게임을 다시 찾아요.\n• 친구들이 즐기는 게임을 발견해요.\n• 좋아하는 게임은 즐겨찾기에 담아둬요.\n• 자주 하는 게임은 홈 화면에 바로가기를 추가해요.\n\n새로운 게임을 발견하는 순간부터 좋아하는 게임을 다시 찾는 순간까지 간편하게 즐겨보세요.\n\n■ 이런 분들에게 추천해요\n\n• 심심할 때 할 만한 간단한 게임을 찾는 분\n• 다양한 미니게임을 한 앱에서 즐기고 싶은 분\n• 게임을 매번 설치하고 삭제하기 번거로운 분\n• 출퇴근길에 즐길 캐주얼 게임을 찾는 분\n• 친구와 게임 기록을 겨루는 걸 좋아하는 분\n• 재미있게 포인트를 모으는 앱테크를 찾는 분\n• 게임을 즐기면서 기프티콘과 현금 리워드도 받고 싶은 분\n\n심심할 땐 한 판, 재밌으면 한 판 더!\n\n가볍게 시작하는 미니게임부터 매일 즐기는 게임 앱테크까지.\n\n부스트버킷에서 오늘의 즐거움을 발견해 보세요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYtl3w-YRLsRShruFBp6_r25_FBSBP-Rwk5bP9mJo3-szfVJW7FiIx8LCerrFEDu_OhI0bWguJCW81PuJNTTXAE2bJ9TG4",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphayDYyAXG8xVCiR7Jf4nYsjAtmIcYvHT_txa5JyxttA78DEChg9fASZNMkPRZ65lvZ4gRNhvLUx5pQ-8so6a3QF5Gzjl2w",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbjSBPozDCr19-OA71GpRjK07mkaPzNVLt5b71MFJgS0AHj23dff4CMaaPvDSlddhd5g_7ETpuFLJvOhN66rjadp29Yzw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYcv07ENiXDzrl7hRg2hu56hrsRQld2ij4-Xe3acmXbF0107RdD5F--UWdsCFRAKR2gDwKR0u6IE1r0l9g2X2y3WlZMVTc",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYHVWPltNVsxUSeIL6hg012k_d8yqaPet14w5EcrZPrIgXS8I5PjSV0mtC-Vr0owWSZZ5SYxxFuniXGzWn5hgbvhi0prcs",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZg5IUCoslheGf3gV6fb27D_HBdLY7pXjfv9CdwmhYblXUGujj9yaLbiPUhk0V7Ng6uSdbiBzkDWZd2d4ngZh1DpW67qms"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "kr.ksw.hangulword",
-      "title": "한글 단어 잇기 - 낱말 퍼즐",
-      "released": "2026-12-23T04:39:08Z",
-      "icon": "https://play-lh.googleusercontent.com/aLHpHlm7d9rAlUcB3G-jLnrNhe8RxQBoXMe07u-2HsV6q4Blq0UCAHzlV-5NNQ8eLVvFjaqZzoAwehgV9DRU4T4",
-      "developer": "오픈인포",
-      "description": "한글 음절을 손끝으로 이어 숨어 있는 낱말을 찾아보세요.\n\n상하좌우로 이어지는 글자를 살펴보고 목표 낱말을 완성하면 다음 풍경이 기다립니다. 막히는 순간에는 힌트와 폭죽을 활용할 수 있습니다.\n\n• 2,500개 낱말 퍼즐 단계\n• 단계마다 달라지는 손그림 풍경 100장\n• 제한시간 안에 도전하는 일반 단계\n• 매일 만나는 퍼즐과 별도 시간 보너스\n• 배경음악, 효과음과 진동 설정\n\n잠깐 쉬는 시간에도 차근차근 낱말을 이어 보세요.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/wlixtR-jRXeBjQtQReRXEKm6orijfUoFScrQKUWNqAwFExpN-_I-p6UpHntCgH1HHYPDbjgvibGPqbEy66U6",
-        "https://play-lh.googleusercontent.com/9PB3HBQj7z3vtcal-vClacXY4FStcqCw2KYUybc5ySnuFVuiiXJoyg5ByN1i099eMWvQamDrPTIfmiEISkEOlA",
-        "https://play-lh.googleusercontent.com/Z-lRzCusp2DSpfjYJENG4mycaQVp3PpolGoLjKyhAX3LNDX6veCPoDs1mz7mS3Fk9_nKiUVUNjusXFNih8c3",
-        "https://play-lh.googleusercontent.com/JaSLTxoHQQk4iVpNXjWGS1wFwh8qGcXwfuGkJ-VmrNhfH8550WUgmWjfQcbudPC4pn3rH6pEHMydjd74Xbgd",
-        "https://play-lh.googleusercontent.com/5vR90YEMf6lT2NAoaJJkC3KYrr5OqTBsDoAnyelZQt23xeQ7tWJCjAvDWTd2PzwCTRQQwDUet5PMhGavlHNL458",
-        "https://play-lh.googleusercontent.com/zBYZeKF4KU4UyvXwvturdGuOtxufPXcXBzI6G-ZHmap1Qyu5PZDcO80Kyq5zHoABU3S09kfi1TXiiNMtcxt_"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.betterlifeapps.seoulbus",
-      "title": "서울버스 - 실시간 도착 정보 마을버스 심야버스",
-      "released": "2026-12-23T04:24:22Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbOxOH5CGuznjUVsaVDvBFPijJgTu1CJ-z65MeNQ2sdlz0ULQIXq9yjbmyWMNFnSn5L6t2c2Ou-O-tLYLFMfQZLrYHh1VM",
-      "developer": "BetterAppsSoft",
-      "description": "서울 버스가 몇 분 뒤에, 몇 정류장 앞에 있는지 큰 글씨로 보여 드려요.\n간선 · 지선 · 마을버스에 경기 · 인천 버스까지 한 목록으로 봐요.\n\n✦ 자주 타는 정류장은 홈에\n별을 누르면 곧 오는 버스가 앱을 켜자마자 보여요.\n홈 화면 위젯으로도 붙여 둘 수 있어요.\n\n✦ 버스와 지하철을 갈아타는 길\n출발과 도착을 고르면 버스와 지하철을 함께 낀 길을 찾아요.\n지나는 역과 갈아타는 곳까지 안내해요.\n\n✦ 늦은 밤에는 심야버스\n밤이 되면 지금 다니는 심야버스가 홈에 나와요.\n첫차와 막차 시간도 노선마다 봐요.\n\n글씨 크기는 3단계로 바꿀 수 있고, 날씨와 미세먼지도 함께 보여요.\n\n이 앱은 개인 개발자가 만든 앱으로, 서울시 공식 앱이 아닙니다.\n자료 출처\n· 버스 도착: https://www.data.go.kr/data/15000303/openapi.do\n· 버스 위치: https://www.data.go.kr/data/15000314/openapi.do\n· 정류장: https://data.seoul.go.kr/dataList/OA-15067/S/1/datasetView.do · https://www.gbis.go.kr\n· 날씨: https://www.weather.go.kr\n· 미세먼지: https://www.data.go.kr/data/15073861/openapi.do\n· 지하철 노선도: 서울교통공사",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYC4JUG0EoAuti5Y3CA7HnYiuoD2wERkhbY7SHmEfqB84thQpmbOc9q9VdkNCsP1tfV6Rp6w3DOSpnLdAFOtTtRI5Kc_bI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYEO98bV9NEenjvWFuhil5qTrCNhhucPRNLpxQM_vnOPQELwwKypF31y-C74B83FZjwfA77VTUq0Oz6NPS_KD4jTwmzWg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYXPSm0pkrGi3zF_T5DLsaAo2ZnYK-IyLLLbcHN5xi18lsaK322SBsBBd6HCjh8FjQecARIXd5CaqNDPEgYgi3AyYXHgQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaZHupf6HmA2QRg8IvR9WqOz5bzXJYV8-3xno7Z1RtcafprTVYLo43Jb9MUa6fFb58KAHrrhCYRfqM-NRJ1mUP0HFnoJHVw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphajvuE-QCHxPaZ_xkDk-UIaWOeLxBseXz240rLGxYcB85hc72qb5zDA4m3y8zaZewct8Z1T7xZoqpU48QHHnlAouzBGky4X",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZTwULSKVay9h8I2Cwc9decRNH_WPOxjIhfU9RSR6TuQTMxgSXR3drJvx1dbLJvlVhFXsu28UgyYgbptKIgR7hRy_qBOfo"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.usefulappsoft.boxercareer",
-      "title": "복싱 선수 키우기 복서 키우기 - 복싱게임 권투 게임",
-      "released": "2026-12-23T03:55:22Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaP0eZPQNusFiV_cnwLG3E3GH9YSQWLKk0iV6amdoCqwhAAsag45fCUUKzOJZMjfbb2nV5KrUgh3qJX9sUZFqnteXzNAWa2",
-      "developer": "유용한앱소프트",
-      "description": "아마추어부터 세계 통합 챔피언까지, 복서 한 명의 길을 함께 가는 복싱 선수 키우기예요.\n라운드마다 작전을 짜고, 결정적인 순간은 직접 눌러요.\n\n✦ 라운드 작전\n거리 · 노리는 곳 · 세기를 정하고 경기 장면을 봐요.\n경기 중에도 코너 지시로 작전을 바꿀 수 있어요.\n\n✦ 직접 누르는 순간\n상대 주먹을 받아치고, 휘청이면 몰아쳐요.\n위기에는 껴안고 버티고, 쓰러지면 다시 일어나요.\n\n✦ 벨트 네 개\n한국 · 동양 타이틀을 지나 세계 네 기구 벨트를 모아요.\n남녀 12체급에서 체급을 올려 도전할 수 있어요.\n\n✦ 이긴 까닭, 진 까닭\n라운드별 점수와 승부가 갈린 라운드를 보여 줘요.\n\n이런 때 해 보세요\n· 한 경기씩 짧게 즐기고 싶을 때\n· 감량과 캠프까지 챙기는 육성 게임을 찾을 때\n· 로그인 없이 바로 할 권투 게임을 찾을 때",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYwplwiPGMXqKiXst4mvpE_4HHE7cGBLpDKHprw2qHFPSOSpeO2jVnBdXSBpUNYzB3ZbR8XeviV5HkksR2Nz_k2ma04hLKm",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZlwj8P3vtI6VhuWA36L0fpb4v9c7dHXvwCQ5kvBW-HktDiLlE6osOM8PeilS50B__FA4iCG4mEq0XhZ7JC6QXwThaPwiM",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ5WusLUPM2lWJwyt2x21gKOsl0mdAEXGh-FpdbK72wdfKO-17TUwqTPUazw9_8nnbC0GWyG-vWNc8A3uQpwBi4Iovfhg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbrq2NbzexnJThMxp_I-oOYABedbI6EJdVxfhtQNoFAEQGj0PpDIBBZTb2l08C3OKYv_n89XKao_SN4P1oNjeELx7tqGIY",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphacRp1Z0tORcSYh4IE7ZMx9vGMkTtW2uEF7pTC1qtJFqzwKShUZ6zcyXkd6LTNDBXaDWA9mW04tJFujstgiBbSNE6Cx-PIy",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphacIobqf91zTc4A_kN3uzWYmpM_HTRWNq7r1cQv0GGmESiK6SJAgk1hUdoKvcUdzAP_CRBaYw8NJ0Gqc3n66fndfnAhp6P-"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "app.reconnotebook",
-      "title": "정찰 수첩 - 3D 관측 잠입 게임",
-      "released": "2026-12-23T03:29:33Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZUv3pDE4ZGgVFrfbnOjJzsPt0xPI4t2C2XZYgUuj0mbg2wtavJ7WKgCZxPgYSH_ppsoJuu5wucxAv8ZjFZZ0_TlFZwEdE",
-      "developer": "Sanglim Soft",
-      "description": "하룻밤 새 건너편 들판에 전차 대대가 나타났습니다. 그런데 몇 대는 바람에 흔들리고, 곁에 승무원도 궤도 자국도 없습니다. 당신에게는 쌍안경과 수첩, 무전기가 있습니다.\n\n총을 쏘지 않는 군인의 이야기입니다. 관측병이 되어 능선에 숨어 적진을 살피고, 표적을 기록하고, 좌표를 불러 포격을 유도합니다.\n\n■ 보고, 가려내고, 부른다\n쌍안경으로 넓게 훑다가 배율을 올려 표적을 가운데에 붙듭니다. 동그라미가 닫힐 때 셔터를 누르면 번호와 방위, 거리가 적힌 표적 카드가 남습니다. 가져갈 수 있는 카드는 몇 장뿐이라 무엇을 남길지 골라야 합니다.\n\n■ 들키면 끝나는 자리\n너무 오래 내다보면 적 관측조가 이쪽을 봅니다. 몸을 낮추고, 자리를 옮기고, 다시 고개를 듭니다. 들킨 자리에는 박격포가 떨어집니다.\n\n■ 관측 뒤에 묻는 질문\n임무가 끝나면 본 것을 묻습니다. 트럭은 모두 몇 대였는지, 공격은 어느 쪽에서 시작되는지, 세 무전 가운데 거짓은 무엇인지. 답은 직접 관측한 기록 안에 있습니다.\n\n■ 아홉 곳의 전장\n초원, 농가 교차로, 무너진 마을, 눈 덮인 침엽수림, 폭풍 속 전선, 철도 기지까지 아홉 곳에서 마흔다섯 개 임무가 기다립니다. 골짜기에서는 닷새 동안 이어지는 관측이 하나의 결론으로 모입니다.\n\n■ 장비와 계급\n임무 보수로 레이저 거리계, 열상경, 야투경, 길리슈트, 정찰 드론을 갖춥니다. 날마다 조건이 달라지는 일일 작전도 있습니다. 주 3일, 5일 일일 작전을 마치면 추가 보수를 받습니다.\n\n인터넷 없이도 혼자 즐길 수 있습니다. 회원가입이 없고 진행 기록은 기기에 저장됩니다. 광고를 골라 끝까지 보면 보수나 시간을 더 받고, 임무에 성공한 뒤 이따금 광고가 나옵니다. 게임에 나오는 부대와 장소, 장비는 모두 지어낸 것이며 실제 군대나 사건과 관계가 없습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb4emRLipRVS9zu6jgvuauaK4XOLR0vgrxFufanY0OlB25oLKjx9S7aHNyEfny0d0exmO2UxHoLedWzKPLoCg7N8JkavZg",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaByhbPKOp0E6kf36jnH2jneUNm_4RP-MBVB35hwUYJ7cLzP1iCt22filIgu7gdXklJ8wqlkPurTOTH523N2mM8fnez5pw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbFmD1CyQ1LF6tc_0-9Zef0Qy3rsujIbjCh35b1TnSpSRyXKxw35qiK2MpQi7fu6b_CBjaYgY-wjTMEP2WwSYaLAi-bpw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYMiSc52Yf0w71Y3tyZdT9O8_yyfD3R_NygYQkenbe3rdD4CPJ99BP3CIwi92DGxDyCOv45hyevxviqOUhJ9MmER4kpVv8",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphawSznTSWhXukGX3FUU47btxJMc3SEc1uyJDeOgaMLi-jlUXi481lsuW7Gki3Uzyu0j9BiWDjTPKytGACE4HmmM7UH1ZvE",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZL0s7lkNbQ12D5EY3P7ZarX26EKCCUHzi3pVQMfbgqLpQP81FNJOeam4juHY2Fa1SW3OkkwowvA7tx3K_D31hYnpQY3w"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.dalnaragames.ikkikong",
-      "title": "이끼콩 : 습관 만들기 & 루틴 체크",
-      "released": "2026-12-23T01:55:37Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbAxnTUR5rUBoVqpVXtFyswSOc7mPnGcK5cs8k2YEkP86G5xmgCwwKoq0BX0pHA4Px4lYd4PLk8YBQd_qSN9Dc4RGBmCw",
-      "developer": "달나라게임즈",
-      "description": "이끼콩은 손바닥만 한 펠트 이끼 인형과 함께 하루의 습관을 하나씩 체크하는 앱입니다.\n\n오늘 할 일을 체크할 때마다 이끼콩에 이슬이 맺히고, 모은 이슬로 무대와 옷을 바꿔 줄 수 있어요. 거창한 목표보다 \"오늘 하나\"를 이어 가는 데 맞췄습니다.\n\n■ 이렇게 써요\n· 아침·저녁·하루 중 언제든, 습관을 묶어서 체크\n· 체크할 때마다 쌓이는 이슬\n· 이슬로 열리는 무대와 착장\n· 달력에서 한 달 기록을 한눈에\n· 집중 타이머 5분부터 120분까지\n\n■ 무대와 옷\n벚꽃 핀 봄 창가, 단풍 드는 가을 다락, 비 내리는 여름 창가처럼 계절 무대를 골라 이끼콩을 꾸밀 수 있어요. 무대 팩은 한 번 사면 계속 씁니다.\n\n■ 이끼콩 플러스\n· 습관을 5개 넘게 만들기\n· 습관별 달성 통계와 기간 비교\n· 미리 보기 시간 제한 없음\n월 3,900원 또는 연 29,000원입니다.\n\n■ 약속\n· 광고가 없습니다.\n· 기록은 폰 안에만 저장되고 서버로 보내지 않습니다.\n· 계정 없이 바로 시작할 수 있습니다.\n\n결제는 Google Play를 통해 이루어지며, 구매 복원과 구독 관리는 앱 안 상점에서 할 수 있습니다.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbnl_rZzeZ3Mg45WXgvcOYiGVGQMSen0_2gSnTrjL7-38juvogRzvUcqhVEE_YB_bi0QNCGFWaIxCPQXeg6Lg284wvUew",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZtOsJ5nYByjZ0AEfHt98PhAwocl4_npzP7zia0fljsBKjMsnewMPVToc1b7HCLlUOJOBkYo0yXoLq7sGSWCaeR9-LkhYa5",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaK7tELjtXCE7pGjhCuJjToqPHAXCq5-V3RCp2bGqz8QiBpjua0LA10TKPMqQ5oTSA97Fi7HBb06wasbW4AbfPJgmI7nQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYy4kOUx0htFis6OoKdGck8mH7JIFjVdY6oAGlYPZT7Fra2fukiPZ_6VYWMsPktQmkKAOTMGd6Ro6K1tnkkJdT_lfGgU3o",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZny-g8K-6EmZ3M8D7KoUuwj3qY67c0-TwkAZnJP4GtAAr738yJ3BCOs3u-oZTU6ziwZEInpk7_QlhF7KE1I6_SZMKyQQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaJymTiMzSiHhkwUeFnuLo2n4si0vds8gQKBy-aYaYfT35UeKAshDXAyilvS_aG5xQvE3VvXzP70Jp7i_fPl1U9WCDbsi7A"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.dawoncontents.app",
-      "title": "나의 경과",
-      "released": "2026-12-23T01:30:39Z",
-      "icon": "https://play-lh.googleusercontent.com/6__5XqeWqQ7PblBQK3MWUflTwqTK_RxekuXTAhBnn0p7IfCpoqCReqb3Vdu8IAorZxvO1CKUePOQMG0eLFmpUg",
-      "developer": "Dawon Contents",
-      "description": "수술 후 회복 과정을 체계적으로 기록하고 관리할 수 있도록 지원하는 서비스로\n가이드에 따라 사진 및 영상을 제출하고,\n진행 현황을 확인하며 회복 과정을 보다 편리하게 관리할 수 있습니다.\n\n■ 가이드 기반 사진 및 영상 제출\n회차별 안내에 따라 필요한 자료를 쉽게 업로드 \n\n■ 진행 현황 확인\n내가 제출한 내역과 남은 과정을 한눈에 확인\n\n■ 기록 관리\n사진 을 통해 수술 후 변화를 자연스럽게 기록하고 관리\n\n본 서비스는 병원과의 연계를 통해 운영되며,\n제출 기준 및 운영 정책에 따라 관리가 이루어집니다.\n\n사진으로 남기는 변화의 과정,\n나의 경과와 함께 체계적으로 관리해보세요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/XM40eWMVzyNAMn1-PrvbW3Pq8984QQrxGCOVi4NyDtyO9l9N-GFARzy6XDLaTooWyu2SVU7n7uTqP2izyFsQND8",
-        "https://play-lh.googleusercontent.com/BL0H9jvEtb1aweyzZMilXPeOkZmmicdzah4byzYBGd58J_v_uNPTZcZJtE0kw3jeYw8hZPaSkQ_ANmD98JnR",
-        "https://play-lh.googleusercontent.com/2O5PyOLk9Ao0XSE5sei9jHkhGcJAoVILF39l2GY-Ol3NVIcYPE64QVo3-SduI_S421lXVGLW_QvL4J2Tkz2lyQ",
-        "https://play-lh.googleusercontent.com/emBmYYov7mcW-fsW32-fYGiNbBNWSGU1q7rNrJPc9f-guXconyXEvSuCYX-R4KDohwdrRne39lUxPgmr5CHB",
-        "https://play-lh.googleusercontent.com/MU9JO9nvBxdXFzTTECERHCfRciVrWbQFifYbK257aooy4QXOcPbcFyZXmzQl6_n9qJ13HnhtA9kLsKJyqU-k6w8",
-        "https://play-lh.googleusercontent.com/4k_fLn7gJuxaT8fi0qCQBS-N_fgTyu1QMfttH7Qw7b8Yhd-Yc-OR0RVLBcljoNOvssRcAHeyRG9hqr0sVEDN6WI"
       ],
       "details_version": 2
     }
