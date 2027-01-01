@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:40:06.755250+00:00",
+  "updated_at": "2027-01-01T04:54:59.105210+00:00",
   "source": "Play API",
   "apps": [
     {
@@ -33,23 +33,6 @@
         "https://play-lh.googleusercontent.com/V1qC4pA3lI3Vl3Z3MwkPfMGE88eRF40jdbhoX1qKf4YOP4KOZeaUWVWwadfHq2gobIORq0J1dNy_uP17Ei_qaQ",
         "https://play-lh.googleusercontent.com/d8rl3VZOAoHSexxHCOQhywUvPLw1LBgLsKVeO6VUm6mSm-0DJJ6CaMgIyh5_O033CrfDOZdktFhWRclWHLIt",
         "https://play-lh.googleusercontent.com/9Su8Amum-XRucY2bGzpGNkkMiEVrFynOqqUXMzfcbcXnCS86IHCryrRGHMTPIMElH5SSx4jPYLDZBV5ICRUi"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.mybin.lifecalc",
-      "title": "다담은계산기 - 모든 필수 계산기 (팁, 환율, 대출)",
-      "released": "2026-12-28T15:00:04Z",
-      "icon": "https://play-lh.googleusercontent.com/piYcODml2Xph9K1yFayUZa7_b-ikE0W4GHQXWL6EWge3iGRVZqte9KnOT7vi94grCR9INS-cINrZDs4u0AJp",
-      "developer": "온하루웍스",
-      "description": "단 하나의 앱으로 일상의 모든 계산을 해결하세요. 다담은계산기는 단순한 계산기를 넘어 당신의 삶을 더 스마트하게 만드는 필수 도구 모음입니다.\n\n💰 금융 및 경제\n* 대출 계산기: 원리금 균등, 원금 균등 상환 방식 완벽 지원.\n* 예적금 계산기: 과세/비과세 선택, 만기 수령액 확인.\n* 급여 계산기: 실수령액, 4대 보험료 자동 계산.\n* 수익률 계산기: 주식, 코인 매매 수익률 및 목표가 설정.\n\n🛍️ 스마트한 쇼핑\n* 할인 계산기: 할인가, 원래 가격, 할인율을 한눈에.\n* 단가 비교: 대용량 vs 소량, 어떤 것이 더 저렴한지 즉시 비교.\n* 팁 계산기: 인원수별 팁 분할 및 깔끔한 정산.\n\n✈️ 여행 및 해외 활동\n* 실시간 환율: 전 세계 환율 정보를 실시간으로 업데이트.\n* 세계 시간: 주요 도시의 시차와 현재 시간 확인.\n* 단위 변환기: 길이, 무게, 넓이, 부피 등 모든 단위 지원.\n\n🚗 드라이빙 및 이동\n* 유류비 계산기: 주행 거리와 연비에 따른 유류비 예측.\n* 자동차 연비: 주유량과 주행 거리로 측정하는 실제 연비.\n\n🏥 건강 및 여성 건강\n* 비만도(BMI) 계산기: 체질량 지수를 통한 건강 상태 체크.\n* 배란일 계산기: 임신 가능일과 생기 주기를 관리하는 스마트 캘린더.\n\n📅 일상 및 기념일\n* 나이 계산기: 만나이, 한국식 나이, 띠별 특징까지.\n* 디데이/날짜 계산기: 소중한 기념일, 전역일, 출산 예정일 관리.\n* 양음력 변환: 전통적인 기념일을 위한 완벽한 변환.\n* 더치페이: 복잡한 정산도 깔끔하게 공유.\n----",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/WSaKZN_EPu-1oW3L4iDTGzz429pYxq167ePGz5wgChjlLF7XDDLcwmFoPXDrDt5jdBihXa99MLdLL3O3giGnjg",
-        "https://play-lh.googleusercontent.com/HZQOZBhOPU48lKGYPwqTtL3NftgeIw3lQqvvllPqXQ3ejtlI4qs0r5AJhfgbUVjG6KbiZehy4Zm78sbcYe2Wuw",
-        "https://play-lh.googleusercontent.com/95JvYX_OV455d5jFGFzHl44fUsWUP13nJfFk37OTOa0X-IIF7fL7VSDqpf8ZEApgeS53FF1Sg65oZkEcJfljC9k",
-        "https://play-lh.googleusercontent.com/U2h4ir54k8XsEd-TiiO1he8S9q9jKSg2Iec9d57oSx_-WOq8KllVTMVCVynku6TxciG3n_cUoA-69cXZswrXPA",
-        "https://play-lh.googleusercontent.com/fDkgujYFrcPwiGj0MEXq_RBukd9O8pJRnoxKLKYKoXzQFVsP1uNAKaluRNaswpHZUZrocXH8FrpRhjnLaBuwag",
-        "https://play-lh.googleusercontent.com/t9RdF29FLTEItuh8FCdBQPtiV6-n4znGxoY_QKsIswbm0luftPzPfCkinc8w7RL5JysXCKw3Hz_wKqHzQW2EvA"
       ],
       "details_version": 2
     },
@@ -268,7 +251,7 @@
     },
     {
       "id": "com.parkgolf.app",
-      "title": "마이파크골프 - 스코어, 조 편성, 골프장 찾기",
+      "title": "마이파크골프 - 파크골프 스코어카드·월례회 순위",
       "released": "2026-12-25T04:02:01Z",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaYJ6u-PSEdIU4QICdu9W_tO3aA2LnVhg8Hh4pGzSmiYOM5u_6qLCNt4e-7b6RJsYT_VGZdW9RrDcUdGcvRyGxi978XQi4",
       "developer": "jun ENG",
@@ -280,57 +263,6 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphYZdVOK1ekUVIURBrXwTBymDGAbt0Gjj3pUE6ywwse9g02j4TZPy2zy8MSko5stO-qJq284YT3Yn7awFHEEA_3bTQ65Og",
         "https://play-lh.googleusercontent.com/pcsb/AEecphYy9eKMOsqfDSKOuK6MsiQqu25RAGTRAogXE7BGcHeQW3iRvCY1is0u1Gsem3KmCqTCXjSru45GEOT0fLewPO1m5Clu7g",
         "https://play-lh.googleusercontent.com/pcsb/AEecphb6KGzXFrccoU1b1qxARMxxNaq9G4gd2G3E4xmJtlIkvdFFBSjUdS4NSJdyK5xkw8htc4xxMZ9DQayMwVEX88C156u-I8U"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.sigcrew.slashplay",
-      "title": "슬래시 플레이",
-      "released": "2026-12-24T12:02:50Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaGW-r4QtHHS4gZJgKDQ0dmeSMcECaUfdD-LNxXJ4suHLcFGJkbMsXInhIbJcgcd-465Bt5JlK_kNz5VpPDCnCIwtRb_XLm",
-      "developer": "SIGCREW",
-      "description": "슬래시 플레이는 보드 게임, 카드 게임, 퍼즐, 액션, 경영 게임 15종을 한 앱에 모은 게임 모음입니다.\n광고와 결제가 없고, 가입 없이 바로 시작할 수 있습니다.\n\n■ 보드 게임\n\n체스\n3D로 그린 판에서 두는 체스입니다. AI와 두거나, 한 기기로 둘이서 두거나, 방 코드로 친구와 온라인 대전을 할 수 있습니다. AI 난이도는 세 단계입니다.\n\n오목\n가로, 세로, 대각선으로 다섯 개를 먼저 이으면 이깁니다. AI(3단계), 둘이서, 온라인 대전을 지원합니다.\n\n리버시\n상대 돌을 내 돌 사이에 끼워 뒤집는 게임입니다. 판이 끝났을 때 돌이 많은 쪽이 이깁니다. AI(3단계), 둘이서, 온라인 대전을 지원합니다.\n\n체커\n대각선으로 움직이며 상대 말을 뛰어넘어 잡는 게임입니다. AI(3단계), 둘이서, 온라인 대전을 지원합니다.\n\n레이저 슬래시\n거울을 놓아 레이저를 꺾고 상대 보석을 깨는 새 보드 게임입니다. 상대 보석 여섯 개 중 다섯 개를 먼저 깨면 이깁니다. AI(3단계), 둘이서, 온라인 대전을 지원합니다.\n\n윷놀이\n윷을 던져 말을 먼저 모두 내보내면 이깁니다. 두 명부터 네 명까지, 말은 2~4개로 고를 수 있습니다. AI(3단계), 한 기기로 같이, 온라인 대전을 지원합니다.\n\n요트 다이스\n주사위 다섯 개를 세 번까지 굴려 점수표 12칸을 채웁니다. 혼자 점수를 내거나 최대 네 명이 겨룰 수 있습니다. 온라인 대전도 됩니다.\n\n가라앉는 섬\n지나간 칸이 물에 잠기는 섬에서 보물을 모읍니다. 상대를 물로 밀어낼 수도 있습니다. 두 명부터 네 명까지 할 수 있고, 온라인 대전도 됩니다.\n\n해전\n바다에 배를 숨기고, 상대 배 다섯 척을 먼저 찾아 가라앉히면 이깁니다. AI(3단계)와 온라인 대전을 지원합니다.\n\n■ 카드 게임\n\n솔리테어\n카드를 무늬별로 A부터 K까지 정리하는 혼자 하는 카드 게임입니다. 한 장 넘기기와 세 장 넘기기를 고를 수 있습니다.\n\n원카드\n손에 든 카드를 먼저 다 내면 이기는 카드 게임입니다. AI 1~3명과 함께 합니다.\n\n■ 퍼즐\n\n스도쿠\n가로줄, 세로줄, 3×3 칸에 1부터 9까지 겹치지 않게 채우는 숫자 퍼즐입니다. 난이도는 세 단계이고, 하루에 한 문제씩 '오늘의 문제'가 나옵니다.\n\n■ 액션\n\n비행기 슈팅\n프로펠러 비행기를 손가락으로 끌어 움직이며 적기를 피하고 쏘는 슈팅 게임입니다. 기체는 모두 이 게임을 위해 새로 그린 것입니다. 웨이브마다 몰려오는 적기와 보스를 넘기며 최고 점수에 도전하세요.\n\n포탄 대전\n팀을 나눠 차례대로 포탄을 쏘는 포격전입니다. 땅이 폭발에 깎여 나가기 때문에 지형이 계속 바뀝니다. 바람을 보고 각도와 힘을 맞춰 쏘고, 걷고 뛰어 자리를 옮기고, 여러 가지 무기를 골라 쓸 수 있습니다. AI와 하거나 한 기기로 둘이서 할 수 있으며, 가로 화면으로 진행합니다.\n\n■ 경영\n\n분식집 타이쿤\n손님 주문을 받아 어묵, 떡볶이, 튀김, 김밥, 만두, 라면을 직접 조리해 파는 분식집 경영 게임입니다. 꼬치에 꿰고, 젓고, 뒤집고, 말아서 써는 과정을 손으로 합니다. 번 돈으로 메뉴와 가게 설비를 늘려 가세요.\n\n■ 포인트\n\n모든 게임이 포인트 지갑 하나를 함께 씁니다. 판을 이기거나 목표를 달성하면 포인트가 쌓이고, 져도 줄지 않습니다. 포인트를 걸거나 잃는 일은 없으며, 현금이나 상품으로 바꿀 수 없습니다.\n\n■ 온라인 대전\n\n체스, 오목, 리버시, 체커, 레이저 슬래시, 윷놀이, 요트 다이스, 가라앉는 섬, 해전은 방 코드 6자리로 친구와 대전할 수 있습니다. 한 사람이 방을 만들고 코드를 알려 주면, 다른 사람이 코드를 입력해 들어옵니다. 계정이나 닉네임은 필요 없고, 대화 기능 없이 둔 수만 주고받습니다.\n\n■ 이런 분께 맞습니다\n\n- 광고 없이 조용히 게임을 하고 싶은 분\n- 인터넷이 없는 곳에서도 할 게임이 필요한 분 (온라인 대전만 인터넷이 필요합니다)\n- 가족이나 친구와 한 기기로 번갈아 두고 싶은 분\n\n진행 상황과 기록은 기기 안에만 저장됩니다. 앱을 지우면 기록도 함께 지워집니다.\n\n문의: yong@sigcrew.com",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphag_CF3c-kQHNIXzVPWEYwC7aU3fcZkKtzL04dgFWvOFqiELyzYaw8F1_A8LLu1EmY1kZxohyIh6VKWyEwj0GomuAVNqQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphaYAO3PzoBSjNkyxQXVWD-MNG5qX35DOx0Xb4KDFLvge_zttYEyifX6lBdkEX-TAyHOYDl5KvDg-Z4UWFS9NHoB-i1gKi7Y",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZTaUzegLDRVmFdiZeWOza-QLdso4Lryc2ksoBxwTdxOyp-hKwpZB4KdDTf4YinqHIJsxZycxPdTdKsu8O9Rr4Rb06Y7u_f",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZ2dmTNja6g9BQNDBVCydBgSk03NRXy1jMCvqScefrQjzmPO3TF83puajQyxhj_fxeCK53egO_S0rZEjHKyM5xCBQVloZk",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYMB1lcMgynkZAT1c_DduEe4PSpJH4lXOo9TBjolx_p6BBRn8Nbc0lFS_c-chD0HCEZEcIBcJTLZKjX1qC1AvlBVWm8aVjK",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphZY5pcBD-3dAEupBxcEhIiU_yu_hO7NPY6lWVG-z2Jw0mX_FkV5rML6YHT165f6DPZxiLfIYVel5r5QntoSX6K3037SnSM"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.simplelooksoft.changwonbus",
-      "title": "창원버스 - 도착시간 실시간 노선 정류장",
-      "released": "2026-12-24T07:46:39Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYPo5eosWfBGCAWXGpiAD5g0tjp-aC6IXJp5YS9kqPNu0JA9hIk4NAGCNB0QupkWgQ5Mu5wJsg_Wk5j0Xwzbq4FeS8TJw4",
-      "developer": "심플룩",
-      "description": "집에서 지금 나가도 될지, 버스가 어디쯤인지 보고 정하세요.\n정류장을 열면 몇 분 뒤에 오는지, 몇 정류장 앞인지가 큰 글씨로 보여요.\n\n✦ 창원 · 마산 · 진해를 한 번에\n세 곳의 버스가 한 목록에 있어요. 번호나 정류장 이름을 치면 바로 나와요.\n간선 · 지선 · 마을버스와 장유 · 신항 쪽 좌석버스도 찾을 수 있어요.\n\n✦ BRT도 어디쯤인지\n노선을 열면 달리는 버스가 어느 정류장을 지나는지 보여요.\n첫차 · 막차와 배차 간격도 함께 나와요.\n\n✦ 마산역에서 창원시청, 뭘 탈까\n출발과 도착을 고르면 가는 길을 여러 개 보여 드려요.\n걸리는 시간과 걷는 거리, 곧 오는 버스까지 나와요.\n\n✦ 길 건너가 맞는지 헷갈릴 때\n이름이 같은 정류장은 어느 방면인지 적혀 있어요.\n지도를 열면 정류장이 길 어느 쪽인지 보여요.\n\n✦ 매일 타는 정류장은 바로\n별을 눌러 두면 홈과 위젯에서 바로 볼 수 있어요.\n글씨는 3단계로 키우고, 가로로 크게 볼 수도 있어요.\n\n이 앱은 개인 개발자가 만든 앱으로, 창원시 공식 앱이 아닙니다.\n자료 출처\n· 버스 도착: https://www.data.go.kr/data/15098530/openapi.do\n· 버스 위치: https://www.data.go.kr/data/15098533/openapi.do\n· 버스 노선: https://www.data.go.kr/data/15098529/openapi.do\n· 날씨: https://www.weather.go.kr\n· 미세먼지: https://www.data.go.kr/data/15073861/openapi.do",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphY82Zf7qSZuX6UgynuMOkMbJx4UkV2QOJo_oae9JdhZDjbYL9A3_ZN4lQSjDL4d3YyvYMrm7HQ24x6DEAZ5zzjd_XxDCw",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYt1QUXABKMnITDRmfNfSgUsZWRZJalOw5FRfpuOCRNYHwKOV_F5_DLAj2PHSRy4ACeCmVDKBNJLQF4oKt6bY2hHBdNhy0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYqP52xH4UY0QuzBzOPVAqQifPDS-_w_fwfJBdmPESUMTO4axyGfgHLvYy9kIFSTef3kVDC4I878z5rC5E6E4LPdc6f-1s",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbV8ieDfVt6Nyd7WYXdH8yEyquIBbO1PUYpbtE9-UlaYS1e_nXXvsguWVs0lp28vgBnMlZe6ZI4R6JYAKjCVDd2ZD75kFQ",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYfbK8ujWKR0EMLZC9CvWjwPSv1b6WcLkBMumz3HBA4BtGzE210L39WSWRCuobXb5Dwa-inpjeqssleweMsJSgf2QDSOxI",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbIoSxDUwmjJGl2Gs-6TeJdSVpcV4DyqjSTR5OqX54mMaQOrw1oeE1YqnbCGTwNTDaem337pLfB0cHZhVhfVgEaS-xHuw"
-      ],
-      "details_version": 2
-    },
-    {
-      "id": "com.abdic.purrcat",
-      "title": "골골냥 - 고양이 쓰다듬기·키우기 시뮬레이션",
-      "released": "2026-12-24T07:40:01Z",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZnSCf1G7jC61rs3ko9OHxSSBodubIcNDTpjx87E2SQG55af3t3LJiaUfJh2DVb3HCw-0_nJa-Udw5CJdoa5VddlK-W1ao",
-      "developer": "Eunwon lee",
-      "description": "손가락으로 쓰다듬으면 골골골.\n진짜 고양이를 무릎에 올려 둔 것처럼, 소리와 진동으로 골골송을 느껴 보세요.\n\n지친 날, 잠이 안 오는 밤, 아무 생각 없이 쉬고 싶을 때 켜는 힐링 고양이 게임이에요.\n\n■ 쓰다듬기\n· 머리, 턱, 등을 쓰다듬으면 눈을 감고 골골거려요\n· 털을 쓸어내리는 소리와 골골송 ASMR\n· 골골거리는 떨림이 진동으로 손끝에 전해져요. 진동 장치가 없는 태블릿에서는 소리로 즐겨요\n· 배를 너무 오래 만지면 냥펀치가 날아와요\n\n■ 보호소에서 데려오기\n· 치즈, 턱시도, 고등어, 삼색이, 러시안 블루, 페르시안, 스코티시 폴드, 샴, 먼치킨, 메인쿤\n· 이름을 지어 주고 여러 마리를 함께 키울 수 있어요\n\n■ 키우기\n· 아기 고양이가 청소년을 지나 어른 고양이로 자라요\n· 사료, 참치 캔, 츄르를 챙겨 주면 냠냠 먹고 배부르면 벌러덩 누워요\n· 많이 먹으면 통통해져요\n· 아기 고양이와 털실 공으로 놀아 주세요\n· 오래 못 와도 괜찮아요. 고양이가 기다리고 있어요\n\n■ 앱 밖에서도\n· 홈 화면 위젯과 잠금 화면에서 고양이 상태를 확인해요\n· 정한 시간에 배고픈 고양이가 있으면 알려 드려요\n\n회원 가입 없이 바로 시작해요. 소리와 진동은 따로 끌 수 있어요.",
-      "screenshots": [
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYskQO6SPjTrIHRWsAdDfTd8lMPy9Soo7TwWIdNQiIMB3vYGiE7kyCj6makvDXDiXkK877LnKrIB3dz82keVD7HPyo_wLNA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphagCL1DMxwNMRhf2yzO8kgoi_6PeJf6mtd2QDMWsn2I-tEE9N7Ygn4voUvay1jVm9mKDOQWSz34S9osu6zH11ixNIkmuA",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbb2mbMd4JmbyHQBQLBCiOm-pvPGpX5lDy58LHZh6PV8i3HA1aKGYd_g7jE40d-7n9anegvqqtcXONGmXi4kcsEOT_eXq0",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphbb-jQuUr_9bd98VQekbRHJ4QNIH1hQVr-F5TCPolGq6Tj-6zGcNJuu9jCwOabmR76frV7OcYUSIcpvDMF6v7d--88NKRNq",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphYd1ZDP3xophZ3YybZSJvXjgiG1qa-lTgiiHKd6hagz7hzZ2xsddlxJ_FQZZeTjCa9f-5T1ez3rltV-dLynVNgZ6lngQF48",
-        "https://play-lh.googleusercontent.com/pcsb/AEecphb8Bmkdt1k2k_XsAWlZHXcpAv2nMeMZX4oCjAaFwoqe3A1H5tTGc0NC2B20wALXt0ZonHmeGUEdwU4uXDLMMUGMU4jacA"
       ],
       "details_version": 2
     }
